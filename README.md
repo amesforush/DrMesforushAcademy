@@ -8,8 +8,7 @@ Welcome to the educational resources repository of **Dr. Mesforush Academy**. Th
 
 | Folder | Topics |
 |---|---|
-| [Linear Algebra](./Linear-Algebra/) | Calculus, school mathematics, pre-university mathematics, olympiad preparation |
-| 
+| [Linear Algebra](./Linear-Algebra/) | [جبرخطی و مبانی ماتریس‌ها, جبرخطی عددی,]
 ## How to use this repository
 
 1. Open the subject folder you are interested in.
