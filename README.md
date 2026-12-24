@@ -8,19 +8,8 @@ Welcome to the educational resources repository of **Dr. Mesforush Academy**. Th
 
 | Folder | Topics |
 |---|---|
-| [01 – School Mathematics](./01-School-Mathematics/) | Calculus, school mathematics, pre-university mathematics, olympiad preparation |
-| [02 – University Mathematics](./02-University-Mathematics/) | General and engineering mathematics, probability, differential equations |
-| [03 – Numerical Mathematics](./03-Numerical-Mathematics/) | Numerical computation, numerical analysis, advanced numerical analysis |
-| [04 – Linear Algebra](./04-Linear-Algebra/) | Linear algebra, matrices, numerical linear algebra |
-| [05 – Operations Research](./05-Operations-Research/) | Operations research and mathematical applications in management and industry |
-| [06 – Programming](./06-Programming/) | C, C++, Python, R, programming fundamentals and object-oriented programming |
-| [07 – Scientific Computing](./07-Scientific-Computing/) | MATLAB, NumPy, FEniCS, Maple and scientific software |
-| [08 – Data Science and AI](./08-Data-Science-and-AI/) | Data science, machine learning and neural networks |
-| [09 – LaTeX and Scientific Writing](./09-LaTeX-and-Scientific-Writing/) | LaTeX, XePersian, typesetting and scientific diagrams |
-| [10 – Linux and Computer Science](./10-Linux-and-Computer-Science/) | Linux, computer fundamentals and computer science |
-| [11 – Exercises and Solutions](./11-Exercises-and-Solutions/) | Worked exercises, practice materials and exam preparation |
-| [12 – Other Resources](./12-Other-Resources/) | Podcasts and supplementary educational resources |
-
+| [Linear Algebra](./Linear-Algebra/) | Calculus, school mathematics, pre-university mathematics, olympiad preparation |
+| 
 ## How to use this repository
 
 1. Open the subject folder you are interested in.
