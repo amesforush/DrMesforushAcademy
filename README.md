@@ -8,7 +8,8 @@ Welcome to the educational resources repository of **Dr. Mesforush Academy**. Th
 
 | Folder | Topics |
 |---|---|
-| [Linear Algebra](./Linear-Algebra/) | Linear-Algebra-and-Matrix-Fundamentals, Numerical-Linear-Algebra
+| [Linear Algebra](./Linear-Algebra/) | Linear-Algebra-and-Matrix-Fundamentals, Numerical-Linear-Algebra 
+| [Ordinary and Partial Differential Equations](./Ordinary-and_Partial-Differential-Equations) | Partial-Differential-Equations
 ## How to use this repository
 
 1. Open the subject folder you are interested in.
