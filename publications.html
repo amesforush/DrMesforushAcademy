@@ -56,7 +56,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   info.append(name,meta);a.append(icon,info);return a;
  }
  function section(title,desc,files,kind){
-  const wrap=document.createElement("section");wrap.className="section";wrap.dataset.kind=kind;
+  const wrap=document.createElement("section");wrap.className="section";wrap.dataset.kind=kind;wrap.id=kind;
   const h=document.createElement("h2");h.textContent=title;const p=document.createElement("p");p.className="section-desc";p.textContent=desc+" · "+files.length.toLocaleString("fa-IR")+" فایل PDF";
   const grid=document.createElement("div");grid.className="grid";
   files.forEach(f=>grid.append(card(f,kind)));wrap.append(h,p,grid);return wrap;
