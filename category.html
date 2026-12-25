@@ -52,7 +52,7 @@ document.getElementById("overview-intro").textContent=item.overview||"";
 document.getElementById("highlights").innerHTML=(item.highlights||[]).map((x,i)=>`<article class="card highlight"><span class="number">${String(i+1).padStart(2,"0")}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join("");
 document.getElementById("path-note").textContent=item.pathNote||"";
 document.getElementById("browse").href="https://github.com/amesforush/DrMesforushAcademy/tree/main/"+item.path;
-const repoApi="https://api.github.com/repos/amesforush/DrMesforushAcademy/git/trees/main?recursive=1";
+const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
 const resourceSearch=document.getElementById("resource-search");
