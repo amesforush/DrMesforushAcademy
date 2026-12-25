@@ -2,7 +2,20 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>معرفی بخش‌های کتابخانه | آکادمی دکتر مس‌فروش</title>
+  <meta name="description" content="منابع آموزشی و درس‌نامه‌های آکادمی دکتر مس‌فروش در حوزه ریاضیات، برنامه‌نویسی و محاسبات علمی.">
+  <link rel="canonical" href="https://amesforush.github.io/DrMesforushAcademy/category.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="آکادمی دکتر مس‌فروش">
+  <meta property="og:title" content="کتابخانه آموزشی | آکادمی دکتر مس‌فروش">
+  <meta property="og:description" content="منابع آموزشی و درس‌نامه‌های آکادمی دکتر مس‌فروش در حوزه ریاضیات، برنامه‌نویسی و محاسبات علمی.">
+  <meta property="og:url" content="https://amesforush.github.io/DrMesforushAcademy/category.html">
+  <meta property="og:image" content="https://amesforush.github.io/DrMesforushAcademy/logo.webp">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="کتابخانه آموزشی | آکادمی دکتر مس‌فروش">
+  <meta name="twitter:description" content="منابع آموزشی و درس‌نامه‌های آکادمی دکتر مس‌فروش در حوزه ریاضیات، برنامه‌نویسی و محاسبات علمی.">
+  <meta name="twitter:image" content="https://amesforush.github.io/DrMesforushAcademy/logo.webp">
+<title>کتابخانه آموزشی | آکادمی دکتر مس‌فروش</title>
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap");
 :root{--green:#123d32;--green2:#1d5b49;--gold:#c69a43;--ink:#24332e;--muted:#66756f;--paper:#edf5ef}
@@ -46,6 +59,13 @@ const data={
 };
 const key=new URLSearchParams(location.search).get("subject"),item=data[key]||data["linear-algebra"];
 document.title=item.title+" | آکادمی دکتر مس‌فروش";
+document.querySelector('meta[name="description"]').setAttribute("content",item.description);
+document.querySelector('link[rel="canonical"]').setAttribute("href",location.href.split("#")[0]);
+document.querySelector('meta[property="og:title"]').setAttribute("content",document.title);
+document.querySelector('meta[property="og:description"]').setAttribute("content",item.description);
+document.querySelector('meta[property="og:url"]').setAttribute("content",location.href.split("#")[0]);
+document.querySelector('meta[name="twitter:title"]').setAttribute("content",document.title);
+document.querySelector('meta[name="twitter:description"]').setAttribute("content",item.description);
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
 document.getElementById("overview-intro").textContent=item.overview||"";
