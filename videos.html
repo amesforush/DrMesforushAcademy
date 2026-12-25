@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf5ef">
+  <meta name="description" content="مشاهده خودکار پلی‌لیست‌ها و دوره‌های ویدئویی آکادمی دکتر مس‌فروش؛ پخش مستقیم از یوتیوب بدون میزبانی فایل ویدیو در GitHub.">
+  <link rel="canonical" href="https://amesforush.github.io/DrMesforushAcademy/videos.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>ویدیوهای آموزشی | آکادمی دکتر مس‌فروش</title>
+  <style>
+    :root{--bg:#edf5ef;--green:#1d5b49;--green2:#2e755e;--ink:#20352d;--muted:#66776e;--line:#d8e6dc;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+    body:before{content:"";position:fixed;inset:0;background:url("logo.webp") center 48%/min(68vw,620px) auto no-repeat;opacity:.105;pointer-events:none;z-index:-1}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(255,255,255,.9);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green)}
+    .brand img{width:48px;height:48px;object-fit:contain}.brand small{display:block;font-size:10px;letter-spacing:1px;color:var(--muted)}
+    nav{display:flex;flex-wrap:wrap;gap:16px;font-size:14px}nav a:hover{color:var(--green2)}
+    .hero{padding:42px 0 24px}.hero h1{font-size:clamp(26px,4vw,38px);margin:0 0 8px;color:var(--green)}.hero p{margin:0;color:var(--muted)}
+    .toolbar{display:flex;gap:12px;align-items:center;margin:22px 0;flex-wrap:wrap}.toolbar input{flex:1;min-width:220px;padding:12px 15px;border:1px solid var(--line);border-radius:13px;font:inherit;background:white}
+    .count{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin:18px 0 42px}
+    .playlist{display:block;text-align:right;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:18px;overflow:hidden;padding:0;cursor:pointer;font:inherit;color:inherit;transition:.18s}
+    .playlist:hover{transform:translateY(-3px);border-color:#9bbbaa;box-shadow:0 9px 24px #204a3512}
+    .thumb{aspect-ratio:16/9;background:#dfeae2;position:relative}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.play{position:absolute;inset:0;display:grid;place-items:center;color:white;font-size:42px;text-shadow:0 2px 12px #000}
+    .details{padding:13px 15px 15px}.details h2{font-size:16px;line-height:1.7;margin:0 0 5px;color:var(--green)}.details p{font-size:12px;color:var(--muted);margin:0}.empty{padding:22px;background:#fff;border:1px solid var(--line);border-radius:14px;color:var(--muted)}
+    .player-wrap{display:none;margin:20px 0 34px;background:#fff;padding:14px;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 26px #204a3510}
+    .player-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.player-head h2{font-size:18px;margin:0;color:var(--green)}
+    .close{border:0;background:#e7f0e9;color:var(--green);border-radius:10px;padding:7px 12px;font:inherit;cursor:pointer}
+    .frame{position:relative;width:100%;aspect-ratio:16/9;background:#101010;border-radius:12px;overflow:hidden}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    footer{text-align:center;color:var(--muted);padding:24px 0 38px;border-top:1px solid var(--line);font-size:13px}
+    @media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}nav{gap:10px 14px}.hero{padding-top:28px}.player-wrap{padding:9px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html"><img src="logo.webp" alt="لوگوی آکادمی"><span>آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></span></a>
+  <nav aria-label="منوی اصلی"><a href="index.html">خانه</a><a href="index.html#library">کتابخانه آموزشی</a><a href="publications.html">کتاب‌ها و مقالات</a><a href="about.html">درباره آکادمی</a><a href="contact.html">ارتباط با من</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="hero"><h1>ویدیوهای آموزشی</h1><p>پلی‌لیست‌ها و دوره‌های ویدئویی کانال رسمی آکادمی؛ پخش مستقیم از YouTube.</p></section>
+  <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها..." aria-label="جست‌وجو"><span class="count" id="count">در حال دریافت فهرست...</span></div>
+  <section class="player-wrap" id="player-wrap" aria-live="polite">
+    <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
+    <div class="frame"><iframe id="player" title="پخش‌کننده ویدیوهای YouTube" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </section>
+  <div id="playlist-grid" class="grid"><div class="empty">در حال بارگذاری پلی‌لیست‌ها...</div></div>
+</main>
+<footer><div class="wrap">ویدیوها روی سرورهای YouTube میزبانی می‌شوند و هیچ فایل ویدیویی در مخزن GitHub ذخیره نمی‌شود.</div></footer>
+<script>
+const grid=document.getElementById('playlist-grid'),search=document.getElementById('search'),count=document.getElementById('count');
+const playerWrap=document.getElementById('player-wrap'),player=document.getElementById('player'),playerTitle=document.getElementById('player-title');
+let playlists=[];
+function render(){
+  const q=search.value.trim().toLocaleLowerCase('fa');
+  const filtered=playlists.filter(p=>(p.title||'').toLocaleLowerCase('fa').includes(q));
+  count.textContent=filtered.length+' پلی‌لیست';
+  if(!filtered.length){grid.innerHTML='<div class="empty">پلی‌لیستی مطابق جست‌وجو پیدا نشد.</div>';return;}
+  grid.innerHTML=filtered.map(p=>{
+    const title=(p.title||'بدون عنوان').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+    const thumb=p.thumbnail||'';
+    const n=Number(p.itemCount||0);
+    return '<button class="playlist" type="button" data-id="'+p.id+'" data-title="'+title+'"><div class="thumb">'+(thumb?'<img loading="lazy" src="'+thumb+'" alt="">':'')+'<span class="play">▶</span></div><div class="details"><h2>'+title+'</h2><p>'+n+' ویدیو</p></div></button>';
+  }).join('');
+}
+grid.addEventListener('click',e=>{
+  const card=e.target.closest('.playlist');if(!card)return;
+  const id=card.dataset.id;
+  playerTitle.textContent=card.dataset.title;
+  player.src='https://www.youtube-nocookie.com/embed/videoseries?list='+encodeURIComponent(id);
+  playerWrap.style.display='block';
+  playerWrap.scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('close-player').addEventListener('click',()=>{player.src='about:blank';playerWrap.style.display='none';});
+search.addEventListener('input',render);
+fetch('videos.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error('manifest unavailable');return r.json();}).then(data=>{
+  playlists=Array.isArray(data.playlists)?data.playlists:[];
+  render();
+  if(!playlists.length)grid.innerHTML='<div class="empty">هنوز فهرست پلی‌لیست‌ها دریافت نشده است. پس از تنظیم اتصال YouTube، این بخش به‌صورت خودکار تکمیل می‌شود.</div>';
+}).catch(()=>{count.textContent='';grid.innerHTML='<div class="empty">دریافت فهرست ویدیوها ممکن نشد. لطفاً کمی بعد دوباره تلاش کنید.</div>';});
+</script>
+</body></html>
