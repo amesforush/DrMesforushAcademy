@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#edf5ef">
+<title>کتاب‌ها و مقالات | آکادمی دکتر مس‌فروش</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap");
+:root{--green:#153d32;--green2:#245847;--ink:#1f2933;--muted:#66736d;--paper:#edf5ef;--line:#d8e6dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn","IRANSans",Tahoma,sans-serif;line-height:1.9}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url("logo.webp") center center/min(54vw,560px) auto no-repeat;opacity:.105}body>*{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(237,245,239,.9);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:13px;font-weight:700}.brand-logo{width:82px;height:82px;object-fit:contain}.brand small{display:block;color:var(--muted);font-size:12px;direction:ltr}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}nav a:hover{color:var(--green2)}
+.hero{padding:48px 0 34px}.eyebrow{color:var(--green2);font-size:13px;font-weight:700}h1{font-size:clamp(27px,4vw,40px);margin:8px 0;color:var(--green)}.intro{color:var(--muted);max-width:760px;margin:0}
+main{padding-bottom:60px}.toolbar{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:18px 0 28px}
+.search{width:100%;border:1px solid #cbdccf;border-radius:10px;padding:12px 14px;font:inherit;background:#fbfdfb;outline:none}.search:focus{border-color:var(--green2);box-shadow:0 0 0 3px #1d5b4918}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.filter{border:1px solid var(--line);background:#f5f9f5;color:var(--green);padding:7px 15px;border-radius:9px;font:inherit;cursor:pointer}.filter.active{background:#1d5b49;color:white;border-color:#1d5b49}
+.section{margin:30px 0}.section h2{color:var(--green);font-size:22px;margin:0 0 5px}.section-desc{color:var(--muted);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.item{display:flex;align-items:flex-start;gap:13px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px;min-width:0;transition:.18s}.item:hover{border-color:#b9cbbf;box-shadow:0 7px 20px #183b3010;transform:translateY(-2px)}
+.symbol{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;background:#e8f2ea;border-radius:10px;color:var(--green2);font-size:19px}.info{min-width:0;flex:1}.name{display:block;font-weight:700;color:var(--green);overflow-wrap:anywhere;line-height:1.7}.meta{display:block;color:var(--muted);font-size:12px;margin-top:3px}.empty,.status{color:var(--muted);padding:16px;background:#fff;border:1px solid var(--line);border-radius:12px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:680px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero{padding-top:32px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img class="brand-logo" src="logo.webp?v=3" alt="لوگوی آکادمی"><span>آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></span></a>
+<nav><a href="index.html">صفحه اصلی</a><a href="index.html#library">کتابخانه آموزشی</a><a href="index.html#publications">کتاب‌ها و مقالات</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">انتشارات علمی و آموزشی</div><h1>کتاب‌ها و مقالات</h1><p class="intro">در این بخش می‌توانید کتاب‌های تألیفی و مقالات پژوهشی را مشاهده کنید. فهرست منابع به‌صورت خودکار از مخزن انتشارات دریافت می‌شود.</p></section>
+<div class="toolbar"><input id="search" class="search" type="search" placeholder="جست‌وجو در نام کتاب‌ها و مقالات..." autocomplete="off"><div class="filters">
+<button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="books">کتاب‌ها</button><button class="filter" data-filter="papers">مقالات پژوهشی</button>
+</div></div>
+<div id="content"><p class="status">در حال دریافت فهرست انتشارات…</p></div>
+</main>
+<footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><a href="https://github.com/amesforush/My-Publications" target="_blank" rel="noopener">مخزن اصلی انتشارات در GitHub</a></div></footer>
+<script>
+(()=> {
+ const manifestUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/publications-tree.json";
+ const rawBase="https://github.com/amesforush/My-Publications/blob/main/";
+ const content=document.getElementById("content"),search=document.getElementById("search"),buttons=[...document.querySelectorAll(".filter")];
+ let entries=[],active="all";
+ const clean=s=>s.replace(/\\n/g," ").replace(/\s+/g," ").trim();
+ const urlFor=p=>rawBase+p.split("/").map(encodeURIComponent).join("/");
+ const titleFor=p=>clean(p.split("/").pop().replace(/\.pdf$/i,"").replace(/[-_]/g," "));
+ function card(file,kind){
+  const a=document.createElement("a");a.className="item";a.href=urlFor(file.path);a.target="_blank";a.rel="noopener";
+  const icon=document.createElement("span");icon.className="symbol";icon.textContent="PDF";
+  const info=document.createElement("span");info.className="info";
+  const name=document.createElement("span");name.className="name";name.textContent=titleFor(file.path);
+  const meta=document.createElement("small");meta.className="meta";meta.textContent=kind==="books"?"کتاب · مشاهده فایل PDF":"مقاله پژوهشی · مشاهده فایل PDF";
+  info.append(name,meta);a.append(icon,info);return a;
+ }
+ function section(title,desc,files,kind){
+  const wrap=document.createElement("section");wrap.className="section";wrap.dataset.kind=kind;
+  const h=document.createElement("h2");h.textContent=title;const p=document.createElement("p");p.className="section-desc";p.textContent=desc+" · "+files.length.toLocaleString("fa-IR")+" فایل PDF";
+  const grid=document.createElement("div");grid.className="grid";
+  files.forEach(f=>grid.append(card(f,kind)));wrap.append(h,p,grid);return wrap;
+ }
+ function render(){
+  const q=search.value.trim().toLocaleLowerCase();content.replaceChildren();
+  const books=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Books/")&&x.path.toLowerCase().endsWith(".pdf"));
+  const papers=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Papers/")&&x.path.toLowerCase().endsWith(".pdf"));
+  const filterFiles=xs=>xs.filter(x=>!q||clean(x.path).toLocaleLowerCase().includes(q));
+  const b=filterFiles(books),p=filterFiles(papers);
+  if(active==="all"||active==="books")content.append(section("کتاب‌های من","کتاب‌ها و منابع تألیفی",b,"books"));
+  if(active==="all"||active==="papers")content.append(section("مقالات پژوهشی","فهرست مقالات علمی",p,"papers"));
+  const shown=(active==="books"?b:active==="papers"?p:[...b,...p]).length;
+  if(!shown){const e=document.createElement("p");e.className="empty";e.textContent="موردی مطابق عبارت جست‌وجو پیدا نشد.";content.append(e);}
+ }
+ buttons.forEach(btn=>btn.addEventListener("click",()=>{active=btn.dataset.filter;buttons.forEach(b=>b.classList.toggle("active",b===btn));render();}));
+ search.addEventListener("input",render);
+ fetch(manifestUrl).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{entries=data.entries||[];render();}).catch(()=>{content.replaceChildren();const e=document.createElement("p");e.className="status";e.textContent="دریافت فهرست انتشارات ممکن نشد. لطفاً صفحه را دوباره بارگذاری کنید.";content.append(e);});
+})();
+</script>
+</body></html>
