@@ -26,7 +26,8 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 <section class="resource-section">
 <h2 class="section-title">فهرست خودکار منابع</h2>
 <p class="overview-intro">پوشه‌ها و فایل‌های این بخش مستقیماً از مخزن آموزشی دریافت می‌شوند. می‌توانید منابع را بر اساس نام فایل جست‌وجو یا بر پایه نوع محتوا فیلتر کنید. تشخیص نوع محتوا با توجه به واژه‌های موجود در نام فایل و پوشه انجام می‌شود.</p>
-<input id="resource-search" type="search" placeholder="جست‌وجو در نام پوشه‌ها و فایل‌ها..." aria-label="جست‌وجو در منابع">\n<div class="resource-filters"><label for="resource-type-filter">نوع منبع:</label><select id="resource-type-filter" aria-label="فیلتر نوع منبع"><option value="all">همه منابع</option><option value="book">کتاب‌ها</option><option value="notes">جزوه‌ها</option><option value="exercise">تمرین‌ها</option><option value="article">مقالات</option></select></div>
+<input id="resource-search" type="search" placeholder="جست‌وجو در نام پوشه‌ها و فایل‌ها..." aria-label="جست‌وجو در منابع">
+<div class="resource-filters"><label for="resource-type-filter">نوع منبع:</label><select id="resource-type-filter" aria-label="فیلتر نوع منبع"><option value="all">همه منابع</option><option value="book">کتاب‌ها</option><option value="notes">جزوه‌ها</option><option value="exercise">تمرین‌ها</option><option value="article">مقالات</option></select></div>
 <p id="resource-status" class="resource-status" role="status">در حال دریافت فهرست منابع…</p>
 <div id="resource-tree" class="resource-tree"></div>
 </section>
@@ -54,11 +55,13 @@ document.getElementById("browse").href="https://github.com/amesforush/DrMesforus
 const repoApi="https://api.github.com/repos/amesforush/DrMesforushAcademy/git/trees/main?recursive=1";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
-const resourceSearch=document.getElementById("resource-search");\nconst resourceTypeFilter=document.getElementById("resource-type-filter");
+const resourceSearch=document.getElementById("resource-search");
+const resourceTypeFilter=document.getElementById("resource-type-filter");
 function node(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
 function gh(path,folder){return "https://github.com/amesforush/DrMesforushAcademy/"+(folder?"tree":"blob")+"/main/"+path.split("/").map(encodeURIComponent).join("/");}
 function sortByName(list){return list.sort((a,b)=>a.path.split("/").pop().localeCompare(b.path.split("/").pop(),"en",{sensitivity:"base"}));}
-function classifyResource(path){const s=path.toLocaleLowerCase();if(/(کتاب|کتابچه|book|textbook)/i.test(s))return "book";if(/(جزوه|lecture[ _-]?notes?|notes|handout)/i.test(s))return "notes";if(/(تمرین|سوال|سؤال|exercise|problem[ _-]?set|worksheet|assignment)/i.test(s))return "exercise";if(/(مقاله|پژوهش|paper|article|publication)/i.test(s))return "article";return "other";}\nfunction addFileGroups(parent,files){
+function classifyResource(path){const s=path.toLocaleLowerCase();if(/(کتاب|کتابچه|book|textbook)/i.test(s))return "book";if(/(جزوه|lecture[ _-]?notes?|notes|handout)/i.test(s))return "notes";if(/(تمرین|سوال|سؤال|exercise|problem[ _-]?set|worksheet|assignment)/i.test(s))return "exercise";if(/(مقاله|پژوهش|paper|article|publication)/i.test(s))return "article";return "other";}
+function addFileGroups(parent,files){
  const pdfs=sortByName(files.filter(x=>/\.pdf$/i.test(x.path)));
  const others=sortByName(files.filter(x=>!/\.pdf$/i.test(x.path)));
  [[ "فایل‌های PDF",pdfs ],[ "سایر فایل‌ها",others ]].forEach(([label,items])=>{
