@@ -47,8 +47,8 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  const clean=s=>s.replace(/\\n/g," ").replace(/\s+/g," ").trim();
  const urlFor=p=>rawBase+p.split("/").map(encodeURIComponent).join("/");
  const bookTitles={
-  "MATLAB_A4.pdf":"راهنمای خودآموز MATLAB ـ نسخه A4",
-  "MATLAB_A5.pdf":"راهنمای خودآموز MATLAB ـ نسخه A5",
+  "MATLAB_A4.pdf":"خودآموز سریع MATLAB ـ نسخه A4",
+  "MATLAB_A5.pdf":"خودآموز سریع MATLAB ـ نسخه A5",
   "An-Introduction-to-the-Finite-Element-Method.pdf":"مقدمه‌ای بر روش عناصر متناهی"
  };
  const titleFor=p=>{const file=p.split("/").pop();return bookTitles[file]||clean(file.replace(/\\.pdf$/i,"").replace(/[-_]/g," "));};
