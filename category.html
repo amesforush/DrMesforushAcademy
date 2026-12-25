@@ -15,6 +15,7 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 @media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
 
 .resource-section{margin-top:34px}#resource-search{width:100%;max-width:560px;padding:13px 16px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;margin:4px 0 12px;outline-color:var(--green2)}.resource-status{font-size:13px;color:var(--muted);margin:8px 0 14px}.resource-tree{display:grid;gap:12px}.resource-folder{background:rgba(255,255,255,.82);border:1px solid #d5e4d9;border-radius:13px;padding:13px 17px}.resource-folder>summary{cursor:pointer;color:var(--green);font-weight:700}.resource-folder>summary::marker{color:var(--green2)}.resource-folder-count{font-size:12px;color:var(--muted);font-weight:400;margin-right:8px}.resource-children{display:grid;gap:9px;margin:12px 0 2px;padding-right:14px;border-right:2px solid #dce9df}.resource-file{display:block;color:var(--green2);font-size:13px;text-decoration:none;padding:5px 2px;overflow-wrap:anywhere}.resource-file:hover{text-decoration:underline;color:var(--green)}.resource-empty{color:var(--muted);font-size:14px;padding:12px}
+.resource-file-group{margin-top:5px;padding-top:7px;border-top:1px solid #e4eee6}.resource-group-title{font-size:13px;color:var(--muted);font-weight:700;margin:4px 0}.resource-file-group .resource-file{padding-right:8px}
 </style></head>
 <body>
 <header><div class="wrap top"><img class="logo" src="logo.webp" alt="لوگوی آکادمی"><div class="brand">آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></div></div></header>
@@ -56,13 +57,26 @@ const resourceStatus=document.getElementById("resource-status");
 const resourceSearch=document.getElementById("resource-search");
 function node(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
 function gh(path,folder){return "https://github.com/amesforush/DrMesforushAcademy/"+(folder?"tree":"blob")+"/main/"+path.split("/").map(encodeURIComponent).join("/");}
+function sortByName(list){return list.sort((a,b)=>a.path.split("/").pop().localeCompare(b.path.split("/").pop(),"en",{sensitivity:"base"}));}
+function addFileGroups(parent,files){
+ const pdfs=sortByName(files.filter(x=>/\\.pdf$/i.test(x.path)));
+ const others=sortByName(files.filter(x=>!/\\.pdf$/i.test(x.path)));
+ [[ "فایل‌های PDF",pdfs ],[ "سایر فایل‌ها",others ]].forEach(([label,items])=>{
+  if(!items.length)return;
+  const group=node("section","resource-file-group");
+  group.append(node("h4","resource-group-title",label+" ("+items.length+")"));
+  items.forEach(file=>{const a=node("a","resource-file",file.path.split("/").pop());a.href=gh(file.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=file.path.toLocaleLowerCase();group.append(a);});
+  parent.append(group);
+ });
+}
 function folderNode(path,entries){
  const direct=entries.filter(x=>x.type==="blob"&&x.path.slice(0,x.path.lastIndexOf("/"))===path);
- const sub=entries.filter(x=>x.type==="tree"&&x.path.slice(0,x.path.lastIndexOf("/"))===path);
+ const sub=sortByName(entries.filter(x=>x.type==="tree"&&x.path.slice(0,x.path.lastIndexOf("/"))===path));
  const d=node("details","resource-folder");const s=node("summary","",path.split("/").pop().replaceAll("-"," "));
  s.append(node("span","resource-folder-count",direct.length+" فایل"));d.append(s);
- const body=node("div","resource-children");sub.forEach(x=>body.append(folderNode(x.path,entries)));
- direct.forEach(x=>{const a=node("a","resource-file",x.path.split("/").pop());a.href=gh(x.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=x.path.toLocaleLowerCase();body.append(a);});
+ const body=node("div","resource-children");
+ sub.forEach(x=>body.append(folderNode(x.path,entries)));
+ addFileGroups(body,direct);
  d.append(body);d.dataset.search=path.toLocaleLowerCase();return d;
 }
 async function loadResources(){try{
@@ -71,8 +85,8 @@ async function loadResources(){try{
  const entries=data.tree.filter(x=>x.path===item.path||x.path.startsWith(item.path+"/"));
  if(!entries.some(x=>x.path===item.path&&x.type==="tree"))throw new Error("folder missing");
  const files=entries.filter(x=>x.type==="blob");const dirs=entries.filter(x=>x.type==="tree");resourceTree.replaceChildren();
- dirs.filter(x=>x.path!==item.path&&x.path.slice(0,x.path.lastIndexOf("/"))===item.path).forEach(x=>resourceTree.append(folderNode(x.path,entries)));
- files.filter(x=>x.path.slice(0,x.path.lastIndexOf("/"))===item.path).forEach(x=>{const a=node("a","resource-file",x.path.split("/").pop());a.href=gh(x.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=x.path.toLocaleLowerCase();resourceTree.append(a);});
+ sortByName(dirs.filter(x=>x.path!==item.path&&x.path.slice(0,x.path.lastIndexOf("/"))===item.path)).forEach(x=>resourceTree.append(folderNode(x.path,entries)));
+ addFileGroups(resourceTree,files.filter(x=>x.path.slice(0,x.path.lastIndexOf("/"))===item.path));
  if(!files.length)resourceTree.append(node("p","resource-empty","هنوز فایلی در این بخش قرار نگرفته است."));
  resourceStatus.textContent=files.length+" فایل و "+(dirs.length-1)+" پوشه و زیرپوشه در این بخش پیدا شد.";
 }catch(e){resourceStatus.textContent="دریافت خودکار فهرست ممکن نشد. منابع را می‌توانید از مخزن GitHub ببینید.";const a=node("a","action","ورود به پوشه این بخش در GitHub");a.href=gh(item.path,true);a.target="_blank";a.rel="noopener";resourceTree.replaceChildren(a);}}
