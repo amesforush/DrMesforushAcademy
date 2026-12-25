@@ -1,1 +1,2121 @@
-{"tree":[{"path":"Calculus-and-University-Mathematics","type":"tree"},{"path":"Calculus-and-University-Mathematics/Calculus-1","type":"tree"},{"path":"Calculus-and-University-Mathematics/Calculus-1/README.md","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۱ تعریف تابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۲ دامنه تابع و تعیین آن.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۳ برد تابع و تعیین آن.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۴ توابع یک به یک و پوشا.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۵ اعمال روی توابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۶ چند مثال از ترکیب توابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۷ ترکیب توابع چندضابطه‌آی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۸ تابع معکوس معرفی و چگونگی محاسبه.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۹ توابع صعودی نزولی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰ نمودار تابع-تابع جزء صحیح و قدرمطلق.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۰ همگرایی مطلق و همگرایی مشروط و سری های متناوب.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۱ آزمون نسبت به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۲ آزمون ریشه به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۳ سری های توانی معرفی و تعاریف اولیه.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۴ تعیین شعاع و بازه همگرای سری های توانی به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۵ نمایش سری توانی توابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۶ مشتق گیری و انتگرال گیری از سری های توانی و کاردهای آن .pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۷ سری تیلور و سری مک لورن - معرفی به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۸ مثال هایی از کاربرد سری تیلور و مک لورنسری تیلور و سری مک لورن - معرفی به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۱ توابع زوج و فرد و تقارن نمودارها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۲ توابع متناوب.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۳ معرفی حد و تعریف شهودی و ریاضی حد.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۴ چند مثال از تعریف حد.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۵ حدهای یک طرفه.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۶ قضایای حدی و قضیه افشردگی به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۷ حد بی نهایت و حد در بی نهایت.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۸ توابع نمایی و توابع لگاریتمی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۹ چند حد خاص و کاربرد آنها در محاسبه حد برخی توابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۰ رفع ابهام - بخش اول - معرفی و چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۱ رفع ابهام - بخش دوم - چند مثال از محاسبه حد با رفع ابهام.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۲ رفع ابهام - بخش سوم - چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۳ توابع مثلثاتی و معکوس مثلثاتی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۴ توابع هایپربولیک و معکوس آنها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۵ پیوستگی تابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۶ چند مثال از پیوستگی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۷ قضیه مقدار میانی و بولتزانو و کاربردهای آن.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۸ تعریف مشتق.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۹ محاسبه مشتق - قضایای اصلی و قاعده زنجیره ای.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۰ محاسبه مشتق توابع مثلثاتی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۱ قاعده هوپیتال معرفی و روش استفاده.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۲ مشتق توابع لگاریتمی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۳ مشتق توابع معکوس و توابع نمایی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۴ مشتق توابع هاپیربولیک به همرا چند مثال از قاعده هوپیتال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۵ مشتق توابع معکوس مثلثاتی به همراه مثالهای از قاعده هوپیتال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۶ کاربرد تابع لگاریتمی در محاسبه مشتق توابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۷ صور مبهم نمایی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۸ مشتق توابع ضمنی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۹ مشتق مراتب بالاتر به همراه ۳ مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۰ دستور لایب نیتز برای محاسبه مشتق حاصل ضرب توابع به همراه ۲ مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۱ مشتق به عنوان نرخ تغییرات به همرا سه مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۲ نرخ های وابسته به همراه ۲ مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۳ مفهوم خطی سازی به همراه مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۴ دیفرانسیل و کاربردهای آن به همراه دو مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۵ معرفی نقاط اکسترمم و قضیه فرما به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۶ آزمون مشتق اول به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۷ نقاط عطف و آزمون مشتق دوم.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۸ رسم نمودار توابع به همراه مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۹ ریاضی یک  کاربرد مشتق در اثبات اتحادها و نامساوی ها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۰ کاربرد مشتق در بهینه سازی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۱ قضایای رول - لاگرانژ و کوشی به همراه مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۲ تعریف انتگرال معین.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۳ خواص انتگرال معین.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۴ انتگرال نامعین معرفی و مقدمات لازم.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۶ استفاده از سری در محاسبه مجموع سری ها با چهار مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۷ روش جزء به جزء به همراه ۱۰ مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۸ محاسبه انتگرال توانهای توابع انژانت-کتانژانت-سکانت و کسکانت .pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۹ انتگرال هایی که توابع معکوس مثلثاتی می دهند.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۰ انتگرال توانهای سینوس و کسینوس و توانهای فرد سکانت و کسکانت.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۱ انتگرال گیری به تجزیه کسر-حالت اول.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۳ انتگرال گیری به تجزیه کسر-حالت دوم.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۴ انتگرال گیری به تجزیه کسر-حالت دوم و سوم.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۵  انتگرال گیری با جانشینی_ّ_های مثلثاتی حالت اول.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۶  انتگرال گیری با جانشینی_ّ_های مثلثاتی حالت دوم.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۷  انتگرال گیری با جانشینی_ های مثلثاتی حالت سوم.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۸ انتگرال_هایی که توابع معکوس هایپربولیک می دهند.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۹ انتگرال گیری از تپابع گویای مثلثاتی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۰ انتگرال گیری از توابع رادیکالی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۱ انتگرال گیری از x^m(a+bx^n)^p.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۲ انتگرال گیری با تغیر متغیر اویلر.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۳ محاسبه سطح محصور بین دو منحنی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۴ محاسبه طول قوس منحنی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۵ محاسبه سطح محصور منحنی های پارامتری.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۶ منحنی های پارامتری و پارامتری سازی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۷ روش cross section برای محاسبه حجم اجسام.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۸ محاسبه حجم حاصل از دوران سطح محصور نمودار.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۹ دستگاه مختصات قطبی و تبدیل بین دستگاه ها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۰ رسم نمودارهای قطبی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۱ محاسبه سطح و طول قوس توابع قطبی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۲ اعداد مختلط - مقدمه، معرفی و چند مثال محاسباتی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۳ نمایش اعداد مختلط در دستگاه دکارتی و چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۴ دو مثال درباره اعداد مختلط و حل معادلات با ریشه .pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۵ نمایش قطبی اعداد مختلط به همراه مثال دو مثال درباره اعداد مختلط و حل معادلات با ریشه مختلط.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۶ دو مثال از کاربرد رابطه دموآور.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۷ قضیه دموآور و چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۸ انتگرال های ناسره، معرفی حالت های مختلف.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۹ مثال هایی از محاسبه انتگرال های ناسره در حالات مختلف.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۰ آزمون مقایسه و آزمون مقایسه حدی برای انتگرال های ناسره.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۱ دنباله ها مقدمه - معرفی - تعاریف اولیه و  چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۲ همگرایی و واگرایی سری_.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۴ سری-معرفی و تعاریف اولیه به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۵ چند قضیه درباره همگرایی سری ها و سری هندسی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۶ عملیات جبری روی سری ها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۷ آزمون مقایسه و چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۸ آزمون مقایسه  حدی و چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۹ آزمون انتگرال و چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics","type":"tree"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/README.md","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۱ معرفی درس و تعریف گزاره و دامنه.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۲ نمایش گزاره-ترکیب عطفی و فصلی و هم ارزی گزاره ها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۳ گزاره های شرطی و دو شرطی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۴ چند قضیه و اثباتی بدون استفاده از جدول درستی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۵ معرفی مجموعه و معرفی برخی نمادها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۶ معرفی سور عمومی - سور وجودی - صور صفر و نقیض آنها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۷ مفاهیم زیرمجموعه-اجتماع-اشتراک-تفاضل و متمم در مجموعه ها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۸ حل چند مثال و قوانیم دمورگان - شرکت پذیری و پخشی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۹ قدر مطلق و بازه ها.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۰ معادلات - نامعادلات و تعیین علامت عبارات جبری.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۱ مثلثات و اتحادهای مثلثاتی.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۲ نامعادات شامل قدر مطلق.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۳ استقرا ریاضی و روش استفاده از آن.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۴ مفهوم رابطه و تابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۵ گراف تابع و تعیین دامنه توابع.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۶ عملیات جبری روی توابع و توابع چند ضابطه ای.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۷ ترکیب توابع به همراه چند مثال.pdf","type":"blob"},{"path":"Calculus-and-University-Mathematics/README.md","type":"blob"},{"path":"Linear-Algebra","type":"tree"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals","type":"tree"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/README.MD","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۱ تعریف میدان به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۲ تعریف ماتریس و جمع ماتریس ها.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۳ ضرب ماتربس ها در هم و برخی ماتریس های خاص.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۴ ماتریس متقارن - پاد متقارن و معکوس ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۵ ماتریس  های بلوکی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۶ حل تمرین مربوط به ماتریس ها.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۷ دستگاه معادلات خطی - معرفی و چند تعریف.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۸ حل دستگاه معادلات خطی با اعمال سطری مقدماتی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۹ ماتریس سطری پلکانی تحویل یافته به همرا یک مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۰ کاربرد ماتریس هاس سطری پلکانی در حل دستتگاه معادلات.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۱ دستگاه معادلات همگن و جولب بدیهی و غیر بدیهی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۲ چند قضیه پیرامون دستگته معادلات همگن و ناهمگن.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۳ ماتریس های مقدماتی - تعاریف و مفاهیم اولیه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۴ یک قضیه و محاسبه ماتریس وارون به کمک آن.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۵ حل چند تمرین مربوط به ماتریس ها.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۶ معرفی دترمینان و بسط لاپلاس برای محاسبه دترمینان.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۷ روش ساروس برای دترمینان ماتریس ۳ در ۳ و بیان یک مشکل.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۸ قضایایی پیرامون خواص دترمینان بخش ۱.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۹ قضایایی پیرامون خواص دترمینان بخش ۲.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۰ محاسبه دترمینان ماتریس های بلوکی خاص.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۱ حل چند تمرین در ارتباط با دترمینان.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۲ خاصیت ضربی بودن دترمینان - بیان پیشنیازها و اثبات قضیه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۳ ارتباط میان دترمینان و معکوس پذیری ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۴ ماتریس الحاقی و ارتباط آن با معکوس ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۵ روش کرامر به همراه مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۶ فضاهای برداری - تعریف به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۷ تعریف زیرفضا - یک قضیه و چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۸ زیرفضا - جمع مستقیم به همراه مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۹ ذخیره نشد. مربوط به صفحات ۱۴۹ تا ۱۵۱ کتاب است.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۰ زیرفضای مولد یک فضا به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۱ استقلا خطی و وابستگی خطی به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۲ و ۳۳ چند قضیه پیرامون مجموعه های مولد و استقلال خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۴ تعریف پایه فضای برداری به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۵ تعریف بعد فضای برداری به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۶ چند قضیه پیرامون پایه و بعد به همراه کاربرد آنها.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۷ اثبات یک قضیه پیراموند بعد و پایه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۸ اثبات چند نتیجه پیرامون پایه و بعد فضاهای برداری به همرا دو مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۹ مختصات بردار نسبت به یک پایه به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۰ ارتباط میان مختصات دو پایه مرتب و یافتن ماتریس تغییر مختصات.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۱ تبدیل مختصات یک مثال و یک قضیه مهم.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۲ یک مثال از یافتن ماتریس تبدیل مختصات.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۳ ارتباط میان استقلال خطی سطرها و ستون ها و وارون پذیری ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۴ فضاهای سطری و ستونی یک ماتریس و یک قضیه مهم.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۵ یک قضیه و روش یافتن پایه برای فضاهای سطری و ستونی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۶ قضیه یکسان بودن بعد فضای سطری و ستونی ماتریس و تعریف رتبه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۷ مثالی از تعیین پایه برای فضای سطری ماتریس و تعیین رتبه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۸ یک قضیه مهم در ارتباط با فضای ستونی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۹ چند مثال از کاربرد قضیه درس قبل.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۰ گسترش یه زیر مجموعه مسقل خطی به یک پایه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۱ دو قضیه پایانی فضاهای برداری و مثال از کاربرد آن.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۲ تعریف تبدیل خطی به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۳ تبدیل ماتریسی و چند مثال محاسباتی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۴ یک قضیه مهم و کاربرد آن در یافتن ضابطه تبدیل خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۵ یک قضیه مهم و کاربرد آن در یافتن ماتریس در تبدیل ماتریسی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۶ فضای پوچ و برد تبیل خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۶ یافتن پایه برای فضای پوچ و فضای برد.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۷ پوچی و رتبه و ارتباط بین آنها.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۸ اثبات قضیه ارتباط میان پوچی و رتبه تبدیل خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۹ حل تمرین از فضای پوچ و رتبه.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۰ حل تمرین از پوچی و رتیه عملگر خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۱ حل تمرین از فضای پوچ و رتبه عملگر خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۲ ترکیب عملگرهای خطی و خواص آن.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۳ قضیه بعد فضای L(V,W).pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۴ تیدلات نامنفرد و اثبات یک قضیه مهم.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۵ تبدیل معکوس به همراه قضیه و مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۶ دو قضیه مهم درباره تبدیلات خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۷ یک قضیه پرکاربرد از تبدلات خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۸ مفهوم یک ریختی و یک ریخت بودن فضاهای برداری.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۹ چند مثال از یکریختی فضاهای برداری.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۰ قضیه ای پیرامون ارتباط یکریختی دو فضا و پایه های آنها.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۱ نمایش ماتریس تبدیل خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۲ حل چند مثال از یافتن ماتریس تبدیلات خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۳ یک تمرین اثباتی از ماتریس تبدیلات خطی.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra","type":"tree"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/README.MD","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۱ مقدماتی و تعاریف لازم از جبرخطی بخش اول.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۲ مقدماتی و تعاریف لازم از جبرخطی بخش دوم.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۳ مقدماتی و تعاریف لازم از جبرخطی بخش سوم.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۴ دترمینان و خواص آن.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۵ حل دستگاه معادلات خطی - معرفی سه حالت خاص.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۶ روش حذفی گاوس.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۷ تعداد عملیات لازم برای روش حذفی گاوس.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۸ محورگیری جزيی ب همراه دو مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۹ محورگیری کلی و روش گاوس جردن به همراه دو مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۰ وجود و یکتایی تجزیه LU  ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۱ الگوریتم دولیتل برای تجزیه LU  ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۲ کاربرد تجزیه LU در حل دستگاه معادلات خطی با مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۳ ماتریس معین مثبت - تعاریف و مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۴ بیان و اثبات یک قضیه درباره ماتریس های معین مثبت.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۵ بیان و اثبات یک قضیه درباره ماتریس های مثبت معین.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۶ تجزیه LL^H و تجزیه LDH^H  با مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۷  تجزیه چولسکی ماتریس های متقارن.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۸ نرم های ماتریسی - تعریف به همراه چند مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۹ هم ارزی نرمها و نامساوی کوشی شوارتز.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۰ نرم های ماتریس و نرم طبیعی.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۱ ماتریس غالب قطری و دستگاه های خوش وضع و بد وضع.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۲ اثبات یک لم و یک قضیه در زمینه اختلال در دستگاه ها.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۳ خواص عدد حالت و دو نتیجه از قضیه قبل.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۴ دو مثال از کاربرد قضیه قبل در بررسی اختلال دستگاه ها.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۵ تعاریف و مقدمات لازم برای آغاز بحث مقادیر ویژه ماتریس.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۶ یک قضیه مهم درباره مجموع و حاصل ضرب مقادیر ویژه.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۷ یک مثال از کاربرد قضیه درس قبل.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۸ برخی تعاریف و قضایا لازم پیرامون مقادیر ویژه.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۹ قضیه استقلا طی بردارهای ویژه متناظر با مقادیر ویژه متمایز.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۰ ماتریس های قطری شندنی و قضایای مربوط به آن.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۱ قضیه اصلی مقادیر ویژه.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۲ قضیه کیلی هامیلتون و کاربرد آن.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۳ قضیه گرشگورین و کاربرد آن.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۴ ادامه قضایای مربوط به مقادیر ویژه.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۵ روش کریلف به همراه مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۶ روش لورییر.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۷ روش ضرایب نامعین.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۸ روش توانی - اثبات قضیه اصلی.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۹ روش توانی - پیاده سازی روش و دو مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۰ روش ژاکوبی - معرفی روش.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۱ پیاده سازی روش ژاکوبی به همراه دو مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۲ مقادی ویژه ماتریس سه قطری متقارن.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۳ و ۴۴ روش گیونز برای سه قطری کردن ماتریس های متقارن - بخش ۱.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۵ روش LR.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۶ روش متعامدسازی گرام اشمیت به همراه مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۷ تجزیه QR ماتریس به همراه مثال.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۸ روش QR.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۹ روش ژاکوبی.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۵۰ روش گاوس سایدل.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۵۱ همگرایی روشهای تکراری بخش ۱.pdf","type":"blob"},{"path":"Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۵۲ همگرایی روشهای تکراری بخش ۲.pdf","type":"blob"},{"path":"Linear-Algebra/README.md","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics","type":"tree"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus","type":"tree"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/README.md","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۱ محاسبات عددی چیست و ورود به مبحث خطا.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۲ منابع خطا و معرفی دو  نوع اصلی خطا.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۳ خطای مطلق و خطای نسبی تقریب و کاربرد آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۴ یک مثال کامپیوتری از کاربرد خطای نسبی با پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۵ نمایش ممیز شناور اعداد و مفاهیم Overflow و Underflow در کامپیوتر.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۶ گرد کردن اعداد و خطای کرد کردن و یافتن اپسیلون ماشین با پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۷ اشکال مختلف خطای گرد کردن به همراه مثال با پایتون.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۸ خطای برشی به همراه یک مثال از اثز خطای برشی با پایتون.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۹ یک مثال از رسم نمودار با پایتون و خطای برشی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۰ خطای حاصل از جمع و تفریق دو مقدار اعشاری.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۱ خطای ناشی از ضرب دو مقدار اعشاری.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۲ خطای ناشی از ضرب سه مقدار اعشاری.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۳ خطای ناشی از خروجی توابع چند متغیره.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۴ جایابی ریشه های معادلات غیرخطی و ضرورت استفاده از روش های عددی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۵ روش های عددی و ویژگی های آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۶ معیار توقف روش های عددی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۷ روش دوبخشی به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۸ نکاتی پیرامون روش دو بخشی و تعیین تعداد تکرار لازم.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۹ مثالی از روش دوبخشی به همراه برنامه های پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۰ روش نابجایی معرفی روش و تعبیر هندسی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۱ برنامه پایتون و متلب روش نابجایی به همراه یک مثال.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۲ مفهوم نقطه ثابت و تعبیر هندسی آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۳ قضیه نقطه ثابت و شرط یکتایی آن به همراه مثال.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۴ شرح روش نقطه ثابت و تعبیر هندسی آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۵ برنامه روش نقطه ثابت با پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۶ تعریف مرتبه همگرایی و محاسبه مرتبه همگرایی روش نقطه ثابت.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۷ روش نیوتون رافسون معرفی روش و تعبیر هندسی به همراه یک مثال.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۸ برنامه پایتون و متلب روش نیوتون رافسون.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۹ شرط همگرایی روش نیوتون و مرتبه همگرایی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۰ معرفی روش وتری.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۱ یافتن ریشه مکرر از مرتبه تکرار معلوم.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۲ یافتن ریشه مکرر از مرتبه تکرار نامعلوم.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۳ معرفی درونیبای و تعریف چندجمله ای درونیاب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۴ چندجمله ای درونیاب ثابت و خطی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۵ روش ضرایب نامعین -  کلیات و بیان روش.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۶ حل یک مثال از روش ضرایب نامعین.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۷ برنامه پایتون و متلب درونیابی با روش ضرایب نامعین.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۸ ایده کلی درونیابی لاگرانژ.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۹ قضیه اصلی درونیابی به روش لاگرانژ.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۰ مثالی از محاسبه چندجمله ای درونیاب لاگرانژ.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۱ برنامه پایتون و متلب روش درونیابی لاگرانژ به روش دستی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۲ درونیابی لاگرانژ با استفاده از کتابخانه های پایتون.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۳ تعریف تقسیم تفاضلات.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۴ چندجمله ای نیوتون با استفاده از تقسیم تفاضلات.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۵ برنامه پایتون و متلب محاسبه جدول تقسیم تفاضلات.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۶ برنامه محاسبه درونیاب نیوتون با پایتون و متلب به روش دستی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۷ تفاضلات پیشرو و برنامه پایتون و متلب تولید جدول آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۸ یک مثال از یافتن مقدار تقریب در یک عدد با روش تفاضلات پیشرو.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۹ مثالی از یافتن درونیاب پیشرو به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۰ خطای درونیابی و یک مثال از یافتن کران بالای خطای درونیابی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۱ انتگرال گیری عددی معرفی روش ضرایب نامعین.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۲ روش مستطیلی و برنامه پایتون و متلب آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۳ روش ذوزنقه ای به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۴ روش سیمپسون به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۵ یک مثال عددی و مقایسه بین سه روش.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۶ انتکرال گیری عددی به کمک درونیاب لاگرانژ و محاسبه روش ذوزنقه ای.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۷ فرمول سیمپسون با درونیاب لاگرانژ و فرمول کلی بسته نیوتون کاتس.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۸ محاسبه ضرایب روش نیوتون کاتس و روش محاسبه خطای روش.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۹ محاسبه روش نیوتون کاتس دو نقطه ای به همراه خطای روش.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۰ محاسبه روش نیوتون کاتس سه نقطه ای به همراه خطای روش.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۱ انتگرال گیری ذوزنقه ای مرکب به همراه برنامه های پایتون و متلب آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۲ انتگرال گیری سیمپسون مرکب به همراه برنامه های پایتون و متلب آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۳ ایده کلی روش انتگرال گیری گاوسی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۴ انتگرال گیری گاوس دو نقطه ای به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۵ یافتن فرمول های انتگرال گیری گاوس با استفاده از توابع لژاندر.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۶ خطای انتگرال گیری گاوسی و روش گاوس سه نقطه ای به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۷ حل عددی معادلات دیفرنسیل معمولی معرفی و ضرورت استفاده از آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۸ روش تیلور و اویلز به همراه مثال و برنامه پایتون و متلب آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۹ روش رانگ-کوتا مرتبه دو به همراه مثال و برنامه های پایتون و متلب آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۰ روش رانگ-کوتا مرتبه چهار به همراه مثال و برنامه های پایتون و متلب آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۱ مقایسه سه روش در یک برنامه با پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۲ حل دستگاه معادلات دیفرانسیل به روش اویلر به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۳ حل دستگاه معادلات دیفرانسیل به روش رانگ کوتای مرتبه دو به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۴ حل دستگاه معادلات دیفرانسیل به روش رانگ کوتای مرتبه چهار به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۵ حل معادلات دیفرانسیل مرتبه دوم به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۶ حل نمادین و حل عددی معادلات دیفرانسیل مرتبه اول با پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۷ حل دستگاه معادلات خطی کلیات و ضرورت.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۸ عملیات سطری مقدماتی و دستگاه های بالا مثلثی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۹ روش حذفی گاوس به همراه برنامه های پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۰ روش گاوس ژوردن به همراه برنامه های پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۱ محورگیری جزئی در روش حذفی گاوس به همراه برنامه های پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۲ محاسبه وارون ماتریس با روش گاوس ژردن به همراه برنامه های پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۳ روش ژاکوبی به همراه برنامه های پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۴ روش گاوس سایدل به همراه برنامه های پایتون و متلب .pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۵ برازش کمترین مربعات داده هابه همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۶  تعاریف و مقدمات لازم برای آغاز بحث مقادیر ویژه ماتریس.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۷ قضیه کیلی هامیلتون و کاردبرهای آن.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۸  روش کریلف به همراه مثال و برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۹ روش لوری یر به همراه مثال و برنامه پایتون و متلب ۱.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۹۰ روش ضرایب نامعین به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۹۱ معرفی روش توانی.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۹۲ پیاده سازی روش توانی به همراه برنامه پایتون و متلب.pdf","type":"blob"},{"path":"Numerical-Analysis-and-Computational-Mathematics/README.md","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations","type":"tree"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations","type":"tree"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۱ توابع متناوب و معرفی سری فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۲ محاسبه ضرایب سری فوریه به همراه مثال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۳ مثال دیگری از محاسبه سری فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۴ استفاده از سری فوریه در محاسه سری‌ها.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۵ دو مثال دیگر از محاسبه سری به کمک سرس فرویه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۶ سری فوریه توابع زوج و فرد.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۷ شکل مختلط سری فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۸ شکل مختلط سری فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۹ کاربرد سری فوریه در حل معادلات دیفرانسیل معمولی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۰ تبدیلات فوریه متناهی و تبدیلات انتگرالی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۱ و ۰۱۲ همگرایی سری فوریه-تعاریف و قضایای لازم.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۳ همگرایی سری فوریه-تعاریف و قضایای لازم.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۳-۱ گسترش تناوبی زوج و فرد.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۴ نامساوی بسل و تساوی پارسوال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۵ همگرایی سری فوریه-بیان دو لم مورد نیاز.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۶ همگرایی سری فوریه - بیان قضیه و اثبات آن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۷ همگرایی یکنواخت سری فوریه - بیان قضیه و اثبات آن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۸ مشتق گیری و انتگرال گیری از سری فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۹ تعریف انتگرال فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۰ اثبات همگرایی انتگرال فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۱ امحاسبه انتگرال فوریه و رسم آن در متلب.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۲ یک مثال لز سری فوریه سینوسی و کسینوسی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۳ تساوی پارسوال به همراه چند مثال صفحات ۵۲ تا ۵۴ دستنویس.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۴ تبدیل فوریه تعریف و یک مثال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۵ برخی تبدیلات فوریه مهم و حل چند مثال از محاسبه تبدیل فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۶ قضایای مرتبط با تبدیل فوریه و کاربد آنها در حل مسایل.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۷ قضایای مرتبط با تبدیل فوریه - قضایای مشتق.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۸ قضایای مرتبط با تبدیل فوریه - قضایای اول و دوم انتقال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۹ قضایای مرتبط با تبدیل فوریه - قضیه مقیاس و قضیه پارسوال برای تبدیل فوریه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۰ قضایای مرتبط با تبدیل فوریه - کانولوشن و کاربردهای آن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۱ تبدلات فوریه سینوسی و کسینوسی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۲ تابع ضربه و دلتای دیراک.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۳ معادلات با مشتقات جزئی - معرفی و تعاریف لازم.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۴ حالات خاص معادلات با مشتقات جزئی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۵ انواع شرایط مرزی و معادلات کلاسیک.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۶ برخی خواص معادلات با مشتقات جزئی و حل یک مثال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۷ معادله اشتورم لیویل و فرم کانونی آن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۸ حل معادله کوشی اویلر و حل دستگاه اشتورم لیوویل.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۹ حل چند مثال از دستگاه اشتورم لیوویل.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۰ روش جداسازی متغیرها - پشتوانه ریاضی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۱ پیاده سازی روش جداسازی متغیرها.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۲ بسط تابع بر حسب توابه پایه ای متعامد و محاسبه ضرایب.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۳ حل معادله موج.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۴ حل یک مثال از معادلات مرتبه ۴.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۵ حل یک مثال تکمیلی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۶ حل مثالی دیگر.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۷ حل مثالی دیگر.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۸ معرفی و حل معادله لاپلاس.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۹ مثالی دیگر از معادله لاپلاس.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۵۰ روش دالامبر برای حل معادله موج.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۵۱ حل معادلات ناهمگن - معرفی و کلیات لازم.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۲ و ۵۳ پیاده سازی روش غیرهمگن به همگن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۴ حل یک مثال از معادلات ناهمگن با شرایط مرزی ناهمگن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۵ حل یک مثال دیگر از معادلات ناهمگن با شرایط مرزی ناهمگن.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۶ اصل دوهامل معرفی و کلیات.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۷ مثالی از اصل دوهامل.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۸ معرفی انواع معادله و معرفی معادله مشخصه.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۹ تعیین معادله کانپنیک برای حالت دلتای مثبت (معادلات هذلولوی).pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۰ تعیین معادله کانپنیک برای حالت دلتای صفر (معادلات سهموی).pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۱ تعیین معادله کانونیک برای حالت دلتای منفی (معادلات بیضوی).pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۲ حل معادلات هذلولوی با روش استاندارد سازی.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۳ حل معادلات سهموی با روش استاندارد سازی و تعریف مسایل کوشی و گورسا.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۴ روش حل مساله کوشی به یک مثال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۵ روش حل مساله گورسا به یک مثال.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۶ حل معادله لاپلاس بر ناحیه دایره ای.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۷ مثالی دیگر از معادلاه لاپلاس بر ناحیه دایره ای.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۸ حل معادله پواسون در دامنه بی کران.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۹ انتگرال پواسون و حل معادله حرارت در دامنه بی کران.pdf","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/README.md","type":"blob"},{"path":"Ordinary-and-Partial-Differential-Equations/README.md","type":"blob"},{"path":"Programming","type":"tree"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming","type":"tree"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_01.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_02.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_03.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_04.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_05.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_06.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_07.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_08.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_09.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_10.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_11.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_12.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_13.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_14.pdf","type":"blob"},{"path":"Programming/Fundamentals-of-Computers-and-Python-Programming/README.md","type":"blob"},{"path":"Programming/README.md","type":"blob"},{"path":"README.md","type":"blob"},{"path":"School-Mathematics","type":"tree"},{"path":"School-Mathematics/Hesaban-1-Grade-11","type":"tree"},{"path":"School-Mathematics/Hesaban-1-Grade-11/README.md","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۱ معرفی دنباله های حسابی و مفاهیم اولیه آن.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۲ مجموع جملات یک دنباله حسابی به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۳ درج واسطه حسابی میان دو عدد به همراه دو مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۴ نکات تکمیلی پیرامون دنباله های حسابی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۵ دنباله های هندسی - معرفی و مفاهیم اولیه.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۶ مجموع جملات دنیاله هندسی به همراه چنیدن مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۷ واسطه هندسی به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۸ حل چند مثال تکمیلی از دنباله های هندسی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۹ معادله درجه دوم معرفی و روش حل به همراه چند مثال مهم.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۰ رابطه میان ضرایب معادله و ریشه های معادله به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۱ تشکیل معادله درجه دوم با معلوم بودن ریشه ها به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۲ حل چند تمرین از تشکیل معادلات درجه دوم.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۳ معادلات قابل تبدیل به معادله درجه دو.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۴ نمودار تابع درجه دوم و نکات آن بخش اول.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۵ نمودار تابع درجه دوم و نکات آن بخش دوم.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۶ کاربرد تابع درجه دو در مسایل کاربردی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۷ حل معادلات به روش هندسی به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۸ حل معادلات گویا به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۹ معادلات گنگ به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۰ معرفی قدر مطلق و محاسبه عبارات شامل قدرمطلق.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۱ رسم نمودار توابع شامل قدر مطلق به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۲ حل معادلات شامل قدرمطلق به همرا چنیدن مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۳ حل نامعادلات شامل قدر مطلق به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۴ حل چند مثال از نامعادلات شامل قدر مطلق.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۵ دستگاه مختصات و فاصله دو نقطه از هم به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۶ مختصات نقطه وسط پاره خط به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۷ مختصات مرکز ثقل مثلث به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۸ معادله خط و شرط توازی و تعامد دو خط به همراه مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۹ حل چند تمرین از معادله خط.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۰ فاطله نقطه از خط به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۱ معرفی تابع به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۲ ضابطه تابع به همراه چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۳ حل چند مثال از تابع.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۴ توابع گویا - تعیین دامنه با چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۵ توابع گنگ - تعیین دامنه با چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۶ تعیین برد توابع به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۷ توابع پله ای و تابع جزء صحیح و خواص آن.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۸ چند چندین مثال درباره توابع جزء صحیح.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۹ رسم توابع شامل جزء صحیح به همراه مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۰ توابع یک یه یک به همراه مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۱ شکل رابطه ای تابع معکوس و وارون پذیری تابع.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۲ محاسبه تابع معکوس از روی ضابطه تابع.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۳ حل چند مثال از وارون تابع.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۴ اعمال روی توابع با چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۵ ترکیب توابع و تعیین دامنه آن با چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۶ بررسی برخی مسائل مهم از ترکیب توابع.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۷ چند نکته و تمرین پیرامون ترکیب توابع معکوس.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۸ توابع نمایی - معرفی و خواص تابع نمایی و بررسی نمودار آن.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۹ حل چند تمرین در ارتباط با توابع نمایی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۰ تابع لگاریتمی - تعریف - نمودار و چند رابطه مهم.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۱ تعیین دامنه توابع لگاریتمی با چند مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۲ حل چند مثال در زمینه وارون توابع لگاریتمی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۳ ویژگیهای لگاریتم و حل چندین تست.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۴ حل معادلات لگاریتمی به همرا حل چندین تست.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۵ حل چند تست دیگر در زمینه معادلات لگاریتمی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۶ مفهوم رادیان و ارتباط میان درجه و رادیان.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۷ محاسبه طول کمان مقابل به زاویه و مفهوم قطاع.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۸ گسترده مخروط و محاسبه مساحت جانبی مخروط.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۹ دایره مثلثاتی - جهت مثلثاتی و نسبت های مثلثاتی (ذخیره نشده).pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۰ جدول تغییرات نسبتهای مثلثاتی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۱محاسبه نسبتهای مثلثاتی منفی آلفا و دو پی مثبت منفی آلفا بر حسب آلفا.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۲ محاسبه نسبتهای مثلثاتی پی مثبت منفی آلفا و پی دوم مثبت منفی آلفا بر حسب آلفا.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۳ حل چندین مثال و تست کنکور جالب از محاسبه نسبتهای مثلثاتی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۴ توابع مثلثاتی و بررسی نمودار تابع سینوس و کسینوس.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۵ حل چندین تست درباره کاربرد نمودارهای سینوسی و کسینوسی.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۶ اتحادهای مثلثاتی به همراه چندین مثال.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۷ نسبتهای مثلثاتی مجموع و تفاضل دو زاویه.pdf","type":"blob"},{"path":"School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۸ نسبتهای مثلثاتی دو برار زاویه و نصف زاویه.pdf","type":"blob"},{"path":"School-Mathematics/README.md","type":"blob"},{"path":"category.html","type":"blob"},{"path":"index.html","type":"blob"},{"path":"logo.webp","type":"blob"}],"truncated":false}
+{
+  "tree": [
+    {
+      "path": ".github",
+      "type": "tree"
+    },
+    {
+      "path": ".github/scripts",
+      "type": "tree"
+    },
+    {
+      "path": ".github/scripts/update_manifests.py",
+      "type": "blob"
+    },
+    {
+      "path": ".github/workflows",
+      "type": "tree"
+    },
+    {
+      "path": ".github/workflows/update-resource-manifests.yml",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics",
+      "type": "tree"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1",
+      "type": "tree"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۱ تعریف تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۲ دامنه تابع و تعیین آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۳ برد تابع و تعیین آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۴ توابع یک به یک و پوشا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۵ اعمال روی توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۶ چند مثال از ترکیب توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۷ ترکیب توابع چندضابطه‌آی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۸ تابع معکوس معرفی و چگونگی محاسبه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۰۰۹ توابع صعودی نزولی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰ نمودار تابع-تابع جزء صحیح و قدرمطلق.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۰ همگرایی مطلق و همگرایی مشروط و سری های متناوب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۱ آزمون نسبت به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۲ آزمون ریشه به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۳ سری های توانی معرفی و تعاریف اولیه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۴ تعیین شعاع و بازه همگرای سری های توانی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۵ نمایش سری توانی توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۶ مشتق گیری و انتگرال گیری از سری های توانی و کاردهای آن .pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۷ سری تیلور و سری مک لورن - معرفی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۰۸ مثال هایی از کاربرد سری تیلور و مک لورنسری تیلور و سری مک لورن - معرفی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۱ توابع زوج و فرد و تقارن نمودارها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۲ توابع متناوب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۳ معرفی حد و تعریف شهودی و ریاضی حد.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۴ چند مثال از تعریف حد.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۵ حدهای یک طرفه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۶ قضایای حدی و قضیه افشردگی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۷ حد بی نهایت و حد در بی نهایت.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۸ توابع نمایی و توابع لگاریتمی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۱۹ چند حد خاص و کاربرد آنها در محاسبه حد برخی توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۰ رفع ابهام - بخش اول - معرفی و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۱ رفع ابهام - بخش دوم - چند مثال از محاسبه حد با رفع ابهام.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۲ رفع ابهام - بخش سوم - چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۳ توابع مثلثاتی و معکوس مثلثاتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۴ توابع هایپربولیک و معکوس آنها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۵ پیوستگی تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۶ چند مثال از پیوستگی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۷ قضیه مقدار میانی و بولتزانو و کاربردهای آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۸ تعریف مشتق.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۲۹ محاسبه مشتق - قضایای اصلی و قاعده زنجیره ای.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۰ محاسبه مشتق توابع مثلثاتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۱ قاعده هوپیتال معرفی و روش استفاده.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۲ مشتق توابع لگاریتمی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۳ مشتق توابع معکوس و توابع نمایی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۴ مشتق توابع هاپیربولیک به همرا چند مثال از قاعده هوپیتال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۵ مشتق توابع معکوس مثلثاتی به همراه مثالهای از قاعده هوپیتال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۶ کاربرد تابع لگاریتمی در محاسبه مشتق توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۷ صور مبهم نمایی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۸ مشتق توابع ضمنی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۳۹ مشتق مراتب بالاتر به همراه ۳ مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۰ دستور لایب نیتز برای محاسبه مشتق حاصل ضرب توابع به همراه ۲ مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۱ مشتق به عنوان نرخ تغییرات به همرا سه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۲ نرخ های وابسته به همراه ۲ مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۳ مفهوم خطی سازی به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۴ دیفرانسیل و کاربردهای آن به همراه دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۵ معرفی نقاط اکسترمم و قضیه فرما به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۶ آزمون مشتق اول به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۷ نقاط عطف و آزمون مشتق دوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۸ رسم نمودار توابع به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۴۹ ریاضی یک  کاربرد مشتق در اثبات اتحادها و نامساوی ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۰ کاربرد مشتق در بهینه سازی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۱ قضایای رول - لاگرانژ و کوشی به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۲ تعریف انتگرال معین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۳ خواص انتگرال معین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۴ انتگرال نامعین معرفی و مقدمات لازم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۶ استفاده از سری در محاسبه مجموع سری ها با چهار مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۷ روش جزء به جزء به همراه ۱۰ مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۸ محاسبه انتگرال توانهای توابع انژانت-کتانژانت-سکانت و کسکانت .pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۵۹ انتگرال هایی که توابع معکوس مثلثاتی می دهند.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۰ انتگرال توانهای سینوس و کسینوس و توانهای فرد سکانت و کسکانت.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۱ انتگرال گیری به تجزیه کسر-حالت اول.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۳ انتگرال گیری به تجزیه کسر-حالت دوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۴ انتگرال گیری به تجزیه کسر-حالت دوم و سوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۵  انتگرال گیری با جانشینی_ّ_های مثلثاتی حالت اول.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۶  انتگرال گیری با جانشینی_ّ_های مثلثاتی حالت دوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۷  انتگرال گیری با جانشینی_ های مثلثاتی حالت سوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۸ انتگرال_هایی که توابع معکوس هایپربولیک می دهند.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۶۹ انتگرال گیری از تپابع گویای مثلثاتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۰ انتگرال گیری از توابع رادیکالی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۱ انتگرال گیری از x^m(a+bx^n)^p.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۲ انتگرال گیری با تغیر متغیر اویلر.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۳ محاسبه سطح محصور بین دو منحنی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۴ محاسبه طول قوس منحنی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۵ محاسبه سطح محصور منحنی های پارامتری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۶ منحنی های پارامتری و پارامتری سازی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۷ روش cross section برای محاسبه حجم اجسام.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۸ محاسبه حجم حاصل از دوران سطح محصور نمودار.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۷۹ دستگاه مختصات قطبی و تبدیل بین دستگاه ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۰ رسم نمودارهای قطبی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۱ محاسبه سطح و طول قوس توابع قطبی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۲ اعداد مختلط - مقدمه، معرفی و چند مثال محاسباتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۳ نمایش اعداد مختلط در دستگاه دکارتی و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۴ دو مثال درباره اعداد مختلط و حل معادلات با ریشه .pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۵ نمایش قطبی اعداد مختلط به همراه مثال دو مثال درباره اعداد مختلط و حل معادلات با ریشه مختلط.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۶ دو مثال از کاربرد رابطه دموآور.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۷ قضیه دموآور و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۸ انتگرال های ناسره، معرفی حالت های مختلف.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۸۹ مثال هایی از محاسبه انتگرال های ناسره در حالات مختلف.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۰ آزمون مقایسه و آزمون مقایسه حدی برای انتگرال های ناسره.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۱ دنباله ها مقدمه - معرفی - تعاریف اولیه و  چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۲ همگرایی و واگرایی سری_.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۴ سری-معرفی و تعاریف اولیه به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۵ چند قضیه درباره همگرایی سری ها و سری هندسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۶ عملیات جبری روی سری ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۷ آزمون مقایسه و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۸ آزمون مقایسه  حدی و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Calculus-1/ریاضی یک درس ۹۹ آزمون انتگرال و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics",
+      "type": "tree"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۱ معرفی درس و تعریف گزاره و دامنه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۲ نمایش گزاره-ترکیب عطفی و فصلی و هم ارزی گزاره ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۳ گزاره های شرطی و دو شرطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۴ چند قضیه و اثباتی بدون استفاده از جدول درستی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۵ معرفی مجموعه و معرفی برخی نمادها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۶ معرفی سور عمومی - سور وجودی - صور صفر و نقیض آنها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۷ مفاهیم زیرمجموعه-اجتماع-اشتراک-تفاضل و متمم در مجموعه ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۸ حل چند مثال و قوانیم دمورگان - شرکت پذیری و پخشی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۰۹ قدر مطلق و بازه ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۰ معادلات - نامعادلات و تعیین علامت عبارات جبری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۱ مثلثات و اتحادهای مثلثاتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۲ نامعادات شامل قدر مطلق.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۳ استقرا ریاضی و روش استفاده از آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۴ مفهوم رابطه و تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۵ گراف تابع و تعیین دامنه توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۶ عملیات جبری روی توابع و توابع چند ضابطه ای.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/Pre-Mathematics/ریاضیات پیش دانشگاهی درس ۱۷ ترکیب توابع به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Calculus-and-University-Mathematics/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra",
+      "type": "tree"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals",
+      "type": "tree"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/README.MD",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۱ تعریف میدان به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۲ تعریف ماتریس و جمع ماتریس ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۳ ضرب ماتربس ها در هم و برخی ماتریس های خاص.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۴ ماتریس متقارن - پاد متقارن و معکوس ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۵ ماتریس  های بلوکی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۶ حل تمرین مربوط به ماتریس ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۷ دستگاه معادلات خطی - معرفی و چند تعریف.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۸ حل دستگاه معادلات خطی با اعمال سطری مقدماتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۰۹ ماتریس سطری پلکانی تحویل یافته به همرا یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۰ کاربرد ماتریس هاس سطری پلکانی در حل دستتگاه معادلات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۱ دستگاه معادلات همگن و جولب بدیهی و غیر بدیهی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۲ چند قضیه پیرامون دستگته معادلات همگن و ناهمگن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۳ ماتریس های مقدماتی - تعاریف و مفاهیم اولیه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۴ یک قضیه و محاسبه ماتریس وارون به کمک آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۵ حل چند تمرین مربوط به ماتریس ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۶ معرفی دترمینان و بسط لاپلاس برای محاسبه دترمینان.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۷ روش ساروس برای دترمینان ماتریس ۳ در ۳ و بیان یک مشکل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۸ قضایایی پیرامون خواص دترمینان بخش ۱.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۱۹ قضایایی پیرامون خواص دترمینان بخش ۲.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۰ محاسبه دترمینان ماتریس های بلوکی خاص.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۱ حل چند تمرین در ارتباط با دترمینان.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۲ خاصیت ضربی بودن دترمینان - بیان پیشنیازها و اثبات قضیه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۳ ارتباط میان دترمینان و معکوس پذیری ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۴ ماتریس الحاقی و ارتباط آن با معکوس ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۵ روش کرامر به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۶ فضاهای برداری - تعریف به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۷ تعریف زیرفضا - یک قضیه و چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۸ زیرفضا - جمع مستقیم به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۲۹ ذخیره نشد. مربوط به صفحات ۱۴۹ تا ۱۵۱ کتاب است.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۰ زیرفضای مولد یک فضا به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۱ استقلا خطی و وابستگی خطی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۲ و ۳۳ چند قضیه پیرامون مجموعه های مولد و استقلال خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۴ تعریف پایه فضای برداری به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۵ تعریف بعد فضای برداری به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۶ چند قضیه پیرامون پایه و بعد به همراه کاربرد آنها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۷ اثبات یک قضیه پیراموند بعد و پایه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۸ اثبات چند نتیجه پیرامون پایه و بعد فضاهای برداری به همرا دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۳۹ مختصات بردار نسبت به یک پایه به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۰ ارتباط میان مختصات دو پایه مرتب و یافتن ماتریس تغییر مختصات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۱ تبدیل مختصات یک مثال و یک قضیه مهم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۲ یک مثال از یافتن ماتریس تبدیل مختصات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۳ ارتباط میان استقلال خطی سطرها و ستون ها و وارون پذیری ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۴ فضاهای سطری و ستونی یک ماتریس و یک قضیه مهم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۵ یک قضیه و روش یافتن پایه برای فضاهای سطری و ستونی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۶ قضیه یکسان بودن بعد فضای سطری و ستونی ماتریس و تعریف رتبه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۷ مثالی از تعیین پایه برای فضای سطری ماتریس و تعیین رتبه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۸ یک قضیه مهم در ارتباط با فضای ستونی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۴۹ چند مثال از کاربرد قضیه درس قبل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۰ گسترش یه زیر مجموعه مسقل خطی به یک پایه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۱ دو قضیه پایانی فضاهای برداری و مثال از کاربرد آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۲ تعریف تبدیل خطی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۳ تبدیل ماتریسی و چند مثال محاسباتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۴ یک قضیه مهم و کاربرد آن در یافتن ضابطه تبدیل خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۵ یک قضیه مهم و کاربرد آن در یافتن ماتریس در تبدیل ماتریسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۶ فضای پوچ و برد تبیل خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۶ یافتن پایه برای فضای پوچ و فضای برد.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۷ پوچی و رتبه و ارتباط بین آنها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۸ اثبات قضیه ارتباط میان پوچی و رتبه تبدیل خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۵۹ حل تمرین از فضای پوچ و رتبه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۰ حل تمرین از پوچی و رتیه عملگر خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۱ حل تمرین از فضای پوچ و رتبه عملگر خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۲ ترکیب عملگرهای خطی و خواص آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۳ قضیه بعد فضای L(V,W).pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۴ تیدلات نامنفرد و اثبات یک قضیه مهم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۵ تبدیل معکوس به همراه قضیه و مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۶ دو قضیه مهم درباره تبدیلات خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۷ یک قضیه پرکاربرد از تبدلات خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۸ مفهوم یک ریختی و یک ریخت بودن فضاهای برداری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۶۹ چند مثال از یکریختی فضاهای برداری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۰ قضیه ای پیرامون ارتباط یکریختی دو فضا و پایه های آنها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۱ نمایش ماتریس تبدیل خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۲ حل چند مثال از یافتن ماتریس تبدیلات خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Linear-Algebra-and-Matrix-Fundamentals/جبرخطی درس ۷۳ یک تمرین اثباتی از ماتریس تبدیلات خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra",
+      "type": "tree"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/README.MD",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۱ مقدماتی و تعاریف لازم از جبرخطی بخش اول.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۲ مقدماتی و تعاریف لازم از جبرخطی بخش دوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۳ مقدماتی و تعاریف لازم از جبرخطی بخش سوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۴ دترمینان و خواص آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۵ حل دستگاه معادلات خطی - معرفی سه حالت خاص.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۶ روش حذفی گاوس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۷ تعداد عملیات لازم برای روش حذفی گاوس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۸ محورگیری جزيی ب همراه دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۰۹ محورگیری کلی و روش گاوس جردن به همراه دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۰ وجود و یکتایی تجزیه LU  ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۱ الگوریتم دولیتل برای تجزیه LU  ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۲ کاربرد تجزیه LU در حل دستگاه معادلات خطی با مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۳ ماتریس معین مثبت - تعاریف و مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۴ بیان و اثبات یک قضیه درباره ماتریس های معین مثبت.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۵ بیان و اثبات یک قضیه درباره ماتریس های مثبت معین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۶ تجزیه LL^H و تجزیه LDH^H  با مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۷  تجزیه چولسکی ماتریس های متقارن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۸ نرم های ماتریسی - تعریف به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۱۹ هم ارزی نرمها و نامساوی کوشی شوارتز.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۰ نرم های ماتریس و نرم طبیعی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۱ ماتریس غالب قطری و دستگاه های خوش وضع و بد وضع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۲ اثبات یک لم و یک قضیه در زمینه اختلال در دستگاه ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۳ خواص عدد حالت و دو نتیجه از قضیه قبل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۴ دو مثال از کاربرد قضیه قبل در بررسی اختلال دستگاه ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۵ تعاریف و مقدمات لازم برای آغاز بحث مقادیر ویژه ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۶ یک قضیه مهم درباره مجموع و حاصل ضرب مقادیر ویژه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۷ یک مثال از کاربرد قضیه درس قبل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۸ برخی تعاریف و قضایا لازم پیرامون مقادیر ویژه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۲۹ قضیه استقلا طی بردارهای ویژه متناظر با مقادیر ویژه متمایز.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۰ ماتریس های قطری شندنی و قضایای مربوط به آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۱ قضیه اصلی مقادیر ویژه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۲ قضیه کیلی هامیلتون و کاربرد آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۳ قضیه گرشگورین و کاربرد آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۴ ادامه قضایای مربوط به مقادیر ویژه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۵ روش کریلف به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۶ روش لورییر.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۷ روش ضرایب نامعین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۸ روش توانی - اثبات قضیه اصلی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۳۹ روش توانی - پیاده سازی روش و دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۰ روش ژاکوبی - معرفی روش.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۱ پیاده سازی روش ژاکوبی به همراه دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۲ مقادی ویژه ماتریس سه قطری متقارن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۳ و ۴۴ روش گیونز برای سه قطری کردن ماتریس های متقارن - بخش ۱.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۵ روش LR.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۶ روش متعامدسازی گرام اشمیت به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۷ تجزیه QR ماتریس به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۸ روش QR.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۴۹ روش ژاکوبی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۵۰ روش گاوس سایدل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۵۱ همگرایی روشهای تکراری بخش ۱.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/Numerical-Linear-Algebra/جبرخطی عددی درس ۵۲ همگرایی روشهای تکراری بخش ۲.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Linear-Algebra/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics",
+      "type": "tree"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus",
+      "type": "tree"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۱ محاسبات عددی چیست و ورود به مبحث خطا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۲ منابع خطا و معرفی دو  نوع اصلی خطا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۳ خطای مطلق و خطای نسبی تقریب و کاربرد آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۴ یک مثال کامپیوتری از کاربرد خطای نسبی با پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۵ نمایش ممیز شناور اعداد و مفاهیم Overflow و Underflow در کامپیوتر.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۶ گرد کردن اعداد و خطای کرد کردن و یافتن اپسیلون ماشین با پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۷ اشکال مختلف خطای گرد کردن به همراه مثال با پایتون.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۸ خطای برشی به همراه یک مثال از اثز خطای برشی با پایتون.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۰۹ یک مثال از رسم نمودار با پایتون و خطای برشی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۰ خطای حاصل از جمع و تفریق دو مقدار اعشاری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۱ خطای ناشی از ضرب دو مقدار اعشاری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۲ خطای ناشی از ضرب سه مقدار اعشاری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۳ خطای ناشی از خروجی توابع چند متغیره.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۴ جایابی ریشه های معادلات غیرخطی و ضرورت استفاده از روش های عددی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۵ روش های عددی و ویژگی های آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۶ معیار توقف روش های عددی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۷ روش دوبخشی به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۸ نکاتی پیرامون روش دو بخشی و تعیین تعداد تکرار لازم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۱۹ مثالی از روش دوبخشی به همراه برنامه های پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۰ روش نابجایی معرفی روش و تعبیر هندسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۱ برنامه پایتون و متلب روش نابجایی به همراه یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۲ مفهوم نقطه ثابت و تعبیر هندسی آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۳ قضیه نقطه ثابت و شرط یکتایی آن به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۴ شرح روش نقطه ثابت و تعبیر هندسی آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۵ برنامه روش نقطه ثابت با پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۶ تعریف مرتبه همگرایی و محاسبه مرتبه همگرایی روش نقطه ثابت.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۷ روش نیوتون رافسون معرفی روش و تعبیر هندسی به همراه یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۸ برنامه پایتون و متلب روش نیوتون رافسون.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۲۹ شرط همگرایی روش نیوتون و مرتبه همگرایی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۰ معرفی روش وتری.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۱ یافتن ریشه مکرر از مرتبه تکرار معلوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۲ یافتن ریشه مکرر از مرتبه تکرار نامعلوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۳ معرفی درونیبای و تعریف چندجمله ای درونیاب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۴ چندجمله ای درونیاب ثابت و خطی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۵ روش ضرایب نامعین -  کلیات و بیان روش.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۶ حل یک مثال از روش ضرایب نامعین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۷ برنامه پایتون و متلب درونیابی با روش ضرایب نامعین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۸ ایده کلی درونیابی لاگرانژ.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۳۹ قضیه اصلی درونیابی به روش لاگرانژ.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۰ مثالی از محاسبه چندجمله ای درونیاب لاگرانژ.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۱ برنامه پایتون و متلب روش درونیابی لاگرانژ به روش دستی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۲ درونیابی لاگرانژ با استفاده از کتابخانه های پایتون.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۳ تعریف تقسیم تفاضلات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۴ چندجمله ای نیوتون با استفاده از تقسیم تفاضلات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۵ برنامه پایتون و متلب محاسبه جدول تقسیم تفاضلات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۶ برنامه محاسبه درونیاب نیوتون با پایتون و متلب به روش دستی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۷ تفاضلات پیشرو و برنامه پایتون و متلب تولید جدول آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۸ یک مثال از یافتن مقدار تقریب در یک عدد با روش تفاضلات پیشرو.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۴۹ مثالی از یافتن درونیاب پیشرو به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۰ خطای درونیابی و یک مثال از یافتن کران بالای خطای درونیابی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۱ انتگرال گیری عددی معرفی روش ضرایب نامعین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۲ روش مستطیلی و برنامه پایتون و متلب آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۳ روش ذوزنقه ای به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۴ روش سیمپسون به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۵ یک مثال عددی و مقایسه بین سه روش.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۶ انتکرال گیری عددی به کمک درونیاب لاگرانژ و محاسبه روش ذوزنقه ای.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۷ فرمول سیمپسون با درونیاب لاگرانژ و فرمول کلی بسته نیوتون کاتس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۸ محاسبه ضرایب روش نیوتون کاتس و روش محاسبه خطای روش.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۵۹ محاسبه روش نیوتون کاتس دو نقطه ای به همراه خطای روش.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۰ محاسبه روش نیوتون کاتس سه نقطه ای به همراه خطای روش.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۱ انتگرال گیری ذوزنقه ای مرکب به همراه برنامه های پایتون و متلب آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۲ انتگرال گیری سیمپسون مرکب به همراه برنامه های پایتون و متلب آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۳ ایده کلی روش انتگرال گیری گاوسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۴ انتگرال گیری گاوس دو نقطه ای به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۵ یافتن فرمول های انتگرال گیری گاوس با استفاده از توابع لژاندر.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۶ خطای انتگرال گیری گاوسی و روش گاوس سه نقطه ای به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۷ حل عددی معادلات دیفرنسیل معمولی معرفی و ضرورت استفاده از آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۸ روش تیلور و اویلز به همراه مثال و برنامه پایتون و متلب آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۶۹ روش رانگ-کوتا مرتبه دو به همراه مثال و برنامه های پایتون و متلب آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۰ روش رانگ-کوتا مرتبه چهار به همراه مثال و برنامه های پایتون و متلب آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۱ مقایسه سه روش در یک برنامه با پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۲ حل دستگاه معادلات دیفرانسیل به روش اویلر به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۳ حل دستگاه معادلات دیفرانسیل به روش رانگ کوتای مرتبه دو به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۴ حل دستگاه معادلات دیفرانسیل به روش رانگ کوتای مرتبه چهار به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۵ حل معادلات دیفرانسیل مرتبه دوم به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۶ حل نمادین و حل عددی معادلات دیفرانسیل مرتبه اول با پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۷ حل دستگاه معادلات خطی کلیات و ضرورت.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۸ عملیات سطری مقدماتی و دستگاه های بالا مثلثی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۷۹ روش حذفی گاوس به همراه برنامه های پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۰ روش گاوس ژوردن به همراه برنامه های پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۱ محورگیری جزئی در روش حذفی گاوس به همراه برنامه های پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۲ محاسبه وارون ماتریس با روش گاوس ژردن به همراه برنامه های پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۳ روش ژاکوبی به همراه برنامه های پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۴ روش گاوس سایدل به همراه برنامه های پایتون و متلب .pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۵ برازش کمترین مربعات داده هابه همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۶  تعاریف و مقدمات لازم برای آغاز بحث مقادیر ویژه ماتریس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۷ قضیه کیلی هامیلتون و کاردبرهای آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۸  روش کریلف به همراه مثال و برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۸۹ روش لوری یر به همراه مثال و برنامه پایتون و متلب ۱.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۹۰ روش ضرایب نامعین به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۹۱ معرفی روش توانی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Computaional-Mathematics-New-Syllabus/محاسبات عددی درس ۹۲ پیاده سازی روش توانی به همراه برنامه پایتون و متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations",
+      "type": "tree"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations",
+      "type": "tree"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۱ توابع متناوب و معرفی سری فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۲ محاسبه ضرایب سری فوریه به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۳ مثال دیگری از محاسبه سری فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۴ استفاده از سری فوریه در محاسه سری‌ها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۵ دو مثال دیگر از محاسبه سری به کمک سرس فرویه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۶ سری فوریه توابع زوج و فرد.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۷ شکل مختلط سری فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۸ شکل مختلط سری فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۰۹ کاربرد سری فوریه در حل معادلات دیفرانسیل معمولی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۰ تبدیلات فوریه متناهی و تبدیلات انتگرالی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۱ و ۰۱۲ همگرایی سری فوریه-تعاریف و قضایای لازم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۳ همگرایی سری فوریه-تعاریف و قضایای لازم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۳-۱ گسترش تناوبی زوج و فرد.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۴ نامساوی بسل و تساوی پارسوال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۵ همگرایی سری فوریه-بیان دو لم مورد نیاز.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۶ همگرایی سری فوریه - بیان قضیه و اثبات آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۷ همگرایی یکنواخت سری فوریه - بیان قضیه و اثبات آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۸ مشتق گیری و انتگرال گیری از سری فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۱۹ تعریف انتگرال فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۰ اثبات همگرایی انتگرال فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۱ امحاسبه انتگرال فوریه و رسم آن در متلب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۲ یک مثال لز سری فوریه سینوسی و کسینوسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۳ تساوی پارسوال به همراه چند مثال صفحات ۵۲ تا ۵۴ دستنویس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۴ تبدیل فوریه تعریف و یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۵ برخی تبدیلات فوریه مهم و حل چند مثال از محاسبه تبدیل فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۶ قضایای مرتبط با تبدیل فوریه و کاربد آنها در حل مسایل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۷ قضایای مرتبط با تبدیل فوریه - قضایای مشتق.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۸ قضایای مرتبط با تبدیل فوریه - قضایای اول و دوم انتقال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۲۹ قضایای مرتبط با تبدیل فوریه - قضیه مقیاس و قضیه پارسوال برای تبدیل فوریه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۰ قضایای مرتبط با تبدیل فوریه - کانولوشن و کاربردهای آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۱ تبدلات فوریه سینوسی و کسینوسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۲ تابع ضربه و دلتای دیراک.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۳ معادلات با مشتقات جزئی - معرفی و تعاریف لازم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۴ حالات خاص معادلات با مشتقات جزئی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۵ انواع شرایط مرزی و معادلات کلاسیک.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۶ برخی خواص معادلات با مشتقات جزئی و حل یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۷ معادله اشتورم لیویل و فرم کانونی آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۸ حل معادله کوشی اویلر و حل دستگاه اشتورم لیوویل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۳۹ حل چند مثال از دستگاه اشتورم لیوویل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۰ روش جداسازی متغیرها - پشتوانه ریاضی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۱ پیاده سازی روش جداسازی متغیرها.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۲ بسط تابع بر حسب توابه پایه ای متعامد و محاسبه ضرایب.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۳ حل معادله موج.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۴ حل یک مثال از معادلات مرتبه ۴.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۵ حل یک مثال تکمیلی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۶ حل مثالی دیگر.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۷ حل مثالی دیگر.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۸ معرفی و حل معادله لاپلاس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۴۹ مثالی دیگر از معادله لاپلاس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۵۰ روش دالامبر برای حل معادله موج.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۰۵۱ حل معادلات ناهمگن - معرفی و کلیات لازم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۲ و ۵۳ پیاده سازی روش غیرهمگن به همگن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۴ حل یک مثال از معادلات ناهمگن با شرایط مرزی ناهمگن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۵ حل یک مثال دیگر از معادلات ناهمگن با شرایط مرزی ناهمگن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۶ اصل دوهامل معرفی و کلیات.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۷ مثالی از اصل دوهامل.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۸ معرفی انواع معادله و معرفی معادله مشخصه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۵۹ تعیین معادله کانپنیک برای حالت دلتای مثبت (معادلات هذلولوی).pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۰ تعیین معادله کانپنیک برای حالت دلتای صفر (معادلات سهموی).pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۱ تعیین معادله کانونیک برای حالت دلتای منفی (معادلات بیضوی).pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۲ حل معادلات هذلولوی با روش استاندارد سازی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۳ حل معادلات سهموی با روش استاندارد سازی و تعریف مسایل کوشی و گورسا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۴ روش حل مساله کوشی به یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۵ روش حل مساله گورسا به یک مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۶ حل معادله لاپلاس بر ناحیه دایره ای.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۷ مثالی دیگر از معادلاه لاپلاس بر ناحیه دایره ای.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۸ حل معادله پواسون در دامنه بی کران.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/PDE درس ۶۹ انتگرال پواسون و حل معادله حرارت در دامنه بی کران.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/Partial-Differential-Equations/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Ordinary-and-Partial-Differential-Equations/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Programming",
+      "type": "tree"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming",
+      "type": "tree"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_01.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_02.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_03.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_04.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_05.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_06.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_07.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_08.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_09.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_10.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_11.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_12.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_13.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/Lecture_14.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/Fundamentals-of-Computers-and-Python-Programming/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Programming/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "README.md",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics",
+      "type": "tree"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11",
+      "type": "tree"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۱ معرفی دنباله های حسابی و مفاهیم اولیه آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۲ مجموع جملات یک دنباله حسابی به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۳ درج واسطه حسابی میان دو عدد به همراه دو مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۴ نکات تکمیلی پیرامون دنباله های حسابی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۵ دنباله های هندسی - معرفی و مفاهیم اولیه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۶ مجموع جملات دنیاله هندسی به همراه چنیدن مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۷ واسطه هندسی به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۸ حل چند مثال تکمیلی از دنباله های هندسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۰۹ معادله درجه دوم معرفی و روش حل به همراه چند مثال مهم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۰ رابطه میان ضرایب معادله و ریشه های معادله به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۱ تشکیل معادله درجه دوم با معلوم بودن ریشه ها به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۲ حل چند تمرین از تشکیل معادلات درجه دوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۳ معادلات قابل تبدیل به معادله درجه دو.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۴ نمودار تابع درجه دوم و نکات آن بخش اول.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۵ نمودار تابع درجه دوم و نکات آن بخش دوم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۶ کاربرد تابع درجه دو در مسایل کاربردی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۷ حل معادلات به روش هندسی به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۸ حل معادلات گویا به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۱۹ معادلات گنگ به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۰ معرفی قدر مطلق و محاسبه عبارات شامل قدرمطلق.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۱ رسم نمودار توابع شامل قدر مطلق به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۲ حل معادلات شامل قدرمطلق به همرا چنیدن مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۳ حل نامعادلات شامل قدر مطلق به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۴ حل چند مثال از نامعادلات شامل قدر مطلق.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۵ دستگاه مختصات و فاصله دو نقطه از هم به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۶ مختصات نقطه وسط پاره خط به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۷ مختصات مرکز ثقل مثلث به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۸ معادله خط و شرط توازی و تعامد دو خط به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۲۹ حل چند تمرین از معادله خط.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۰ فاطله نقطه از خط به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۱ معرفی تابع به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۲ ضابطه تابع به همراه چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۳ حل چند مثال از تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۴ توابع گویا - تعیین دامنه با چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۵ توابع گنگ - تعیین دامنه با چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۶ تعیین برد توابع به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۷ توابع پله ای و تابع جزء صحیح و خواص آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۸ چند چندین مثال درباره توابع جزء صحیح.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۳۹ رسم توابع شامل جزء صحیح به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۰ توابع یک یه یک به همراه مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۱ شکل رابطه ای تابع معکوس و وارون پذیری تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۲ محاسبه تابع معکوس از روی ضابطه تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۳ حل چند مثال از وارون تابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۴ اعمال روی توابع با چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۵ ترکیب توابع و تعیین دامنه آن با چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۶ بررسی برخی مسائل مهم از ترکیب توابع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۷ چند نکته و تمرین پیرامون ترکیب توابع معکوس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۸ توابع نمایی - معرفی و خواص تابع نمایی و بررسی نمودار آن.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۴۹ حل چند تمرین در ارتباط با توابع نمایی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۰ تابع لگاریتمی - تعریف - نمودار و چند رابطه مهم.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۱ تعیین دامنه توابع لگاریتمی با چند مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۲ حل چند مثال در زمینه وارون توابع لگاریتمی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۳ ویژگیهای لگاریتم و حل چندین تست.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۴ حل معادلات لگاریتمی به همرا حل چندین تست.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۵ حل چند تست دیگر در زمینه معادلات لگاریتمی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۶ مفهوم رادیان و ارتباط میان درجه و رادیان.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۷ محاسبه طول کمان مقابل به زاویه و مفهوم قطاع.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۸ گسترده مخروط و محاسبه مساحت جانبی مخروط.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۵۹ دایره مثلثاتی - جهت مثلثاتی و نسبت های مثلثاتی (ذخیره نشده).pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۰ جدول تغییرات نسبتهای مثلثاتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۱محاسبه نسبتهای مثلثاتی منفی آلفا و دو پی مثبت منفی آلفا بر حسب آلفا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۲ محاسبه نسبتهای مثلثاتی پی مثبت منفی آلفا و پی دوم مثبت منفی آلفا بر حسب آلفا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۳ حل چندین مثال و تست کنکور جالب از محاسبه نسبتهای مثلثاتی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۴ توابع مثلثاتی و بررسی نمودار تابع سینوس و کسینوس.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۵ حل چندین تست درباره کاربرد نمودارهای سینوسی و کسینوسی.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۶ اتحادهای مثلثاتی به همراه چندین مثال.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۷ نسبتهای مثلثاتی مجموع و تفاضل دو زاویه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/Hesaban-1-Grade-11/حسابان یازدهم درس ۰۶۸ نسبتهای مثلثاتی دو برار زاویه و نصف زاویه.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "School-Mathematics/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "about.html",
+      "type": "blob"
+    },
+    {
+      "path": "category.html",
+      "type": "blob"
+    },
+    {
+      "path": "index.html",
+      "type": "blob"
+    },
+    {
+      "path": "logo.webp",
+      "type": "blob"
+    },
+    {
+      "path": "publications-tree.json",
+      "type": "blob"
+    },
+    {
+      "path": "publications.html",
+      "type": "blob"
+    },
+    {
+      "path": "resources-tree.json",
+      "type": "blob"
+    }
+  ],
+  "truncated": false
+}
