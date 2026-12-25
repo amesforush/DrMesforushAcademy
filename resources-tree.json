@@ -2119,6 +2119,14 @@
     {
       "path": "resources-tree.json",
       "type": "blob"
+    },
+    {
+      "path": "robots.txt",
+      "type": "blob"
+    },
+    {
+      "path": "sitemap.xml",
+      "type": "blob"
     }
   ],
   "truncated": false
