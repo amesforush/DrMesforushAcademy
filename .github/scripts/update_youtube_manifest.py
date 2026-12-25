@@ -74,9 +74,9 @@ def main():
         "playlistCount": len(playlists),
         "playlists": playlists,
     }
-    with open("videos.json", "w", encoding="utf-8", newline="\\n") as file:
+    with open("videos.json", "w", encoding="utf-8", newline="\n") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
-        file.write("\\n")
+        file.write("\n")
     print(f"Updated videos.json with {len(playlists)} public playlists.")
 
 if __name__ == "__main__":
