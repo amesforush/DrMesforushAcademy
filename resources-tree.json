@@ -13,11 +13,19 @@
       "type": "blob"
     },
     {
+      "path": ".github/scripts/update_youtube_manifest.py",
+      "type": "blob"
+    },
+    {
       "path": ".github/workflows",
       "type": "tree"
     },
     {
       "path": ".github/workflows/update-resource-manifests.yml",
+      "type": "blob"
+    },
+    {
+      "path": ".github/workflows/update-youtube-playlists.yml",
       "type": "blob"
     },
     {
@@ -2126,6 +2134,14 @@
     },
     {
       "path": "sitemap.xml",
+      "type": "blob"
+    },
+    {
+      "path": "videos.html",
+      "type": "blob"
+    },
+    {
+      "path": "videos.json",
       "type": "blob"
     }
   ],
