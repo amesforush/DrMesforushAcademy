@@ -7,8 +7,7 @@ import urllib.request
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-def get_tree(repository, branch):
-    url = f"{API}/repos/{repository}/git/trees/{branch}?recursive=1"
+def api_get(url):
     headers = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
@@ -19,6 +18,11 @@ def get_tree(repository, branch):
     request = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(request, timeout=60) as response:
         return json.load(response)
+
+def get_tree(repository, branch):
+    branch_info = api_get(f"{API}/repos/{repository}/branches/{branch}")
+    tree_sha = branch_info["commit"]["commit"]["tree"]["sha"]
+    return api_get(f"{API}/repos/{repository}/git/trees/{tree_sha}?recursive=1")
 
 def write_json(path, payload):
     with open(path, "w", encoding="utf-8", newline="\n") as file:
