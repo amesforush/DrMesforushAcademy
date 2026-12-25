@@ -10,7 +10,7 @@ Welcome to the educational resources repository of **Dr. Mesforush Academy**. Th
 |---|---|
 | [Linear Algebra](./Linear-Algebra/) | Linear Algebra and Matrix Fundamentals, Numerical Linear Algebra 
 | [Ordinary and Partial Differential Equations](./Ordinary-and-Partial-Differential-Equations) | Partial Differential Equations
-| [Calculus and University Mathematics](./Calculus-and-University-Mathematics) | Pre Mathematics, Calculu 1
+| [Calculus and University Mathematics](./Calculus-and-University-Mathematics) | Pre Mathematics, Calculus 1
 | [School Mathematics](./School-Mathematics) | Hesaban (1) Grade 11
 | [Programming](./Programming) | Fundamentals of Computers and Python Programming
 | [Numerical Analysis and Computational Mathematics](./Numerical-Analysis-and-Computational-Mathematics) | Computaional Mathematics-New Syllabus
