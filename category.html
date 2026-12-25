@@ -75,7 +75,7 @@ function addFileGroups(parent,files){
 function folderNode(path,entries){
  const direct=entries.filter(x=>x.type==="blob"&&x.path.slice(0,x.path.lastIndexOf("/"))===path);
  const sub=sortByName(entries.filter(x=>x.type==="tree"&&x.path.slice(0,x.path.lastIndexOf("/"))===path));
- const d=node("details","resource-folder");const s=node("summary","",path.split("/").pop().replaceAll("-"," "));
+ const d=node("details","resource-folder");const folderTranslations={"Calculus-1":"حسابان ۱","Pre-Mathematics":"پیش‌نیازهای ریاضی","Linear-Algebra-and-Matrix-Fundamentals":"مبانی جبر خطی و ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Partial-Differential-Equations":"معادلات دیفرانسیل جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی پایتون","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"ریاضیات محاسباتی ـ سرفصل جدید"};const folderName=path.split("/").pop();const s=node("summary","",folderTranslations[folderName]||folderName.replaceAll("-"," "));
  s.append(node("span","resource-folder-count",direct.length+" فایل"));d.append(s);
  const body=node("div","resource-children");
  sub.forEach(x=>body.append(folderNode(x.path,entries)));
