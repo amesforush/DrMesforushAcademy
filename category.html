@@ -59,8 +59,8 @@ function node(tag,cls,txt){const el=document.createElement(tag);if(cls)el.classN
 function gh(path,folder){return "https://github.com/amesforush/DrMesforushAcademy/"+(folder?"tree":"blob")+"/main/"+path.split("/").map(encodeURIComponent).join("/");}
 function sortByName(list){return list.sort((a,b)=>a.path.split("/").pop().localeCompare(b.path.split("/").pop(),"en",{sensitivity:"base"}));}
 function addFileGroups(parent,files){
- const pdfs=sortByName(files.filter(x=>/\\.pdf$/i.test(x.path)));
- const others=sortByName(files.filter(x=>!/\\.pdf$/i.test(x.path)));
+ const pdfs=sortByName(files.filter(x=>/\.pdf$/i.test(x.path)));
+ const others=sortByName(files.filter(x=>!/\.pdf$/i.test(x.path)));
  [[ "فایل‌های PDF",pdfs ],[ "سایر فایل‌ها",others ]].forEach(([label,items])=>{
   if(!items.length)return;
   const group=node("section","resource-file-group");
