@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معرفی بخش‌های کتابخانه | آکادمی دکتر مس‌فروش</title>
+<style>
+:root{--green:#123d32;--green2:#1d5b49;--gold:#c69a43;--ink:#24332e;--muted:#66756f;--paper:#f5f7f5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:2}
+.wrap{width:min(1080px,92%);margin:auto}header{background:#fff;border-bottom:1px solid #e4e9e5}
+.top{display:flex;align-items:center;gap:16px;padding:14px 0}.logo{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:12px;padding:4px}.brand{font-weight:700;color:var(--green);font-size:18px}.brand small{display:block;color:var(--muted);font-size:11px;direction:ltr;text-align:right}
+main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:linear-gradient(135deg,#123d32,#23634f);color:#fff;border-radius:22px;padding:34px 36px;box-shadow:0 12px 30px #173e3020}.eyebrow{color:#f0d99e;font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:#e3eee8;max-width:760px}.section-title{margin:34px 0 14px;font-size:21px;color:var(--green)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{display:block;background:#fff;border:1px solid #e4eae5;border-radius:16px;padding:20px;text-decoration:none;color:inherit;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#c9ad70;box-shadow:0 10px 24px #173e3010}.card h3{margin:0 0 7px;color:var(--green);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.action{display:inline-block;margin-top:24px;padding:11px 20px;background:var(--gold);color:#172d25;border-radius:10px;text-decoration:none;font-weight:700}
+.note{margin-top:24px;color:var(--muted);font-size:13px}footer{background:#123d32;color:#dce9e2;padding:18px 0;font-size:13px}
+@media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
+</style></head>
+<body>
+<header><div class="wrap top"><img class="logo" src="logo.webp" alt="لوگوی آکادمی"><div class="brand">آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></div></div></header>
+<main class="wrap">
+<a class="back" href="index.html#library">← بازگشت به کتابخانه آموزشی</a>
+<section class="hero"><div class="eyebrow">کتابخانه آموزشی آکادمی</div><h1 id="title">عنوان بخش</h1><p id="description"></p></section>
+<h2 class="section-title">زیر‌بخش‌های این حوزه</h2>
+<div class="cards" id="subsections"></div>
+<a class="action" id="browse" href="#" target="_blank" rel="noopener">مشاهده همه منابع این بخش در GitHub</a>
+<p class="note">با انتخاب هر زیر‌بخش، به فایل‌ها و منابع همان پوشه هدایت می‌شوید. فایل‌های PDF در مرورگر قابل مشاهده هستند.</p>
+</main>
+<footer><div class="wrap">© آکادمی دکتر مس‌فروش</div></footer>
+<script>
+const data={
+"linear-algebra":{title:"جبر خطی",description:"در این بخش، منابع آموزشی مرتبط با مبانی جبر خطی، ماتریس‌ها و روش‌های عددی جبر خطی گردآوری شده‌اند.",path:"Linear-Algebra",items:[["مبانی جبر خطی و ماتریس‌ها","مفاهیم پایه جبر خطی و مباحث ماتریسی.","Linear-Algebra-and-Matrix-Fundamentals"],["جبر خطی عددی","موضوعات و روش‌های محاسباتی جبر خطی.","Numerical-Linear-Algebra"]]},
+"differential-equations":{title:"معادلات دیفرانسیل",description:"این بخش به منابع مربوط به معادلات دیفرانسیل و کاربردهای آن‌ها اختصاص دارد.",path:"Ordinary-and-Partial-Differential-Equations",items:[["معادلات دیفرانسیل جزئی","جزوه‌ها و منابع آموزشی معادلات دیفرانسیل جزئی.","Partial-Differential-Equations"]]},
+"calculus":{title:"حسابان و ریاضیات دانشگاهی",description:"منابع این بخش از مباحث پیش‌نیاز ریاضی تا حساب دیفرانسیل و انتگرال را در بر می‌گیرند.",path:"Calculus-and-University-Mathematics",items:[["پیش‌نیازهای ریاضی","مباحث پایه و پیش‌نیاز برای ورود به ریاضیات دانشگاهی.","Pre-Mathematics"],["حسابان ۱","منابع آموزشی درس حسابان ۱.","Calculus-1"]]},
+"school-math":{title:"ریاضیات مدرسه",description:"مجموعه‌ای از منابع آموزشی ریاضیات دوره مدرسه، با تمرکز بر محتوای درسی و تمرین‌ها.",path:"School-Mathematics",items:[["حسابان ۱ ـ پایه یازدهم","منابع مربوط به درس حسابان ۱ پایه یازدهم.","Hesaban-1-Grade-11"]]},
+"programming":{title:"برنامه‌نویسی",description:"این بخش برای منابع آموزش مبانی کامپیوتر و برنامه‌نویسی در نظر گرفته شده است.",path:"Programming",items:[["مبانی کامپیوتر و برنامه‌نویسی Python","آشنایی با مبانی کامپیوتر و مفاهیم برنامه‌نویسی با پایتون.","Fundamentals-of-Computers-and-Python-Programming"]]},
+"numerical-math":{title:"آنالیز عددی و ریاضیات محاسباتی",description:"منابع این بخش به روش‌های عددی، محاسبات علمی و ریاضیات محاسباتی می‌پردازند.",path:"Numerical-Analysis-and-Computational-Mathematics",items:[["ریاضیات محاسباتی ـ سرفصل جدید","منابع آموزشی ریاضیات محاسباتی بر اساس سرفصل جدید.","Computaional-Mathematics-New-Syllabus"]]}
+};
+const key=new URLSearchParams(location.search).get("subject"),item=data[key]||data["linear-algebra"];
+document.title=item.title+" | آکادمی دکتر مس‌فروش";
+document.getElementById("title").textContent=item.title;
+document.getElementById("description").textContent=item.description;
+document.getElementById("browse").href="https://github.com/amesforush/DrMesforushAcademy/tree/main/"+item.path;
+document.getElementById("subsections").innerHTML=item.items.map(x=>'<a class="card" target="_blank" rel="noopener" href="https://github.com/amesforush/DrMesforushAcademy/tree/main/'+item.path+'/'+x[2]+'"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></a>').join("");
+</script></body></html>
