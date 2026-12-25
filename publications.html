@@ -46,7 +46,12 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  let entries=[],active="all";
  const clean=s=>s.replace(/\\n/g," ").replace(/\s+/g," ").trim();
  const urlFor=p=>rawBase+p.split("/").map(encodeURIComponent).join("/");
- const titleFor=p=>clean(p.split("/").pop().replace(/\.pdf$/i,"").replace(/[-_]/g," "));
+ const bookTitles={
+  "MATLAB_A4.pdf":"راهنمای خودآموز MATLAB ـ نسخه A4",
+  "MATLAB_A5.pdf":"راهنمای خودآموز MATLAB ـ نسخه A5",
+  "An-Introduction-to-the-Finite-Element-Method.pdf":"مقدمه‌ای بر روش عناصر متناهی"
+ };
+ const titleFor=p=>{const file=p.split("/").pop();return bookTitles[file]||clean(file.replace(/\\.pdf$/i,"").replace(/[-_]/g," "));};
  function card(file,kind){
   const a=document.createElement("a");a.className="item";a.href=urlFor(file.path);a.target="_blank";a.rel="noopener";
   const icon=document.createElement("span");icon.className="symbol";icon.textContent="PDF";
