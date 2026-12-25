@@ -31,6 +31,21 @@
     footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid var(--line);padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}footer a{color:#f0d7a5}
     @media(max-width:760px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{gap:15px;flex-wrap:wrap}.hero{padding:55px 0}.grid{grid-template-columns:1fr 1fr}.about-box{grid-template-columns:1fr}}
     @media(max-width:480px){.grid{grid-template-columns:1fr}.card{padding:19px}section{padding:43px 0}}
+
+    .global-search{max-width:850px;margin:0 auto 34px;padding:22px;background:#fff;border:1px solid #dce9df;border-radius:18px;box-shadow:0 8px 24px rgba(30,75,50,.06)}
+    .global-search label{display:block;font-weight:800;margin-bottom:10px;color:var(--ink)}
+    .global-search-row{display:flex;gap:9px}
+    .global-search input{flex:1;min-width:0;border:1px solid #cbdccf;border-radius:11px;padding:13px 15px;background:#fbfdfb;color:var(--ink);font:inherit;outline:none}
+    .global-search input:focus{border-color:#1d5b49;box-shadow:0 0 0 3px rgba(29,91,73,.1)}
+    .global-search button{border:0;border-radius:11px;background:#1d5b49;color:#fff;padding:0 23px;font:inherit;font-weight:700;cursor:pointer}
+    .search-hint{font-size:13px;color:var(--muted);margin:9px 0 0}
+    .global-search-results{display:grid;gap:7px;margin-top:12px}
+    .global-search-results:empty{display:none}
+    .global-search-result{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:#f2f7f3;color:var(--ink);text-decoration:none}
+    .global-search-result:hover{background:#e5f0e8}
+    .global-search-result small{color:var(--muted);white-space:nowrap}
+    .search-message{color:var(--muted);font-size:14px;margin:5px 0}
+    @media(max-width:520px){.global-search-row{flex-direction:column}.global-search button{padding:12px}.global-search-result{align-items:flex-start;flex-direction:column;gap:3px}.global-search-result small{white-space:normal}}
   </style>
 </head>
 <body>
@@ -49,6 +64,12 @@
   </div></section>
   <section id="library"><div class="wrap">
     <div class="section-head"><h2>کتابخانه آموزشی</h2><p>برای مشاهده منابع هر حوزه، وارد بخش مربوط شوید.</p></div>
+    <div class="global-search">
+      <label for="library-search">جست‌وجو در تمام منابع آموزشی</label>
+      <div class="global-search-row"><input id="library-search" type="search" placeholder="نام درس، موضوع یا فایل را بنویسید..." autocomplete="off"><button id="library-search-btn" type="button">جست‌وجو</button></div>
+      <p class="search-hint">جست‌وجو در نام فایل‌ها و پوشه‌های هر شش حوزه آموزشی</p>
+      <div id="library-search-results" class="global-search-results" aria-live="polite"></div>
+    </div>
     <div class="grid">
       <a class="card" href="category.html?subject=linear-algebra"><div class="icon">∑</div><h3>جبر خطی</h3><p>مبانی جبر خطی و جبر خطی عددی</p><span class="more">مشاهده منابع ←</span></a>
       <a class="card" href="category.html?subject=differential-equations"><div class="icon">∂</div><h3>معادلات دیفرانسیل</h3><p>معادلات دیفرانسیل معمولی و جزئی</p><span class="more">مشاهده منابع ←</span></a>
@@ -76,5 +97,44 @@
   </div></section>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span></div></footer>
+<script>
+(()=>{
+ const input=document.getElementById("library-search"),button=document.getElementById("library-search-btn"),results=document.getElementById("library-search-results");
+ const api="https://api.github.com/repos/amesforush/DrMesforushAcademy/git/trees/main?recursive=1";
+ const categories=[
+  ["Linear-Algebra","جبر خطی"],["Ordinary-and_Partial-Differential-Equations","معادلات دیفرانسیل"],
+  ["Calculus-and-University-Mathematics","حسابان و ریاضیات دانشگاهی"],["School-Mathematics","ریاضیات مدرسه"],
+  ["Programming","برنامه‌نویسی"],["Numerical-Analysis-and-Computational-Mathematics","آنالیز عددی و ریاضیات محاسباتی"]
+ ];
+ let files=null,loading=null;
+ const message=t=>{results.replaceChildren();const p=document.createElement("p");p.className="search-message";p.textContent=t;results.append(p);};
+ async function getFiles(){
+  if(files)return files;
+  if(!loading)loading=fetch(api,{headers:{"Accept":"application/vnd.github+json"}}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{if(d.truncated)throw Error("فهرست منابع کامل دریافت نشد");files=d.tree.filter(x=>x.type==="blob");return files;});
+  return loading;
+ }
+ function categoryName(path){const c=categories.find(([root])=>path.startsWith(root+"/"));return c?c[1]:"سایر منابع";}
+ function runSearch(){
+  const q=input.value.trim().toLocaleLowerCase();
+  if(q.length<2){message("برای جست‌وجو، دست‌کم دو حرف وارد کنید.");return;}
+  message("در حال جست‌وجو...");
+  getFiles().then(all=>{
+   const matches=all.filter(x=>x.path.toLocaleLowerCase().includes(q)).sort((a,b)=>a.path.localeCompare(b.path,"en",{sensitivity:"base"})).slice(0,40);
+   results.replaceChildren();
+   if(!matches.length){message("موردی پیدا نشد. عبارت دیگری را امتحان کنید.");return;}
+   const info=document.createElement("p");info.className="search-message";info.textContent=matches.length===40?"۴۰ نتیجه نخست نمایش داده می‌شود.":"تعداد نتایج: "+matches.length;results.append(info);
+   matches.forEach(file=>{
+    const a=document.createElement("a");a.className="global-search-result";a.href="https://github.com/amesforush/DrMesforushAcademy/blob/main/"+file.path.split("/").map(encodeURIComponent).join("/");
+    a.target="_blank";a.rel="noopener";
+    const name=document.createElement("span");name.textContent=file.path.split("/").pop();
+    const meta=document.createElement("small");meta.textContent=categoryName(file.path)+" · "+file.path.substring(0,file.path.lastIndexOf("/"));
+    a.append(name,meta);results.append(a);
+   });
+  }).catch(()=>message("دریافت فهرست منابع از GitHub ممکن نشد. لطفاً کمی بعد دوباره تلاش کنید."));
+ }
+ button.addEventListener("click",runSearch);
+ input.addEventListener("keydown",e=>{if(e.key==="Enter")runSearch();});
+})();
+</script>
 </body>
 </html>
