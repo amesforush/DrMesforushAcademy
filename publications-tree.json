@@ -1,0 +1,137 @@
+{
+  "repository": "amesforush/My-Publications",
+  "branch": "main",
+  "tree_sha": "d5b6568543ea677092fe6cfd7c0a5b2efaa7728f",
+  "entries": [
+    {
+      "path": "My-Books",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "My-Books/A-Concise Self-Study-Guide-to-MATLAB",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "My-Books/A-Concise Self-Study-Guide-to-MATLAB/MATLAB_A4.pdf",
+      "type": "blob",
+      "size": 3675289
+    },
+    {
+      "path": "My-Books/A-Concise Self-Study-Guide-to-MATLAB/MATLAB_A5.pdf",
+      "type": "blob",
+      "size": 4196143
+    },
+    {
+      "path": "My-Books/A-Concise Self-Study-Guide-to-MATLAB/README.md",
+      "type": "blob",
+      "size": 372
+    },
+    {
+      "path": "My-Books/An-Introduction-to-the-Finite-Element-Method",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "My-Books/An-Introduction-to-the-Finite-Element-Method/An-Introduction-to-the-Finite-Element-Method.pdf",
+      "type": "blob",
+      "size": 1582665
+    },
+    {
+      "path": "My-Books/An-Introduction-to-the-Finite-Element-Method/README.md",
+      "type": "blob",
+      "size": 194
+    },
+    {
+      "path": "My-Books/README.md",
+      "type": "blob",
+      "size": 1
+    },
+    {
+      "path": "My-Papers",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "My-Papers/A New Idea.pdf",
+      "type": "blob",
+      "size": 13594022
+    },
+    {
+      "path": "My-Papers/A posteriori error analysis for the Cahn-Hilliard equation.pdf",
+      "type": "blob",
+      "size": 189953
+    },
+    {
+      "path": "My-Papers/An RBF-LOD Method for Solving Stochastic Diffusion Equations.pdf",
+      "type": "blob",
+      "size": 4746863
+    },
+    {
+      "path": "My-Papers/Boundary Element Method for the\nHelmholtz Equation.pdf",
+      "type": "blob",
+      "size": 1055051
+    },
+    {
+      "path": "My-Papers/ERRATUM: FINITE ELEMENT APPROXIMATION OF THE\nCAHN–HILLIARD–COOK EQUATION.pdf",
+      "type": "blob",
+      "size": 127857
+    },
+    {
+      "path": "My-Papers/Extending a new two-grid waveform relaxation on a spatial finite\nelement discretization.pdf",
+      "type": "blob",
+      "size": 182006
+    },
+    {
+      "path": "My-Papers/FINITE ELEMENT APPROXIMATION OF THE\nCAHN–HILLIARD–COOK EQUATION.pdf",
+      "type": "blob",
+      "size": 273764
+    },
+    {
+      "path": "My-Papers/Finite-element approximation of the linearized Cahn–Hilliard–Cook\nequation.pdf",
+      "type": "blob",
+      "size": 176378
+    },
+    {
+      "path": "My-Papers/Pseudo-spectral Method Based on Shifted\nLegendre-Gauss-Lobatto Points for a Class of Nonlinear\nFractional Partial Integro-Differential Equations.pdf",
+      "type": "blob",
+      "size": 1903217
+    },
+    {
+      "path": "My-Papers/README.md",
+      "type": "blob",
+      "size": 1
+    },
+    {
+      "path": "My-Papers/Semi-algebraic mode analysis for finite element discretisations of the\nheat equation.pdf",
+      "type": "blob",
+      "size": 324509
+    },
+    {
+      "path": "My-Papers/Semi-algebraic mode analysis for multigrid method on\nregular rectangular and triangular grids.pdf",
+      "type": "blob",
+      "size": 615638
+    },
+    {
+      "path": "My-Papers/Solving Stochastic Nonlinear Poisson-Boltzmann Equations\nUsing a Collocation Method Based on RBFs.pdf",
+      "type": "blob",
+      "size": 1415837
+    },
+    {
+      "path": "My-Papers/Stabilized IMLS based element free\nGalerkin method for stochastic elliptic\npartial differential equations.pdf",
+      "type": "blob",
+      "size": 556786
+    },
+    {
+      "path": "My-Papers/The numerical approximation for the solution of linear and non-\nlinear integral equations of the second kind by interpolating moving\nleast squares.pdf",
+      "type": "blob",
+      "size": 176294
+    },
+    {
+      "path": "My-Papers/The numerical method for solving Volterra–Fredholm\nintegro-differential equations of the second\nkind based on the meshless method.pdf",
+      "type": "blob",
+      "size": 2128968
+    }
+  ]
+}
