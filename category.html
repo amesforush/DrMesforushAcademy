@@ -14,7 +14,7 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 .note{margin-top:24px;color:var(--muted);font-size:13px}footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid #dce3ef;padding:18px 0;font-size:13px}
 @media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
 
-.resource-section{margin-top:34px}#resource-search{width:100%;max-width:560px;padding:13px 16px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;margin:4px 0 12px;outline-color:var(--green2)}.resource-status{font-size:13px;color:var(--muted);margin:8px 0 14px}.resource-tree{display:grid;gap:12px}.resource-folder{background:rgba(255,255,255,.82);border:1px solid #d5e4d9;border-radius:13px;padding:13px 17px}.resource-folder>summary{cursor:pointer;color:var(--green);font-weight:700}.resource-folder>summary::marker{color:var(--green2)}.resource-folder-count{font-size:12px;color:var(--muted);font-weight:400;margin-right:8px}.resource-children{display:grid;gap:9px;margin:12px 0 2px;padding-right:14px;border-right:2px solid #dce9df}.resource-file{display:block;color:var(--green2);font-size:13px;text-decoration:none;padding:5px 2px;overflow-wrap:anywhere}.resource-file:hover{text-decoration:underline;color:var(--green)}.resource-empty{color:var(--muted);font-size:14px;padding:12px}
+.resource-section{margin-top:34px}#resource-search{width:100%;max-width:560px;padding:13px 16px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;margin:4px 0 12px;outline-color:var(--green2)}.resource-filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 12px}.resource-filters label{font-size:13px;color:var(--muted);font-weight:700}.resource-filters select{min-width:190px;padding:10px 12px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;outline-color:var(--green2)}.resource-status{font-size:13px;color:var(--muted);margin:8px 0 14px}.resource-tree{display:grid;gap:12px}.resource-folder{background:rgba(255,255,255,.82);border:1px solid #d5e4d9;border-radius:13px;padding:13px 17px}.resource-folder>summary{cursor:pointer;color:var(--green);font-weight:700}.resource-folder>summary::marker{color:var(--green2)}.resource-folder-count{font-size:12px;color:var(--muted);font-weight:400;margin-right:8px}.resource-children{display:grid;gap:9px;margin:12px 0 2px;padding-right:14px;border-right:2px solid #dce9df}.resource-file{display:block;color:var(--green2);font-size:13px;text-decoration:none;padding:5px 2px;overflow-wrap:anywhere}.resource-file:hover{text-decoration:underline;color:var(--green)}.resource-empty{color:var(--muted);font-size:14px;padding:12px}
 .resource-file-group{margin-top:5px;padding-top:7px;border-top:1px solid #e4eee6}.resource-group-title{font-size:13px;color:var(--muted);font-weight:700;margin:4px 0}.resource-file-group .resource-file{padding-right:8px}
 </style></head>
 <body>
@@ -25,8 +25,8 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 <section class="overview"><h2 class="section-title">در این بخش چه خواهید یافت؟</h2><p class="overview-intro" id="overview-intro"></p><div class="cards" id="highlights"></div></section>
 <section class="resource-section">
 <h2 class="section-title">فهرست خودکار منابع</h2>
-<p class="overview-intro">پوشه‌ها و فایل‌های این بخش مستقیماً از مخزن آموزشی دریافت می‌شوند؛ با افزودن منابع جدید به GitHub، این فهرست نیز به‌روز خواهد شد.</p>
-<input id="resource-search" type="search" placeholder="جست‌وجو در نام پوشه‌ها و فایل‌ها..." aria-label="جست‌وجو در منابع">
+<p class="overview-intro">پوشه‌ها و فایل‌های این بخش مستقیماً از مخزن آموزشی دریافت می‌شوند. می‌توانید منابع را بر اساس نام فایل جست‌وجو یا بر پایه نوع محتوا فیلتر کنید. تشخیص نوع محتوا با توجه به واژه‌های موجود در نام فایل و پوشه انجام می‌شود.</p>
+<input id="resource-search" type="search" placeholder="جست‌وجو در نام پوشه‌ها و فایل‌ها..." aria-label="جست‌وجو در منابع">\n<div class="resource-filters"><label for="resource-type-filter">نوع منبع:</label><select id="resource-type-filter" aria-label="فیلتر نوع منبع"><option value="all">همه منابع</option><option value="book">کتاب‌ها</option><option value="notes">جزوه‌ها</option><option value="exercise">تمرین‌ها</option><option value="article">مقالات</option></select></div>
 <p id="resource-status" class="resource-status" role="status">در حال دریافت فهرست منابع…</p>
 <div id="resource-tree" class="resource-tree"></div>
 </section>
@@ -54,18 +54,18 @@ document.getElementById("browse").href="https://github.com/amesforush/DrMesforus
 const repoApi="https://api.github.com/repos/amesforush/DrMesforushAcademy/git/trees/main?recursive=1";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
-const resourceSearch=document.getElementById("resource-search");
+const resourceSearch=document.getElementById("resource-search");\nconst resourceTypeFilter=document.getElementById("resource-type-filter");
 function node(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
 function gh(path,folder){return "https://github.com/amesforush/DrMesforushAcademy/"+(folder?"tree":"blob")+"/main/"+path.split("/").map(encodeURIComponent).join("/");}
 function sortByName(list){return list.sort((a,b)=>a.path.split("/").pop().localeCompare(b.path.split("/").pop(),"en",{sensitivity:"base"}));}
-function addFileGroups(parent,files){
+function classifyResource(path){const s=path.toLocaleLowerCase();if(/(کتاب|کتابچه|book|textbook)/i.test(s))return "book";if(/(جزوه|lecture[ _-]?notes?|notes|handout)/i.test(s))return "notes";if(/(تمرین|سوال|سؤال|exercise|problem[ _-]?set|worksheet|assignment)/i.test(s))return "exercise";if(/(مقاله|پژوهش|paper|article|publication)/i.test(s))return "article";return "other";}\nfunction addFileGroups(parent,files){
  const pdfs=sortByName(files.filter(x=>/\.pdf$/i.test(x.path)));
  const others=sortByName(files.filter(x=>!/\.pdf$/i.test(x.path)));
  [[ "فایل‌های PDF",pdfs ],[ "سایر فایل‌ها",others ]].forEach(([label,items])=>{
   if(!items.length)return;
   const group=node("section","resource-file-group");
   group.append(node("h4","resource-group-title",label+" ("+items.length+")"));
-  items.forEach(file=>{const a=node("a","resource-file",file.path.split("/").pop());a.href=gh(file.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=file.path.toLocaleLowerCase();group.append(a);});
+  items.forEach(file=>{const a=node("a","resource-file",file.path.split("/").pop());a.href=gh(file.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=file.path.toLocaleLowerCase();a.dataset.kind=classifyResource(file.path);group.append(a);});
   parent.append(group);
  });
 }
@@ -90,9 +90,12 @@ async function loadResources(){try{
  if(!files.length)resourceTree.append(node("p","resource-empty","هنوز فایلی در این بخش قرار نگرفته است."));
  resourceStatus.textContent=files.length+" فایل و "+(dirs.length-1)+" پوشه و زیرپوشه در این بخش پیدا شد.";
 }catch(e){resourceStatus.textContent="دریافت خودکار فهرست ممکن نشد. منابع را می‌توانید از مخزن GitHub ببینید.";const a=node("a","action","ورود به پوشه این بخش در GitHub");a.href=gh(item.path,true);a.target="_blank";a.rel="noopener";resourceTree.replaceChildren(a);}}
-resourceSearch.addEventListener("input",()=>{const q=resourceSearch.value.trim().toLocaleLowerCase();
- resourceTree.querySelectorAll(".resource-file").forEach(a=>a.hidden=!!q&&!a.dataset.search.includes(q));
- resourceTree.querySelectorAll(".resource-folder").forEach(d=>{const own=d.dataset.search.includes(q);const visible=[...d.querySelectorAll(".resource-file")].some(a=>!a.hidden);d.hidden=!!q&&!own&&!visible;if(q&&!d.hidden)d.open=true;});
-});
+function applyResourceFilters(){const q=resourceSearch.value.trim().toLocaleLowerCase(),kind=resourceTypeFilter.value;
+ resourceTree.querySelectorAll(".resource-file").forEach(a=>{a.hidden=(!!q&&!a.dataset.search.includes(q))||(kind!=="all"&&a.dataset.kind!==kind);});
+ resourceTree.querySelectorAll(".resource-file-group").forEach(g=>{const visible=[...g.querySelectorAll(".resource-file")].some(a=>!a.hidden);g.hidden=!visible;});
+ resourceTree.querySelectorAll(".resource-folder").forEach(d=>{const own=d.dataset.search.includes(q),visible=[...d.querySelectorAll(".resource-file")].some(a=>!a.hidden),subVisible=[...d.querySelectorAll(".resource-folder")].some(x=>!x.hidden);d.hidden=(!!q&&!own&&!visible&&!subVisible)||(kind!=="all"&&!visible&&!subVisible);if((q||kind!=="all")&&!d.hidden)d.open=true;});
+}
+resourceSearch.addEventListener("input",applyResourceFilters);
+resourceTypeFilter.addEventListener("change",applyResourceFilters);
 loadResources();
 </script></body></html>
