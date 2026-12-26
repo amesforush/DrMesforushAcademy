@@ -30,6 +30,13 @@
     .player-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.player-head h2{font-size:18px;margin:0;color:var(--green)}
     .close{border:0;background:#e7f0e9;color:var(--green);border-radius:10px;padding:7px 12px;font:inherit;cursor:pointer}
     .frame{position:relative;width:100%;aspect-ratio:16/9;background:#101010;border-radius:12px;overflow:hidden}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .back-row{display:none;margin:8px 0 14px}.back-btn{border:0;background:#dcebe0;color:var(--green);border-radius:11px;padding:8px 15px;font:inherit;font-weight:700;cursor:pointer}
+    .playlist-intro{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px 17px;margin:12px 0;color:var(--muted)}
+    .video-card{display:flex;gap:13px;align-items:center;text-align:right;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;color:inherit;font:inherit;width:100%;transition:.18s}
+    .video-card:hover{border-color:#9bbbaa;box-shadow:0 6px 18px #204a3510}
+    .video-card img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#e5eee7}
+    .video-card h3{font-size:14px;line-height:1.8;margin:0;color:var(--green)}.video-card p{font-size:12px;color:var(--muted);margin:4px 0 0}
+    .video-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:13px;margin:18px 0 42px}
     footer{text-align:center;color:var(--muted);padding:24px 0 38px;border-top:1px solid var(--line);font-size:13px}
     @media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}nav{gap:10px 14px}.hero{padding-top:28px}.player-wrap{padding:9px}}
   </style>
@@ -46,39 +53,76 @@
     <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
     <div class="frame"><iframe id="player" title="پخش‌کننده ویدیوهای YouTube" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
-  <div id="playlist-grid" class="grid"><div class="empty">در حال بارگذاری پلی‌لیست‌ها...</div></div>
+  <div class="back-row" id="back-row"><button class="back-btn" id="back-playlists" type="button">← بازگشت به همه پلی‌لیست‌ها</button></div>\n  <div id="playlist-grid" class="grid"><div class="empty">در حال بارگذاری پلی‌لیست‌ها...</div></div>
 </main>
 <footer><div class="wrap">ویدیوها روی سرورهای YouTube میزبانی می‌شوند و هیچ فایل ویدیویی در مخزن GitHub ذخیره نمی‌شود.</div></footer>
 <script>
 const grid=document.getElementById('playlist-grid'),search=document.getElementById('search'),count=document.getElementById('count');
 const playerWrap=document.getElementById('player-wrap'),player=document.getElementById('player'),playerTitle=document.getElementById('player-title');
-let playlists=[];
+const backRow=document.getElementById('back-row');
+let playlists=[],activePlaylist=null;
+function safeText(value){
+  return String(value||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+}
 function render(){
+  if(activePlaylist){
+    const videos=Array.isArray(activePlaylist.videos)?activePlaylist.videos:[];
+    backRow.style.display='block';
+    search.parentElement.style.display='none';
+    count.textContent=videos.length+' ویدیو';
+    const intro='<div class="playlist-intro"><strong>'+safeText(activePlaylist.title)+'</strong><div>'+safeText(activePlaylist.description||'')+'</div></div>';
+    if(!videos.length){
+      grid.className='grid';
+      grid.innerHTML=intro+'<div class="empty">فهرست ویدیوهای این پلی‌لیست هنوز دریافت نشده است. لطفاً چند دقیقه بعد دوباره بررسی کنید.</div>';
+      return;
+    }
+    grid.className='video-list';
+    grid.innerHTML=intro+videos.map((v,i)=>{
+      const thumb=v.thumbnail||'';
+      return '<button class="video-card" type="button" data-video-id="'+safeText(v.id)+'" data-title="'+safeText(v.title)+'"><img loading="lazy" src="'+safeText(thumb)+'" alt=""><span><h3>'+safeText((i+1)+'. '+(v.title||'ویدیوی بدون عنوان'))+'</h3><p>برای پخش این ویدیو کلیک کنید</p></span></button>';
+    }).join('');
+    return;
+  }
+  backRow.style.display='none';
+  search.parentElement.style.display='flex';
+  grid.className='grid';
   const q=search.value.trim().toLocaleLowerCase('fa');
   const filtered=playlists.filter(p=>(p.title||'').toLocaleLowerCase('fa').includes(q));
   count.textContent=filtered.length+' پلی‌لیست';
   if(!filtered.length){grid.innerHTML='<div class="empty">پلی‌لیستی مطابق جست‌وجو پیدا نشد.</div>';return;}
   grid.innerHTML=filtered.map(p=>{
-    const title=(p.title||'بدون عنوان').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-    const thumb=p.thumbnail||'';
-    const n=Number(p.itemCount||0);
-    return '<button class="playlist" type="button" data-id="'+p.id+'" data-title="'+title+'"><div class="thumb">'+(thumb?'<img loading="lazy" src="'+thumb+'" alt="">':'')+'<span class="play">▶</span></div><div class="details"><h2>'+title+'</h2><p>'+n+' ویدیو</p></div></button>';
+    const title=safeText(p.title||'بدون عنوان');
+    const thumb=safeText(p.thumbnail||'');
+    const n=Number(p.itemCount||((p.videos||[]).length)||0);
+    return '<button class="playlist" type="button" data-id="'+safeText(p.id)+'"><div class="thumb">'+(thumb?'<img loading="lazy" src="'+thumb+'" alt="">':'')+'<span class="play">▶</span></div><div class="details"><h2>'+title+'</h2><p>'+n+' ویدیو · مشاهده فهرست ویدیوها</p></div></button>';
   }).join('');
 }
 grid.addEventListener('click',e=>{
-  const card=e.target.closest('.playlist');if(!card)return;
-  const id=card.dataset.id;
-  playerTitle.textContent=card.dataset.title;
-  player.src='https://www.youtube-nocookie.com/embed/videoseries?list='+encodeURIComponent(id);
-  playerWrap.style.display='block';
-  playerWrap.scrollIntoView({behavior:'smooth',block:'start'});
+  const video=e.target.closest('.video-card');
+  if(video){
+    playerTitle.textContent=video.dataset.title;
+    player.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(video.dataset.videoId)+'?autoplay=1';
+    playerWrap.style.display='block';
+    playerWrap.scrollIntoView({behavior:'smooth',block:'start'});
+    return;
+  }
+  const card=e.target.closest('.playlist');
+  if(!card)return;
+  activePlaylist=playlists.find(p=>p.id===card.dataset.id)||null;
+  render();
+  grid.scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('back-playlists').addEventListener('click',()=>{
+  activePlaylist=null;
+  render();
+  window.scrollTo({top:0,behavior:'smooth'});
 });
 document.getElementById('close-player').addEventListener('click',()=>{player.src='about:blank';playerWrap.style.display='none';});
 search.addEventListener('input',render);
 fetch('videos.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error('manifest unavailable');return r.json();}).then(data=>{
   playlists=Array.isArray(data.playlists)?data.playlists:[];
   render();
-  if(!playlists.length)grid.innerHTML='<div class="empty">هنوز فهرست پلی‌لیست‌ها دریافت نشده است. پس از تنظیم اتصال YouTube، این بخش به‌صورت خودکار تکمیل می‌شود.</div>';
+  if(!playlists.length)grid.innerHTML='<div class="empty">هنوز فهرست پلی‌لیست‌ها دریافت نشده است.</div>';
 }).catch(()=>{count.textContent='';grid.innerHTML='<div class="empty">دریافت فهرست ویدیوها ممکن نشد. لطفاً کمی بعد دوباره تلاش کنید.</div>';});
 </script>
 </body></html>
