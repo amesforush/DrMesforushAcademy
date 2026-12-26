@@ -263,7 +263,7 @@
  }
  function appendGroup(title,items,total){
   if(!items.length)return;
-  const group=document.createElement("section");group.className="global-search-group";
+  const group=document.createElement("div");group.className="global-search-group";
   const heading=document.createElement("h3");heading.textContent=title+" · "+total.toLocaleString("fa-IR")+" نتیجه";
   group.append(heading);
   items.forEach(item=>group.append(makeResult(item.title,item.meta,item.url,item.external)));
