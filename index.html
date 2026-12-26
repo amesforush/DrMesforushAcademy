@@ -243,6 +243,39 @@
       }
     }
 
+
+    /* نمایش مرتب کارت‌های تصویری در موبایل */
+    @media(max-width:600px){
+      .side-column #featured-courses .featured-grid,
+      .side-column #latest-updates .latest-video-grid{
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        grid-auto-rows:1fr;
+        align-items:stretch;
+        gap:10px;
+      }
+      .side-column .featured-card,
+      .side-column .latest-video{
+        display:flex;
+        flex-direction:column;
+        align-self:stretch;
+        height:100%;
+        min-width:0;
+        overflow:hidden;
+      }
+      .side-column .featured-cover,
+      .side-column .latest-video img{
+        display:block;
+        width:100%;
+        height:auto;
+        min-height:0;
+        max-height:none;
+        aspect-ratio:16/9;
+        flex:0 0 auto;
+        object-fit:cover;
+      }
+    }
+
   </style>
 
   <script type="application/ld+json">
