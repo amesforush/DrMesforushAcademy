@@ -346,6 +346,15 @@
       }
     }
 
+
+
+    /* جست‌وجوی سراسری سایت */
+    .global-search{width:min(1440px,96%);margin:12px auto 0;padding:13px 16px;background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;gap:12px}
+    .global-search label{flex:0 0 auto;color:var(--green);font-weight:800;font-size:14px}
+    .global-search input[type="search"]{flex:1;min-width:0;padding:10px 14px;border:1px solid #cbdccf;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-size:13px;outline-color:var(--green2)}
+    .global-search button{flex:0 0 auto;border:0;border-radius:9px;padding:10px 19px;background:#1d5b49;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+    .global-search button:hover{background:#164536}
+    @media(max-width:600px){.global-search{width:94%;margin-top:9px;padding:10px;gap:8px;flex-wrap:wrap}.global-search label{width:100%;font-size:13px}.global-search input[type="search"]{font-size:12px;padding:9px 10px}.global-search button{padding:9px 13px;font-size:12px}}
   </style>
 
   <script type="application/ld+json">
@@ -359,6 +368,12 @@
     <nav aria-label="منوی اصلی"><a href="#home">خانه</a><a href="category.html" target="_blank" rel="noopener noreferrer">کتابخانه آموزشی</a><a href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
   </div>
 </header>
+<form class="global-search" role="search" action="https://www.google.com/search" method="get">
+  <label for="site-global-search">جستجوی سراسری آکادمی</label>
+  <input id="site-global-search" type="search" name="q" placeholder="موضوع، درس، ویدیو، کتاب یا مقاله موردنظر را بنویسید…" aria-label="جست‌وجو در تمام محتوای سایت" required>
+  <input type="hidden" name="q" value="site:amesforush.github.io/DrMesforushAcademy/">
+  <button type="submit">جستجو</button>
+</form>
 <main class="home-layout">
   <div class="main-column">
     <section class="hero" id="home"><div class="wrap hero-inner">
