@@ -38,6 +38,16 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 .subject-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.9}
 .subject-more{margin-top:auto;padding-top:5px;color:var(--green2);font-size:13px;font-weight:800}
 @media(max-width:560px){.subject-grid{grid-template-columns:1fr;gap:11px}.subject-card{padding:17px}.subject-card h3{font-size:16px}}
+.library-search{margin:28px 0 34px;padding:22px;background:rgba(255,255,255,.55);border:1px solid #d5e4d9;border-radius:16px}
+.library-search .section-title{margin:0 0 7px}
+#library-global-search{display:block;width:100%;padding:13px 16px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;outline-color:var(--green2)}
+.library-search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.library-search-result{display:flex;flex-direction:column;gap:3px;padding:11px 13px;background:#fff;border:1px solid #e0ebe3;border-radius:10px;text-decoration:none;min-width:0}
+.library-search-result:hover{border-color:#9bbca5;background:#fbfefb}
+.library-search-result strong{color:var(--green);font-size:13px;overflow-wrap:anywhere}
+.library-search-result span{color:var(--muted);font-size:11px;overflow-wrap:anywhere}
+@media(max-width:560px){.library-search{padding:16px;margin:22px 0 26px}.library-search-results{grid-template-columns:1fr}}
+
 
 </style></head>
 <body>
@@ -89,7 +99,41 @@ if(!key){
  section.setAttribute("aria-label","همه بخش‌های کتابخانه آموزشی");
  const heading=document.createElement("h2");heading.className="section-title";heading.textContent="انتخاب موضوع";section.append(heading);
  const intro=document.createElement("p");intro.className="overview-intro";intro.textContent="برای مشاهده منابع هر حوزه، یکی از بخش‌های زیر را انتخاب کنید.";section.append(intro);
- const grid=document.createElement("div");grid.className="subject-grid";
+ const searchBox=document.createElement("section");searchBox.className="library-search";
+ const searchTitle=document.createElement("h2");searchTitle.className="section-title";searchTitle.textContent="جست‌وجو در کتابخانه آموزشی";searchBox.append(searchTitle);
+ const searchIntro=document.createElement("p");searchIntro.className="overview-intro";searchIntro.textContent="عنوان جزوه، کتاب، تمرین یا موضوع موردنظر را جست‌وجو کنید.";searchBox.append(searchIntro);
+ const searchInput=document.createElement("input");searchInput.type="search";searchInput.id="library-global-search";searchInput.placeholder="مثلاً مشتق، ماتریس، معادلات دیفرانسیل، Python…";searchInput.setAttribute("aria-label","جست‌وجو در همه منابع کتابخانه");searchBox.append(searchInput);
+ const searchStatus=document.createElement("p");searchStatus.className="resource-status";searchStatus.id="library-search-status";searchStatus.setAttribute("role","status");searchStatus.textContent="برای جست‌وجو، عبارت موردنظر را وارد کنید.";searchBox.append(searchStatus);
+ const searchResults=document.createElement("div");searchResults.className="library-search-results";searchResults.id="library-search-results";searchBox.append(searchResults);
+ section.append(searchBox);
+ const libraryTreeUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
+ let libraryIndexPromise=null;
+ function normalizeLibraryText(value){return String(value||"").toLocaleLowerCase().replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[\u064B-\u065F\u0670]/g,"").replace(/ـ/g," ").replace(/[_.-]+/g," ").replace(/\s+/g," ").trim();}
+ function loadLibraryIndex(){if(!libraryIndexPromise)libraryIndexPromise=fetch(libraryTreeUrl).then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json();}).then(json=>{if(json.truncated)throw new Error("فهرست ناقص است");const roots=Object.values(data).map(subject=>subject.path);return json.tree.filter(entry=>entry.type==="blob"&&roots.some(root=>entry.path.startsWith(root+"/"))).map(entry=>{const root=roots.find(path=>entry.path.startsWith(path+"/"));const slug=Object.keys(data).find(key=>data[key].path===root);return {path:entry.path,name:entry.path.split("/").pop(),subject:data[slug].title,slug,search:normalizeLibraryText(entry.path)};});});return libraryIndexPromise;}
+ let librarySearchTimer=null;
+ searchInput.addEventListener("input",()=>{
+  clearTimeout(librarySearchTimer);
+  const query=normalizeLibraryText(searchInput.value);
+  searchResults.replaceChildren();
+  if(!query){searchStatus.textContent="برای جست‌وجو، عبارت موردنظر را وارد کنید.";return;}
+  searchStatus.textContent="در حال جست‌وجو در منابع همه بخش‌ها…";
+  librarySearchTimer=setTimeout(async()=>{
+   try{
+    const index=await loadLibraryIndex();const terms=query.split(" ").filter(Boolean);
+    const matches=index.filter(entry=>terms.every(term=>entry.search.includes(term)));
+    searchResults.replaceChildren();
+    if(!matches.length){searchStatus.textContent="موردی با این عبارت پیدا نشد.";return;}
+    searchStatus.textContent=matches.length+" نتیجه پیدا شد"+(matches.length>60?"؛ ۶۰ نتیجه نخست نمایش داده می‌شود.":"؛");
+    matches.slice(0,60).forEach(entry=>{
+     const link=document.createElement("a");link.className="library-search-result";link.href="https://github.com/amesforush/DrMesforushAcademy/blob/main/"+entry.path.split("/").map(encodeURIComponent).join("/");link.target="_blank";link.rel="noopener";
+     const name=document.createElement("strong");name.textContent=entry.name;
+     const meta=document.createElement("span");meta.textContent=entry.subject+" · "+entry.path.split("/").slice(1,-1).join(" / ").replaceAll("-"," ");
+     link.append(name,meta);searchResults.append(link);
+    });
+   }catch(error){searchStatus.textContent="دریافت فهرست منابع ممکن نشد. لطفاً کمی بعد دوباره تلاش کنید.";}
+  },220);
+ });
+const grid=document.createElement("div");grid.className="subject-grid";
  const icons={"linear-algebra":"∑","differential-equations":"∂","calculus":"∫","school-math":"π","programming":"</>","numerical-math":"√"};
  Object.entries(data).forEach(([slug,subject])=>{
   const a=document.createElement("a");a.className="subject-card";a.href="category.html?subject="+encodeURIComponent(slug);
