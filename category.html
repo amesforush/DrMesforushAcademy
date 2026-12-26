@@ -133,9 +133,22 @@ const grid=document.createElement("div");grid.className="subject-grid";
   const a=document.createElement("a");a.className="subject-card";a.href="category.html?subject="+encodeURIComponent(slug);
   const icon=document.createElement("span");icon.className="subject-icon";icon.textContent=icons[slug]||"•";
   const title=document.createElement("h3");title.textContent=subject.title;
-  const desc=document.createElement("p");desc.textContent=subject.description;
+  const desc=document.createElement("p");desc.dataset.subjectPath=subject.path;desc.textContent="در حال دریافت فهرست درس‌ها…";
   const more=document.createElement("span");more.className="subject-more";more.textContent="مشاهده منابع ←";
   a.append(icon,title,desc,more);grid.append(a);
+ });
+ // توضیحات کارت‌ها از پوشه‌های واقعی مخزن ساخته می‌شوند تا با افزودن درس جدید خودکار به‌روز شوند.
+ const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Pre-Mathematics":"ریاضی پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی"};
+ fetch("https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json();}).then(manifest=>{
+  if(manifest.truncated)throw new Error("فهرست منابع ناقص است");
+  grid.querySelectorAll(".subject-card p[data-subject-path]").forEach(desc=>{
+   const root=desc.dataset.subjectPath;
+   const lessons=sortByName(manifest.tree.filter(entry=>entry.type==="tree"&&entry.path!==root&&entry.path.slice(0,entry.path.lastIndexOf("/"))===root));
+   const names=lessons.map(entry=>{const folder=entry.path.split("/").pop();return lessonTranslations[folder]||folder.replaceAll("-"," ");});
+   desc.textContent=names.length?names.join("، "):"هنوز درسی در این بخش ثبت نشده است.";
+  });
+ }).catch(error=>{
+  grid.querySelectorAll(".subject-card p[data-subject-path]").forEach(desc=>{desc.textContent="برای مشاهده درس‌ها وارد این بخش شوید.";});
  });
  section.append(grid);document.querySelector(".hero").after(section);
 }else{
