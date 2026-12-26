@@ -96,4 +96,5 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  fetch(manifestUrl).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{entries=data.entries||[];render();if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}}).catch(()=>{content.replaceChildren();const e=document.createElement("p");e.className="status";e.textContent="دریافت فهرست انتشارات ممکن نشد. لطفاً صفحه را دوباره بارگذاری کنید.";content.append(e);});
 })();
 </script>
+<script data-goatcounter="https://drmesforush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
