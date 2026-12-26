@@ -62,7 +62,8 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  const bookTitles={
   "MATLAB_A4.pdf":"خودآموز سریع MATLAB ـ نسخه A4",
   "MATLAB_A5.pdf":"خودآموز سریع MATLAB ـ نسخه A5",
-  "An-Introduction-to-the-Finite-Element-Method.pdf":"مقدمه‌ای بر روش عناصر متناهی"
+  "An-Introduction-to-the-Finite-Element-Method.pdf":"مقدمه‌ای بر روش عناصر متناهی",
+  "A New Idea.pdf":"A New Idea for Enforcing Essential Boundary Conditions in the Element-Free Galerkin Method for Solving Elliptic Partial Differential Equations"
  };
  const titleFor=p=>{const file=p.split("/").pop();return bookTitles[file]||clean(file.replace(/\\.pdf$/i,"").replace(/[-_]/g," "));};
  function card(file,kind){
