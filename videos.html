@@ -67,7 +67,8 @@ let playlists=[],activePlaylist=null,activeCategory=null;
 const learningCategory={key:'learning',title:'یادگیری ماشین و علم داده',playlistIds:['PLOSXimu0czz4','PLkwcg2bJtvvY0M-CjvmfBzGl1dgrvBAjN','PLkwcg2bJtvvYAr0aaUHjKBegQoTfa5odQ','PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs'],displayTitles:{'PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs':'آموزش NumPy و SymPy'}};
 const programmingCategory={key:'programming',title:'مبانی کامپیوتر و برنامه‌نویسی',playlistIds:['PLkwcg2bJtvvYuyFQ9h8smvcw3zA91WHzL','PLkwcg2bJtvvb37PQkOZ40rJ2jcAdPpxXt','PLkwcg2bJtvvbwR9jY1f33FtN1-4SzB2Aj','PLkwcg2bJtvvYqkyhUeoCLrcHqtXpRLdHu','PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD']};
 const operationsCategory={key:'operations',title:'جبرخطی و تحقیق در عملیات',playlistIds:['PLkwcg2bJtvvZzBH8RIhpFLqgsdqxhCgoh','PLkwcg2bJtvvZnACuZDRZEP4ETNRzrRCqe','PLkwcg2bJtvvYaEpSQ7gwWlqvrS53E0LIf','PLkwcg2bJtvvY7H7xQkUbRwJn44CNzykl_','PLkwcg2bJtvvYjoNFNYskJP3SM-HVVBLZ8']};
-const categories=[learningCategory,programmingCategory,operationsCategory];
+const softwareCategory={key:'software',title:'نرم‌افزارهای ریاضی و محاسباتی و کارگاه‌ها',playlistIds:['PLkwcg2bJtvvYTUEDkB0hh5TI5X3TrdeBm','PLkwcg2bJtvvajE-ygnGd-W-0dex3Rp5nW','PLkwcg2bJtvvbwElYq9afuaotLz1j5t736','PLkwcg2bJtvvYcyEKmM57-tqFNa0kvZHWO','PLkwcg2bJtvvY1e34UtUDbzsAMjA2z7H4K','PLkwcg2bJtvvYrgRVa5GsercaksE1Iwk7X','PLkwcg2bJtvvbUinLy2hui299I1unqiQMj','PLkwcg2bJtvvYGdjIipTJXxcA2t4Hwmr9s','PLkwcg2bJtvvbAzuNhlW1bheSsvVQJSuKQ','PLkwcg2bJtvvZ1xkJvgkfEk10O0wt3p-iN']};
+const categories=[learningCategory,programmingCategory,operationsCategory,softwareCategory];
 function safeText(value){
   return String(value||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 }
