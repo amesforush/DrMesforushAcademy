@@ -224,24 +224,22 @@
     }
 
 
-    /* بزرگ‌نمایی تصاویر دو کارت در هر نیمه ستون کناری */
+    /* چیدمان یکسان و هم‌ارتفاع برای پلی‌لیست‌ها و ویدیوهای تازه */
     @media(min-width:901px){
-      .side-column>section{display:flex;flex-direction:column;min-height:0}
-      .side-column>section>.wrap{width:calc(100% - 24px);flex:1;min-height:0;display:flex;flex-direction:column}
+      .side-column{display:flex;flex-direction:column;min-height:0}
+      .side-column>section{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+      .side-column>section>.wrap{width:calc(100% - 24px);flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
       .side-column .section-head{flex:0 0 auto;margin-bottom:10px}
-      .side-column #featured-courses .featured-grid{
-        flex:1;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);align-items:stretch
-      }
-      /* زنجیره ارتفاع بخش تازه‌ها مانند پلی‌لیست‌های پیشنهادی */
-      .side-column #latest-updates .wrap,
-      .side-column #latest-updates .latest-update-columns,
-      .side-column #latest-updates .latest-update-columns>div{flex:1;min-height:0;display:flex;flex-direction:column}
+      .side-column #featured-courses .featured-grid,
       .side-column #latest-updates .latest-video-grid{
-        flex:1;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);align-items:stretch
+        display:grid;flex:1 1 0;min-height:0;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        grid-template-rows:minmax(0,1fr);align-items:stretch;gap:12px
       }
       .side-column .featured-card,.side-column .latest-video{height:100%;min-height:0;display:flex;flex-direction:column}
       .side-column .featured-cover,.side-column .latest-video img{
-        width:100%;height:100%;min-height:0;max-height:none;flex:1 1 auto;aspect-ratio:auto;object-fit:contain;background:#e5f0e8
+        display:block;width:100%;height:100%;min-height:0;max-height:none;
+        flex:1 1 auto;aspect-ratio:auto;object-fit:contain;background:#e5f0e8
       }
     }
 
@@ -284,9 +282,7 @@
     </div></section>
     <section id="latest-updates" class="latest-updates"><div class="wrap">
       <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2></div>
-      <div class="latest-update-columns">
-        <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div></div>
-      </div>
+      <div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div>
     </div></section>
   </aside>
 </main>
