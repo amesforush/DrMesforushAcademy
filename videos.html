@@ -179,6 +179,8 @@ document.getElementById('close-player').addEventListener('click',()=>{player.src
 search.addEventListener('input',render);
 fetch('videos.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error('manifest unavailable');return r.json();}).then(data=>{
   playlists=Array.isArray(data.playlists)?data.playlists:[];
+  const requestedCategory=new URLSearchParams(window.location.search).get('category');
+  if(requestedCategory&&categories.some(c=>c.key===requestedCategory))activeCategory=requestedCategory;
   render();
   if(!playlists.length)grid.innerHTML='<div class="empty">هنوز فهرست پلی‌لیست‌ها دریافت نشده است.</div>';
 }).catch(()=>{count.textContent='';grid.innerHTML='<div class="empty">دریافت فهرست ویدیوها ممکن نشد. لطفاً کمی بعد دوباره تلاش کنید.</div>';});
