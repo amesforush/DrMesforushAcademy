@@ -84,6 +84,9 @@
     .featured-link{margin-top:auto;padding-top:13px;color:var(--green2);font-size:13px;font-weight:800}
     @media(max-width:900px){.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:480px){.featured-grid{grid-template-columns:1fr}.featured-card{display:grid;grid-template-columns:112px minmax(0,1fr)}.featured-cover{height:100%;min-height:145px;aspect-ratio:auto}.featured-info{padding:12px}.featured-info h3{font-size:14px}}
+  
+    .site-views{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.65);color:var(--green);font-size:12px}
+    .site-views strong{font-weight:800}
   </style>
 
   <script type="application/ld+json">
@@ -149,7 +152,7 @@
     <div class="links"><a class="linkbox" href="contact.html">مشاهده همه راه‌های ارتباطی ←</a><a class="linkbox" href="mailto:ali.mesforush@shahroodut.ac.ir">✉ ایمیل</a><a class="linkbox" href="https://t.me/LATEX_Mesforush" target="_blank" rel="noopener">تلگرام</a><a class="linkbox" href="https://www.linkedin.com/in/ali-mesforush-05654615/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div></section>
 </main>
-<footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span></div></footer>
+<footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span><span class="site-views">تعداد بازدید کل سایت: <strong id="site-visit-count">در حال دریافت…</strong></span></div></footer>
 <script>
 (()=>{
  const input=document.getElementById("library-search"),button=document.getElementById("library-search-btn"),results=document.getElementById("library-search-results");
@@ -277,6 +280,25 @@
   const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده دوره‌ها ←";
   info.append(tag,title,description,link);card.append(img,info);target.append(card);
  });
+})();
+</script>
+
+<script data-goatcounter="https://drmesforush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  function showTotal(){
+    if(window.goatcounter && typeof window.goatcounter.visit_count==="function"){
+      window.goatcounter.visit_count({append:"#site-visit-count",path:"TOTAL",no_branding:true});
+      return true;
+    }
+    return false;
+  }
+  if(!showTotal()){
+    var tries=0, timer=setInterval(function(){
+      tries++;
+      if(showTotal() || tries>50) clearInterval(timer);
+    },100);
+  }
 })();
 </script>
 </body>
