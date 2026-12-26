@@ -343,8 +343,8 @@
    const latest=all.filter(video=>video.id&&video.title).slice(0,2);videoTarget.replaceChildren();
    if(!latest.length){showMessage(videoTarget,"فعلاً ویدیوی تازه‌ای برای نمایش وجود ندارد.");return;}
    latest.forEach(video=>{
-    const a=document.createElement("a");a.className="latest-video";a.href="https://www.youtube.com/watch?v="+encodeURIComponent(video.id);a.target="_blank";a.rel="noopener";
-    const img=document.createElement("img");img.src=video.thumbnail||("https://i.ytimg.com/vi/"+encodeURIComponent(video.id)+"/hqdefault.jpg");img.alt=video.title;img.loading="lazy";
+    const a=document.createElement("a");a.className="featured-card";a.href="https://www.youtube.com/watch?v="+encodeURIComponent(video.id);a.target="_blank";a.rel="noopener noreferrer";
+    const img=document.createElement("img");img.className="featured-cover";img.src=video.thumbnail||("https://i.ytimg.com/vi/"+encodeURIComponent(video.id)+"/hqdefault.jpg");img.alt=video.title;img.loading="lazy";
     a.append(img);videoTarget.append(a);
    });
   }catch(error){showMessage(videoTarget,"دریافت ویدیوهای تازه در حال حاضر ممکن نیست.");}
