@@ -285,7 +285,7 @@
    selected.forEach(playlist=>{
     const card=document.createElement("a");
     card.className="featured-card";
-    card.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
+    card.href="videos.html?playlist="+encodeURIComponent(playlist.id);
     card.target="_blank";card.rel="noopener noreferrer";
     const img=document.createElement("img");
     img.className="featured-cover";
