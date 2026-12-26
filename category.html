@@ -29,6 +29,16 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 
 .resource-section{margin-top:34px}#resource-search{width:100%;max-width:560px;padding:13px 16px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;margin:4px 0 12px;outline-color:var(--green2)}.resource-filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 12px}.resource-filters label{font-size:13px;color:var(--muted);font-weight:700}.resource-filters select{min-width:190px;padding:10px 12px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;outline-color:var(--green2)}.resource-status{font-size:13px;color:var(--muted);margin:8px 0 14px}.resource-tree{display:grid;gap:12px}.resource-folder{background:rgba(255,255,255,.82);border:1px solid #d5e4d9;border-radius:13px;padding:13px 17px}.resource-folder>summary{cursor:pointer;color:var(--green);font-weight:700}.resource-folder>summary::marker{color:var(--green2)}.resource-folder-count{font-size:12px;color:var(--muted);font-weight:400;margin-right:8px}.resource-children{display:grid;gap:9px;margin:12px 0 2px;padding-right:14px;border-right:2px solid #dce9df}.resource-file{display:block;color:var(--green2);font-size:13px;text-decoration:none;padding:5px 2px;overflow-wrap:anywhere}.resource-file:hover{text-decoration:underline;color:var(--green)}.resource-empty{color:var(--muted);font-size:14px;padding:12px}
 .resource-file-group{margin-top:5px;padding-top:7px;border-top:1px solid #e4eee6}.resource-group-title{font-size:13px;color:var(--muted);font-weight:700;margin:4px 0}.resource-file-group .resource-file{padding-right:8px}
+.subject-index{margin-top:30px}
+.subject-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.subject-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:21px;background:rgba(255,255,255,.88);border:1px solid #d5e4d9;border-radius:15px;text-decoration:none;transition:.18s;min-width:0}
+.subject-card:hover{transform:translateY(-3px);border-color:#9bbca5;box-shadow:0 9px 22px #173e3010}
+.subject-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:#e5f0e8;color:var(--green2);font-weight:800;font-size:20px;direction:ltr}
+.subject-card h3{margin:0;color:var(--green);font-size:17px}
+.subject-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.9}
+.subject-more{margin-top:auto;padding-top:5px;color:var(--green2);font-size:13px;font-weight:800}
+@media(max-width:560px){.subject-grid{grid-template-columns:1fr;gap:11px}.subject-card{padding:17px}.subject-card h3{font-size:16px}}
+
 </style></head>
 <body>
 <header><div class="wrap top"><div class="brand-wrap"><img class="logo" src="logo.webp" alt="لوگوی آکادمی"><div class="brand">آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></div></div><a class="contact-link" href="contact.html">ارتباط با من</a></div></header>
@@ -62,6 +72,35 @@ const data={
 "numerical-math":{title:"آنالیز عددی و محاسبات عددی",description:"منابع آموزش آنالیز عددی و محاسبات عددی؛ روش‌های عددی، حل محاسباتی مسائل ریاضی، الگوریتم‌های علمی و کاربرد محاسبات در ریاضیات.",overview:"این حوزه به طراحی و تحلیل روش‌های محاسباتی برای حل مسائل ریاضی می‌پردازد؛ به‌ویژه در مواردی که حل دقیق یا تحلیلی مسئله دشوار است.",highlights:[["روش‌های عددی","تقریب جواب مسائل ریاضی با الگوریتم‌های محاسباتی."],["محاسبات علمی","به‌کارگیری رایانه برای تحلیل و حل مسائل علمی."],["ریاضیات محاسباتی","پیوند مفاهیم ریاضی با الگوریتم‌ها و پیاده‌سازی محاسباتی."]],pathNote:"برای مشاهده محتوای فعلی این حوزه، زیر‌بخش (کاربست کامپیوتر در) محاسبات عددی را باز کنید.",path:"Numerical-Analysis-and-Computational-Mathematics",items:[["(کاربست کامپیوتر در) محاسبات عددی","منابع آموزشی ریاضیات محاسباتی بر اساس سرفصل جدید.","Computaional-Mathematics-New-Syllabus"]]}
 };
 const key=new URLSearchParams(location.search).get("subject"),item=data[key]||data["linear-algebra"];
+if(!key){
+ document.title="کتابخانه آموزشی | آکادمی دکتر مس‌فروش";
+ document.querySelector('meta[name="description"]').setAttribute("content","مرور همه بخش‌های کتابخانه آموزشی آکادمی دکتر مس‌فروش: جبر خطی، معادلات دیفرانسیل، ریاضیات دانشگاهی، ریاضیات مدرسه، برنامه‌نویسی و آنالیز عددی.");
+ document.querySelector('meta[property="og:title"]').setAttribute("content",document.title);
+ document.querySelector('meta[name="twitter:title"]').setAttribute("content",document.title);
+ document.getElementById("title").textContent="همه بخش‌های کتابخانه آموزشی";
+ document.getElementById("description").textContent="موضوع موردنظر خود را انتخاب کنید تا به مجموعه جزوه‌ها، کتاب‌ها و منابع آموزشی همان بخش دسترسی پیدا کنید.";
+ document.querySelector(".overview-section").style.display="none";
+ document.querySelector(".resource-section").style.display="none";
+ document.getElementById("browse").style.display="none";
+ document.getElementById("path-note").style.display="none";
+ document.querySelectorAll(".note").forEach(x=>x.style.display="none");
+ const section=document.createElement("section");
+ section.className="subject-index";
+ section.setAttribute("aria-label","همه بخش‌های کتابخانه آموزشی");
+ const heading=document.createElement("h2");heading.className="section-title";heading.textContent="انتخاب موضوع";section.append(heading);
+ const intro=document.createElement("p");intro.className="overview-intro";intro.textContent="برای مشاهده منابع هر حوزه، یکی از بخش‌های زیر را انتخاب کنید.";section.append(intro);
+ const grid=document.createElement("div");grid.className="subject-grid";
+ const icons={"linear-algebra":"∑","differential-equations":"∂","calculus":"∫","school-math":"π","programming":"</>","numerical-math":"√"};
+ Object.entries(data).forEach(([slug,subject])=>{
+  const a=document.createElement("a");a.className="subject-card";a.href="category.html?subject="+encodeURIComponent(slug);
+  const icon=document.createElement("span");icon.className="subject-icon";icon.textContent=icons[slug]||"•";
+  const title=document.createElement("h3");title.textContent=subject.title;
+  const desc=document.createElement("p");desc.textContent=subject.description;
+  const more=document.createElement("span");more.className="subject-more";more.textContent="مشاهده منابع ←";
+  a.append(icon,title,desc,more);grid.append(a);
+ });
+ section.append(grid);document.querySelector(".hero").after(section);
+}else{
 document.title=item.title+" | آکادمی دکتر مس‌فروش";
 document.querySelector('meta[name="description"]').setAttribute("content",item.description);
 document.querySelector('link[rel="canonical"]').setAttribute("href",location.href.split("#")[0]);
@@ -123,5 +162,6 @@ function applyResourceFilters(){const q=resourceSearch.value.trim().toLocaleLowe
 resourceSearch.addEventListener("input",applyResourceFilters);
 resourceTypeFilter.addEventListener("change",applyResourceFilters);
 loadResources();
+}
 </script><script data-goatcounter="https://drmesforush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
