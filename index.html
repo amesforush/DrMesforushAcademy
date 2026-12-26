@@ -71,6 +71,19 @@
     .latest-resource-meta{display:block;color:var(--muted);font-size:12px;margin-top:3px}
     .latest-resource-status{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:12px;background:#edf5ef;color:#1d5b49;font-size:11px}
     @media(max-width:650px){.latest-resource-list{grid-template-columns:1fr}}
+
+    .featured-courses{background:rgba(255,255,255,.34);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+    .featured-card{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:15px;transition:.2s;min-width:0}
+    .featured-card:hover{transform:translateY(-4px);border-color:#b9cbbf;box-shadow:0 12px 26px #183b3014}
+    .featured-cover{width:100%;aspect-ratio:16/9;object-fit:cover;background:#e5f0e8}
+    .featured-info{padding:16px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+    .featured-tag{display:inline-block;padding:3px 9px;border-radius:20px;background:#e8f2ea;color:#1d5b49;font-size:11px;font-weight:800;margin-bottom:8px}
+    .featured-info h3{margin:0 0 7px;color:var(--green);font-size:16px;line-height:1.7}
+    .featured-info p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}
+    .featured-link{margin-top:auto;padding-top:13px;color:var(--green2);font-size:13px;font-weight:800}
+    @media(max-width:900px){.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:480px){.featured-grid{grid-template-columns:1fr}.featured-card{display:grid;grid-template-columns:112px minmax(0,1fr)}.featured-cover{height:100%;min-height:145px;aspect-ratio:auto}.featured-info{padding:12px}.featured-info h3{font-size:14px}}
   </style>
 
   <script type="application/ld+json">
@@ -90,6 +103,28 @@
     <h1>به آکادمی دکتر مس‌فروش خوش آمدید</h1>
     <p>مرجعی برای دسترسی به درس‌نامه‌ها، جزوه‌ها، کتاب‌ها، مقالات علمی و پروژه‌های پژوهشی در ریاضیات، علوم کامپیوتر و علوم محاسباتی.</p>
     <div class="actions"><a class="btn primary" href="#library">ورود به کتابخانه آموزشی</a><a class="btn secondary" href="videos.html">مشاهده ویدیوهای آموزشی</a></div>
+  </div></section>
+
+  <section id="featured-courses" class="featured-courses"><div class="wrap">
+    <div class="section-head"><h2>دوره‌های پیشنهادی</h2><p>برای شروع یادگیری، یکی از مسیرهای آموزشی منتخب آکادمی را انتخاب کنید.</p></div>
+    <div class="featured-grid">
+      <a class="featured-card" href="videos.html?category=learning">
+        <img class="featured-cover" src="ML-Nw-cover.png" alt="یادگیری ماشین و علم داده" loading="lazy">
+        <div class="featured-info"><span class="featured-tag">هوش مصنوعی و داده</span><h3>یادگیری ماشین و علم داده</h3><p>آشنایی با مبانی یادگیری ماشین، شبکه‌های عصبی و ابزارهای تحلیل داده.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
+      </a>
+      <a class="featured-card" href="videos.html?category=programming">
+        <img class="featured-cover" src="Pro-py-C.png" alt="مبانی کامپیوتر و برنامه‌نویسی" loading="lazy">
+        <div class="featured-info"><span class="featured-tag">مهارت‌های برنامه‌نویسی</span><h3>مبانی کامپیوتر و برنامه‌نویسی</h3><p>یادگیری مفاهیم پایه کامپیوتر و زبان‌های برنامه‌نویسی.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
+      </a>
+      <a class="featured-card" href="videos.html?category=numerical-analysis">
+        <img class="featured-cover" src="NUM.png" alt="آنالیز عددی و محاسبات عددی" loading="lazy">
+        <div class="featured-info"><span class="featured-tag">ریاضیات محاسباتی</span><h3>آنالیز عددی و محاسبات عددی</h3><p>آشنایی با روش‌های عددی و محاسبات علمی برای حل مسائل ریاضی.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
+      </a>
+      <a class="featured-card" href="videos.html?category=differential-equations">
+        <img class="featured-cover" src="ODE-PDE.png" alt="معادلات دیفرانسیل و معادلات با مشتقات جزئی" loading="lazy">
+        <div class="featured-info"><span class="featured-tag">ریاضیات کاربردی</span><h3>معادلات دیفرانسیل و معادلات با مشتقات جزئی</h3><p>مطالعه معادلات دیفرانسیل و روش‌های مرتبط با حل آن‌ها.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
+      </a>
+    </div>
   </div></section>
   <section id="library"><div class="wrap">
     <div class="section-head"><h2>کتابخانه آموزشی</h2><p>برای مشاهده منابع هر حوزه، وارد بخش مربوط شوید.</p></div>
