@@ -143,7 +143,7 @@ const grid=document.createElement("div");grid.className="subject-grid";
   if(manifest.truncated)throw new Error("فهرست منابع ناقص است");
   grid.querySelectorAll(".subject-card p[data-subject-path]").forEach(desc=>{
    const root=desc.dataset.subjectPath;
-   const lessons=sortByName(manifest.tree.filter(entry=>entry.type==="tree"&&entry.path!==root&&entry.path.slice(0,entry.path.lastIndexOf("/"))===root));
+   const lessons=manifest.tree.filter(entry=>entry.type==="tree"&&entry.path!==root&&entry.path.slice(0,entry.path.lastIndexOf("/"))===root).sort((a,b)=>a.path.split("/").pop().localeCompare(b.path.split("/").pop(),"en",{sensitivity:"base"}));
    const names=lessons.map(entry=>{const folder=entry.path.split("/").pop();return lessonTranslations[folder]||folder.replaceAll("-"," ");});
    desc.textContent=names.length?names.join("، "):"هنوز درسی در این بخش ثبت نشده است.";
   });
