@@ -23,7 +23,7 @@
 .wrap{width:min(1080px,92%);margin:auto}header{background:rgba(237,245,239,.88);border-bottom:1px solid #dce3ef}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.logo{width:96px;height:96px;object-fit:contain;background:transparent;border-radius:12px;padding:4px}.brand-wrap{display:flex;align-items:center;gap:16px}.brand{font-weight:700;color:var(--green);font-size:18px}.brand small{display:block;color:var(--muted);font-size:11px;direction:ltr;text-align:right}.contact-link{color:var(--green2);font-weight:700;font-size:14px}.contact-link:hover{text-decoration:underline}
 main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:rgba(255,255,255,.48);color:var(--ink);border:1px solid #dce3ef;border-radius:22px;padding:34px 36px;box-shadow:0 8px 24px #173e3008}.eyebrow{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:var(--muted);max-width:760px}.section-title{margin:34px 0 14px;font-size:21px;color:var(--green)}
-.overview{margin-top:30px}.overview-intro{margin:-5px 0 16px;color:var(--muted);font-size:14px;max-width:820px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{display:block;background:#fff;border:1px solid #dce3ef;border-radius:16px;padding:20px;text-decoration:none;color:inherit;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#a9c8b3;box-shadow:0 10px 24px #173e3010}.card h3{margin:0 0 7px;color:var(--green);font-size:18px}.highlight{background:rgba(255,255,255,.62);border-color:#dce3ef}.highlight .number{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#e5f0e8;color:var(--green2);font-weight:800;margin-bottom:10px;font-size:13px}.card p{margin:0;color:var(--muted);font-size:14px}.action{display:inline-block;margin-top:24px;padding:11px 20px;background:var(--green2);color:#fff;border-radius:10px;text-decoration:none;font-weight:700}
+.action{display:inline-block;margin-top:24px;padding:11px 20px;background:var(--green2);color:#fff;border-radius:10px;text-decoration:none;font-weight:700}
 .note{margin-top:24px;color:var(--muted);font-size:13px}footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid #dce3ef;padding:18px 0;font-size:13px}
 @media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
 
@@ -35,7 +35,6 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 <main class="wrap">
 <a class="back" href="index.html#library">← بازگشت به کتابخانه آموزشی</a>
 <section class="hero"><div class="eyebrow">کتابخانه آموزشی آکادمی</div><h1 id="title">عنوان بخش</h1><p id="description"></p></section>
-<section class="overview"><h2 class="section-title">در این بخش چه خواهید یافت؟</h2><p class="overview-intro" id="overview-intro"></p><div class="cards" id="highlights"></div></section>
 <section class="resource-section">
 <h2 class="section-title">فهرست خودکار منابع</h2>
 <p class="overview-intro">پوشه‌ها و فایل‌های این بخش مستقیماً از مخزن آموزشی دریافت می‌شوند. می‌توانید منابع را بر اساس نام فایل جست‌وجو یا بر پایه نوع محتوا فیلتر کنید. تشخیص نوع محتوا با توجه به واژه‌های موجود در نام فایل و پوشه انجام می‌شود.</p>
@@ -68,8 +67,6 @@ document.querySelector('meta[name="twitter:title"]').setAttribute("content",docu
 document.querySelector('meta[name="twitter:description"]').setAttribute("content",item.description);
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
-document.getElementById("overview-intro").textContent=item.overview||"";
-document.getElementById("highlights").innerHTML=(item.highlights||[]).map((x,i)=>`<article class="card highlight"><span class="number">${String(i+1).padStart(2,"0")}</span><h3>${x[0]}</h3><p>${x[1]}</p></article>`).join("");
 document.getElementById("path-note").textContent=item.pathNote||"";
 document.getElementById("browse").href="https://github.com/amesforush/DrMesforushAcademy/tree/main/"+item.path;
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
