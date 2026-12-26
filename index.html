@@ -85,8 +85,8 @@
     @media(max-width:900px){.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:480px){.featured-grid{grid-template-columns:1fr}.featured-card{display:grid;grid-template-columns:112px minmax(0,1fr)}.featured-cover{height:100%;min-height:145px;aspect-ratio:auto}.featured-info{padding:12px}.featured-info h3{font-size:14px}}
   
-    .site-views{display:inline-flex;align-items:center;gap:5px;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--muted);font-size:10px;font-weight:400;opacity:.8}
-    .site-views strong{font-weight:500;color:var(--muted)}
+    .site-views{display:inline-flex;align-items:center;gap:4px;margin:0;padding:0;border:0;background:transparent;color:#89948d;font-size:10px;font-weight:400;opacity:.75;line-height:1.5}
+    .site-views strong{font-weight:400;color:inherit}
   </style>
 
   <script type="application/ld+json">
@@ -152,7 +152,7 @@
     <div class="links"><a class="linkbox" href="contact.html">مشاهده همه راه‌های ارتباطی ←</a><a class="linkbox" href="mailto:ali.mesforush@shahroodut.ac.ir">✉ ایمیل</a><a class="linkbox" href="https://t.me/LATEX_Mesforush" target="_blank" rel="noopener">تلگرام</a><a class="linkbox" href="https://www.linkedin.com/in/ali-mesforush-05654615/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div></section>
 </main>
-<footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span><span class="site-views">تعداد بازدید کل سایت: <strong id="site-visit-count">در حال دریافت…</strong></span></div></footer>
+<footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span><span class="site-views">بازدید کل: <strong id="site-visit-count">—</strong></span></div></footer>
 <script>
 (()=>{
  const input=document.getElementById("library-search"),button=document.getElementById("library-search-btn"),results=document.getElementById("library-search-results");
@@ -286,19 +286,12 @@
 <script data-goatcounter="https://drmesforush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 (function(){
-  function showTotal(){
-    if(window.goatcounter && typeof window.goatcounter.visit_count==="function"){
-      window.goatcounter.visit_count({append:"#site-visit-count",path:"TOTAL",no_branding:true});
-      return true;
-    }
-    return false;
-  }
-  if(!showTotal()){
-    var tries=0, timer=setInterval(function(){
-      tries++;
-      if(showTotal() || tries>50) clearInterval(timer);
-    },100);
-  }
+  var output=document.getElementById("site-visit-count");
+  if(!output)return;
+  fetch("https://drmesforush.goatcounter.com/counter/TOTAL.json")
+    .then(function(response){if(!response.ok)throw new Error("Counter unavailable");return response.json();})
+    .then(function(data){if(data&&data.count!==undefined)output.textContent=data.count;})
+    .catch(function(){output.textContent="";});
 })();
 </script>
 </body>
