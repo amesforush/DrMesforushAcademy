@@ -276,6 +276,76 @@
       }
     }
 
+
+    /* سربرگ موبایل: برند در بالا و منوی منظم در دو ستون */
+    @media(max-width:600px){
+      header .nav{
+        width:94%;
+        min-height:0;
+        padding:9px 0 11px;
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+        gap:9px;
+      }
+      header .brand{
+        width:100%;
+        justify-content:center;
+        gap:10px;
+        font-size:14px;
+        line-height:1.5;
+      }
+      header .brand-logo{
+        width:52px;
+        height:52px;
+        padding:2px;
+      }
+      header .brand small{
+        font-size:9px;
+        text-align:right;
+      }
+      header nav{
+        width:100%;
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:stretch;
+        justify-content:stretch;
+        gap:7px;
+        white-space:normal;
+        font-size:11px;
+      }
+      header nav>a{
+        min-width:0;
+        min-height:38px;
+        padding:7px 5px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        line-height:1.5;
+        white-space:normal;
+        background:rgba(255,255,255,.72);
+        border:1px solid var(--line);
+        border-radius:8px;
+      }
+      header nav .contact-nav-link{
+        gap:5px;
+        flex-direction:row;
+      }
+      header nav .contact-nav-link img{
+        width:27px;
+        height:27px;
+      }
+      header nav .donation-nav-link{
+        grid-column:1 / -1;
+        min-height:36px;
+        padding:6px 10px;
+        background:#1d5b49;
+        border-color:#1d5b49;
+        color:#fff;
+      }
+    }
+
   </style>
 
   <script type="application/ld+json">
