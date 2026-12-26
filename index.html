@@ -117,6 +117,37 @@
   
     .site-views{display:inline-flex;align-items:center;gap:4px;margin:0;padding:0;border:0;background:transparent;color:#89948d;font-size:10px;font-weight:400;opacity:.75;line-height:1.5}
     .site-views strong{font-weight:400;color:inherit}
+
+    /* صفحه اصلی دو ستونه: محتوای آکادمی در راست و تازه‌ها در چپ */
+    .home-layout{width:min(1440px,96%);margin:0 auto;padding:24px 0 42px;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:start;direction:rtl}
+    .main-column,.side-column{min-width:0}
+    .main-column>section,.side-column>section{margin:0 0 18px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.48)}
+    .main-column .hero{padding:34px 0 38px}
+    .main-column .hero-inner{max-width:none;padding:0 26px}
+    .main-column h1{font-size:clamp(25px,2.5vw,36px);line-height:1.55}
+    .main-column .hero p{font-size:14px;margin-bottom:20px}
+    .main-column .btn{font-size:12px;padding:9px 13px}
+    .main-column section:not(.hero){padding:27px 0}
+    .main-column .wrap{width:calc(100% - 38px)}
+    .main-column .about-box{grid-template-columns:1fr;gap:16px}
+    .main-column .donation-box{padding:24px 18px}
+    .side-column>section{padding:22px 0}
+    .side-column .wrap{width:calc(100% - 32px)}
+    .side-column .section-head{margin-bottom:15px}
+    .side-column .section-head h2{font-size:20px}
+    .side-column .section-head p{font-size:12px}
+    .featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+    .featured-info{padding:11px}
+    .featured-info h3{font-size:13px;line-height:1.65}
+    .featured-info p{font-size:11px;line-height:1.7}
+    .featured-link{font-size:11px;padding-top:8px}
+    .featured-tag{font-size:10px}
+    .latest-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+    .latest-video-info{padding:9px 10px}
+    .latest-video-title{font-size:12px;line-height:1.7}
+    .latest-video-meta{font-size:10px}
+    @media(max-width:900px){.home-layout{width:min(760px,94%);grid-template-columns:1fr;gap:14px;padding-top:15px}.main-column{grid-row:1}.side-column{grid-row:2}.main-column .hero{padding:32px 0}.main-column .hero-inner{padding:0 20px}}
+    @media(max-width:480px){.home-layout{width:94%}.main-column .hero-inner{padding:0 16px}.featured-grid,.latest-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.side-column .wrap{width:calc(100% - 24px)}}
   </style>
 
   <script type="application/ld+json">
@@ -130,42 +161,45 @@
     <nav aria-label="منوی اصلی"><a href="#home">خانه</a><a href="category.html" target="_blank" rel="noopener noreferrer">کتابخانه آموزشی</a><a href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
   </div>
 </header>
-<main>
-  <section class="hero" id="home"><div class="wrap hero-inner">
-    <div class="eyebrow">یادگیری • آموزش • پژوهش</div>
-    <h1>آکادمی دکتر مس‌فروش | آموزش، پژوهش و دانش</h1>
-    <p>دسترسی آزاد به مجموعه‌ای از دوره‌های آموزشی، منابع دانشگاهی، کتاب‌ها و مقالات علمی در حوزه ریاضیات، علوم محاسباتی و برنامه‌نویسی.</p>
-    <div class="actions"><a class="btn primary" href="category.html" target="_blank" rel="noopener noreferrer">ورود به کتابخانه آموزشی</a><a class="btn secondary" href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات علمی</a><a class="btn secondary" href="videos.html">مشاهده ویدیوهای آموزشی</a><a class="btn secondary" href="#latest-updates">مشاهده تازه‌ترین مطالب</a></div>
-  </div></section>
-
-  <section id="featured-courses" class="featured-courses"><div class="wrap">
-    <div class="section-head"><h2>پلی‌لیست‌های پیشنهادی</h2></div>
-    <div class="featured-grid" id="featured-course-grid" aria-live="polite">
-      <p class="search-message">در حال انتخاب دوره‌های پیشنهادی…</p>
-    </div>
-  </div></section>
-  <section id="latest-updates" class="latest-updates"><div class="wrap">
-    <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2><p>آخرین ویدیوهای منتشرشده در کانال یوتیوب آکادمی دکتر مس‌فروش.</p></div>
-    <div class="latest-update-columns">
-      <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div><a class="more" href="videos.html">مشاهده همه ویدیوها ←</a></div>
-    </div>
-  </div></section>
-  <section id="about"><div class="wrap about-box">
-    <div><h2>درباره آکادمی</h2><p>آکادمی دکتر مس‌فروش با هدف فراهم‌کردن دسترسی آسان به محتوای آموزشی و منابع علمی شکل گرفته است. در این وب‌سایت می‌توانید به مجموعه‌ای از مطالب آموزشی، کتاب‌ها، مقالات و منابع مرتبط با درس‌ها و دوره‌های ویدئویی دسترسی پیدا کنید.</p></div>
-    <div><div class="quote">دانش زمانی ارزشمندتر می‌شود که به اشتراک گذاشته شود.</div><p style="margin-top:14px"><a class="btn primary" href="about.html">آشنایی بیشتر با آکادمی ←</a></p></div>
-  </div></section>
-  <section id="donation" class="donation-section"><div class="wrap">
-    <div class="donation-box">
-      <div class="donation-icon" aria-hidden="true">♥</div>
-      <h2>حمایت از آکادمی دکتر مس‌فروش</h2>
-      <p>تمامی محتوای آموزشی آکادمی با هدف گسترش دانش و دسترسی آزاد به آموزش ارائه می‌شود. اگر این مطالب برای شما مفید بوده‌اند، حمایت شما کمک می‌کند این مسیر آموزشی مستقل و رایگان ادامه پیدا کند.</p>
-      <a class="donation-btn" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">حمایت مالی از آکادمی <span aria-hidden="true">←</span></a>
-    </div>
-  </div></section>
-  <section id="contact"><div class="wrap">
-    <div class="section-head"><h2>ارتباط با من</h2><p>برای پرسش‌ها، پیشنهادها و همکاری‌های آموزشی و پژوهشی، از راه‌های ارتباطی زیر استفاده کنید.</p></div>
-    <div class="links"><a class="linkbox" href="contact.html">مشاهده همه راه‌های ارتباطی ←</a><a class="linkbox" href="mailto:ali.mesforush@shahroodut.ac.ir">✉ ایمیل</a><a class="linkbox" href="https://t.me/LATEX_Mesforush" target="_blank" rel="noopener">تلگرام</a><a class="linkbox" href="https://www.linkedin.com/in/ali-mesforush-05654615/" target="_blank" rel="noopener">LinkedIn</a></div>
-  </div></section>
+<main class="home-layout">
+  <div class="main-column">
+    <section class="hero" id="home"><div class="wrap hero-inner">
+      <div class="eyebrow">یادگیری • آموزش • پژوهش</div>
+      <h1>آکادمی دکتر مس‌فروش | آموزش، پژوهش و دانش</h1>
+      <p>دسترسی آزاد به مجموعه‌ای از دوره‌های آموزشی، منابع دانشگاهی، کتاب‌ها و مقالات علمی در حوزه ریاضیات، علوم محاسباتی و برنامه‌نویسی.</p>
+      <div class="actions"><a class="btn primary" href="category.html" target="_blank" rel="noopener noreferrer">ورود به کتابخانه آموزشی</a><a class="btn secondary" href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات علمی</a><a class="btn secondary" href="videos.html">مشاهده ویدیوهای آموزشی</a><a class="btn secondary" href="#latest-updates">مشاهده تازه‌ترین مطالب</a></div>
+    </div></section>
+    <section id="about"><div class="wrap about-box">
+      <div><h2>درباره آکادمی</h2><p>آکادمی دکتر مس‌فروش با هدف فراهم‌کردن دسترسی آسان به محتوای آموزشی و منابع علمی شکل گرفته است. در این وب‌سایت می‌توانید به مجموعه‌ای از مطالب آموزشی، کتاب‌ها، مقالات و منابع مرتبط با درس‌ها و دوره‌های ویدئویی دسترسی پیدا کنید.</p></div>
+      <div><div class="quote">دانش زمانی ارزشمندتر می‌شود که به اشتراک گذاشته شود.</div><p style="margin-top:14px"><a class="btn primary" href="about.html">آشنایی بیشتر با آکادمی ←</a></p></div>
+    </div></section>
+    <section id="donation" class="donation-section"><div class="wrap">
+      <div class="donation-box">
+        <div class="donation-icon" aria-hidden="true">♥</div>
+        <h2>حمایت از آکادمی دکتر مس‌فروش</h2>
+        <p>تمامی محتوای آموزشی آکادمی با هدف گسترش دانش و دسترسی آزاد به آموزش ارائه می‌شود. اگر این مطالب برای شما مفید بوده‌اند، حمایت شما کمک می‌کند این مسیر آموزشی مستقل و رایگان ادامه پیدا کند.</p>
+        <a class="donation-btn" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">حمایت مالی از آکادمی <span aria-hidden="true">←</span></a>
+      </div>
+    </div></section>
+    <section id="contact"><div class="wrap">
+      <div class="section-head"><h2>ارتباط با من</h2><p>برای پرسش‌ها، پیشنهادها و همکاری‌های آموزشی و پژوهشی، از راه‌های ارتباطی زیر استفاده کنید.</p></div>
+      <div class="links"><a class="linkbox" href="contact.html">مشاهده همه راه‌های ارتباطی ←</a><a class="linkbox" href="mailto:ali.mesforush@shahroodut.ac.ir">✉ ایمیل</a><a class="linkbox" href="https://t.me/LATEX_Mesforush" target="_blank" rel="noopener">تلگرام</a><a class="linkbox" href="https://www.linkedin.com/in/ali-mesforush-05654615/" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div></section>
+  </div>
+  <aside class="side-column" aria-label="پلی‌لیست‌های پیشنهادی و ویدیوهای تازه">
+    <section id="featured-courses" class="featured-courses"><div class="wrap">
+      <div class="section-head"><h2>پلی‌لیست‌های پیشنهادی</h2></div>
+      <div class="featured-grid" id="featured-course-grid" aria-live="polite">
+        <p class="search-message">در حال دریافت پلی‌لیست‌های پیشنهادی…</p>
+      </div>
+    </div></section>
+    <section id="latest-updates" class="latest-updates"><div class="wrap">
+      <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2><p>آخرین ویدیوهای منتشرشده در کانال یوتیوب آکادمی دکتر مس‌فروش.</p></div>
+      <div class="latest-update-columns">
+        <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div><a class="more" href="videos.html">مشاهده همه ویدیوها ←</a></div>
+      </div>
+    </div></section>
+  </aside>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span><span class="site-views">بازدید کل: <strong id="site-visit-count">—</strong></span></div></footer>
 
