@@ -241,7 +241,7 @@
  const message=value=>{results.replaceChildren();const p=document.createElement("p");p.className="search-message";p.textContent=value;results.append(p);};
  function getFiles(){
   if(files)return Promise.resolve(files);
-  if(!filesLoading)filesLoading=fetch(treeApi,{headers:{"Accept":"application/vnd.github+json"}}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{if(data.truncated)throw Error("فهرست منابع کامل دریافت نشد");files=(data.tree||[]).filter(x=>x.type==="blob");return files;});
+  if(!filesLoading)filesLoading=fetch(treeApi,{headers:{"Accept":"application/vnd.github+json"}}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{if(data.truncated)throw Error("فهرست منابع کامل دریافت نشد");files=(data.tree||[]).filter(x=>x.type==="blob"&&categories.some(([root])=>x.path.startsWith(root+"/")));return files;});
   return filesLoading;
  }
  function getVideos(){
