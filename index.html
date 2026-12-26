@@ -355,6 +355,24 @@
     .global-search button{flex:0 0 auto;border:0;border-radius:9px;padding:10px 19px;background:#1d5b49;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
     .global-search button:hover{background:#164536}
     @media(max-width:600px){.global-search{width:94%;margin-top:9px;padding:10px;gap:8px;flex-wrap:wrap}.global-search label{width:100%;font-size:13px}.global-search input[type="search"]{font-size:12px;padding:9px 10px}.global-search button{padding:9px 13px;font-size:12px}}
+
+    .global-search{width:min(1440px,96%);margin:12px auto 0;padding:13px 16px;background:rgba(255,255,255,.86);border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;gap:12px}
+    .global-search label{flex:0 0 auto;color:var(--green);font-weight:800;font-size:14px}
+    .global-search input[type="search"]{flex:1;min-width:0;padding:10px 14px;border:1px solid #cbdccf;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-size:13px;outline-color:var(--green2)}
+    .global-search button{flex:0 0 auto;border:0;border-radius:9px;padding:10px 19px;background:#1d5b49;color:#fff;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+    .global-search button:hover{background:#164536}
+    .global-search-results{width:min(1440px,96%);margin:12px auto 0;padding:16px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:12px}
+    .global-search-results[hidden]{display:none}
+    .global-search-results-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .global-search-results-head h2{margin:0;color:var(--green);font-size:18px}
+    .global-search-results-head button{border:1px solid var(--line);background:#f4f8f4;color:var(--green);border-radius:8px;padding:6px 12px;font:inherit;font-size:12px;cursor:pointer}
+    .global-search-status{margin:7px 0 12px;color:var(--muted);font-size:12px}
+    .global-result-group{margin-top:13px}.global-result-group h3{margin:0 0 7px;color:var(--green);font-size:14px}
+    .global-result{display:block;padding:9px 11px;margin:6px 0;background:#f8fbf8;border:1px solid #e1ebe3;border-radius:9px}
+    .global-result strong{display:block;color:#1d5b49;font-size:13px;line-height:1.7}
+    .global-result small{display:block;color:var(--muted);font-size:11px;line-height:1.7;margin-top:2px;overflow-wrap:anywhere}
+    .global-search-empty{padding:14px;background:#f8fbf8;border-radius:9px;color:var(--muted);font-size:13px}
+    @media(max-width:600px){.global-search{width:94%;margin-top:9px;padding:10px;gap:8px;flex-wrap:wrap}.global-search label{width:100%;font-size:13px}.global-search input[type="search"]{font-size:12px;padding:9px 10px}.global-search button{padding:9px 13px;font-size:12px}.global-search-results{width:94%;padding:12px}.global-search-results-head h2{font-size:16px}}
   </style>
 
   <script type="application/ld+json">
@@ -368,12 +386,16 @@
     <nav aria-label="منوی اصلی"><a href="#home">خانه</a><a href="category.html" target="_blank" rel="noopener noreferrer">کتابخانه آموزشی</a><a href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
   </div>
 </header>
-<form class="global-search" role="search" action="https://www.google.com/search" method="get">
+<form class="global-search" id="global-search-form" role="search">
   <label for="site-global-search">جستجوی سراسری آکادمی</label>
-  <input id="site-global-search" type="search" name="q" placeholder="موضوع، درس، ویدیو، کتاب یا مقاله موردنظر را بنویسید…" aria-label="جست‌وجو در تمام محتوای سایت" required>
-  <input type="hidden" name="sitesearch" value="amesforush.github.io/DrMesforushAcademy">
+  <input id="site-global-search" type="search" placeholder="نام درس، موضوع، ویدیو، کتاب یا مقاله را بنویسید…" aria-label="جست‌وجو در محتوای سایت" autocomplete="off" required>
   <button type="submit">جستجو</button>
 </form>
+<section class="global-search-results" id="global-search-results" hidden aria-live="polite">
+  <div class="global-search-results-head"><h2>نتایج جستجو</h2><button type="button" id="global-search-clear">پاک کردن</button></div>
+  <p id="global-search-status" class="global-search-status"></p>
+  <div id="global-search-list"></div>
+</section>
 <main class="home-layout">
   <div class="main-column">
     <section class="hero" id="home"><div class="wrap hero-inner">
@@ -469,6 +491,82 @@
  }
 
  loadLatestVideos();
+})();
+</script>
+
+
+<script>
+(()=> {
+ const form=document.getElementById("global-search-form"),input=document.getElementById("site-global-search");
+ const panel=document.getElementById("global-search-results"),status=document.getElementById("global-search-status"),list=document.getElementById("global-search-list");
+ const base="https://amesforush.github.io/DrMesforushAcademy/";
+ const pageFiles=["about.html","contact.html","videos.html","category.html","publications.html"];
+ let indexPromise=null;
+ const norm=s=>String(s||"").normalize("NFKC").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[\u064B-\u065F\u0670]/g,"").replace(/\s+/g," ").trim().toLocaleLowerCase("fa");
+ const esc=s=>String(s||"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+ const allTerms=q=>norm(q).split(" ").filter(Boolean);
+ const matches=(text,terms)=>{const n=norm(text);return terms.every(t=>n.includes(t));};
+ const githubFile=p=>"https://github.com/amesforush/DrMesforushAcademy/blob/main/"+p.split("/").map(encodeURIComponent).join("/");
+ const publicationFile=p=>"https://github.com/amesforush/My-Publications/blob/main/"+p.split("/").map(encodeURIComponent).join("/");
+ async function getJSON(url){const r=await fetch(url,{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);return r.json();}
+ async function buildIndex(){
+  if(indexPromise)return indexPromise;
+  indexPromise=(async()=>{
+   const records=[];
+   const pageData=await Promise.all(pageFiles.map(async file=>{
+    try{const r=await fetch(file,{cache:"no-cache"});if(!r.ok)throw Error();const html=await r.text();const doc=new DOMParser().parseFromString(html,"text/html");doc.querySelectorAll("script,style,nav,header,footer,noscript").forEach(x=>x.remove());const main=doc.querySelector("main")||doc.body;return {file,title:doc.querySelector("h1")?.textContent.trim()||doc.title,description:(doc.querySelector('meta[name="description"]')?.content||"")+" "+main.textContent.replace(/\s+/g," ").trim()};}catch(e){return null;}
+   }));
+   pageData.filter(Boolean).forEach(p=>records.push({kind:"صفحات سایت",title:p.title,description:p.description.slice(0,320),url:p.file,search:p.title+" "+p.description}));
+   const [videos,resources,pubs]=await Promise.all([
+    getJSON("videos.json"),getJSON("resources-tree.json"),getJSON("publications-tree.json")
+   ]);
+   (videos.playlists||[]).forEach(p=>{
+    records.push({kind:"پلی‌لیست‌های آموزشی",title:p.title,description:p.description||"پلی‌لیست آموزشی آکادمی",url:"videos.html?playlist="+encodeURIComponent(p.id),search:p.title+" "+(p.description||"")});
+    (p.videos||[]).forEach(v=>records.push({kind:"ویدیوهای آموزشی",title:v.title||"ویدیوی آموزشی",description:(v.description||"").slice(0,260)+" · پلی‌لیست: "+p.title,url:"https://www.youtube.com/watch?v="+encodeURIComponent(v.id),search:(v.title||"")+" "+(v.description||"")+" "+p.title}));
+   });
+   (resources.tree||[]).filter(x=>x.type==="blob"&&!x.path.startsWith(".github/")).forEach(x=>{
+    const name=x.path.split("/").pop();if(!name||name==="README.md")return;
+    records.push({kind:"کتابخانه و منابع آموزشی",title:name.replace(/\.(pdf|docx?|pptx?|xlsx?)$/i,"").replace(/[-_]/g," "),description:x.path,url:githubFile(x.path),search:x.path});
+   });
+   (pubs.entries||[]).filter(x=>x.type==="blob"&&/\.pdf$/i.test(x.path)).forEach(x=>{
+    const file=x.path.split("/").pop();const title=file==="A New Idea.pdf"?"A New Idea for Enforcing Essential Boundary Conditions in the Element-Free Galerkin Method for Solving Elliptic Partial Differential Equations":file.replace(/\.pdf$/i,"").replace(/[-_]/g," ");
+    records.push({kind:x.path.startsWith("My-Books/")?"کتاب‌ها و منابع علمی":"مقالات پژوهشی",title,description:x.path,url:publicationFile(x.path),search:x.path+" "+title});
+   });
+   return records;
+  })().catch(err=>{indexPromise=null;throw err;});
+  return indexPromise;
+ }
+ function renderResults(results){
+  list.replaceChildren();
+  if(!results.length){list.innerHTML='<div class="global-search-empty">موردی با این عبارت در محتوای فعلی سایت پیدا نشد. عبارت کوتاه‌تر یا واژه دیگری را امتحان کن.</div>';return;}
+  const groups=new Map();
+  results.forEach(r=>{if(!groups.has(r.kind))groups.set(r.kind,[]);groups.get(r.kind).push(r);});
+  groups.forEach((items,kind)=>{
+   const section=document.createElement("section");section.className="global-result-group";
+   const h=document.createElement("h3");h.textContent=kind+" ("+items.length+")";section.append(h);
+   items.slice(0,35).forEach(item=>{
+    const a=document.createElement("a");a.className="global-result";a.href=item.url;
+    if(/^https:\/\//.test(item.url)) {a.target="_blank";a.rel="noopener noreferrer";}
+    const title=document.createElement("strong");title.textContent=item.title;
+    const desc=document.createElement("small");desc.textContent=item.description||"";
+    a.append(title,desc);section.append(a);
+   });
+   list.append(section);
+  });
+ }
+ form.addEventListener("submit",async e=>{
+  e.preventDefault();const query=input.value.trim();if(!query)return;
+  panel.hidden=false;status.textContent="در حال جست‌وجو در صفحات، ویدیوها، کتاب‌ها و منابع آکادمی…";list.replaceChildren();
+  panel.scrollIntoView({behavior:"smooth",block:"start"});
+  try{
+   const records=await buildIndex(),terms=allTerms(query);
+   const results=records.filter(r=>matches(r.search,terms));
+   results.sort((a,b)=>{const q=norm(query),at=norm(a.title),bt=norm(b.title);return (bt.startsWith(q)?1:0)-(at.startsWith(q)?1:0);});
+   status.textContent=results.length.toLocaleString("fa-IR")+" نتیجه پیدا شد.";
+   renderResults(results.slice(0,140));
+  }catch(err){status.textContent="بارگذاری اطلاعات جست‌وجو با مشکل روبه‌رو شد.";list.innerHTML='<div class="global-search-empty">اتصال به فهرست محتوای سایت ممکن نشد. لطفاً چند لحظه بعد دوباره تلاش کن.</div>';}
+ });
+ document.getElementById("global-search-clear").addEventListener("click",()=>{input.value="";panel.hidden=true;list.replaceChildren();status.textContent="";input.focus();});
 })();
 </script>
 
