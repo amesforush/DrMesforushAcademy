@@ -214,7 +214,7 @@
       </div>
     </div></section>
     <section id="latest-updates" class="latest-updates"><div class="wrap">
-      <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2><p>آخرین ویدیوهای منتشرشده در کانال یوتیوب آکادمی دکتر مس‌فروش.</p></div>
+      <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2></div>
       <div class="latest-update-columns">
         <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div><a class="more" href="videos.html">مشاهده همه ویدیوها ←</a></div>
       </div>
@@ -258,11 +258,8 @@
     const tag=document.createElement("span");tag.className="featured-tag";
     tag.textContent=(playlist.itemCount||0).toLocaleString("fa-IR")+" ویدیو";
     const title=document.createElement("h3");title.textContent=playlist.title;
-    const description=document.createElement("p");
-    const raw=(playlist.description||"").split("http")[0].trim();
-    description.textContent=raw?(raw.length>145?raw.slice(0,142)+"…":raw):"مشاهده ویدیوهای این مجموعه آموزشی در کانال آکادمی.";
     const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده پلی‌لیست ←";
-    info.append(tag,title,description,link);card.append(img,info);target.append(card);
+    info.append(tag,title,link);card.append(img,info);target.append(card);
    });
   }catch(error){showMessage("دریافت پلی‌لیست‌های پیشنهادی در حال حاضر ممکن نیست.");}
  }
