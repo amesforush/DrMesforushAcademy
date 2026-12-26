@@ -101,6 +101,25 @@
     .latest-resource-status{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:12px;background:#edf5ef;color:#1d5b49;font-size:11px}
     @media(max-width:650px){.latest-resource-list{grid-template-columns:1fr}}
 
+
+    .latest-updates{background:rgba(255,255,255,.32);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .latest-update-columns{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}
+    .latest-subhead{font-size:18px;color:var(--green);margin:0 0 14px}
+    .latest-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+    .latest-video{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:13px;min-width:0;transition:.18s}
+    .latest-video:hover{border-color:#b9cbbf;box-shadow:0 7px 20px #183b3010;transform:translateY(-2px)}
+    .latest-video img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#e5f0e8}
+    .latest-video-info{padding:11px 13px;display:flex;flex:1;flex-direction:column}
+    .latest-video-title{font-size:13px;line-height:1.8;font-weight:700;color:var(--green)}
+    .latest-video-meta{font-size:11px;color:var(--muted);margin-top:5px}
+    .latest-paper-list{display:grid;gap:9px}
+    .latest-paper{display:flex;align-items:flex-start;gap:11px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:11px;min-width:0}
+    .latest-paper:hover{border-color:#b9cbbf;box-shadow:0 6px 18px #183b3010}
+    .latest-paper .latest-resource-icon{flex:0 0 38px}
+    .latest-paper .latest-resource-name{font-size:13px;line-height:1.7}
+    @media(max-width:760px){.latest-update-columns{grid-template-columns:1fr}}
+    @media(max-width:480px){.latest-video-grid{grid-template-columns:1fr 1fr}.latest-video-info{padding:9px}.latest-video-title{font-size:12px}}
+
     .featured-courses{background:rgba(255,255,255,.34);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
     .featured-card{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:15px;transition:.2s;min-width:0}
@@ -163,6 +182,14 @@
   <section id="latest-resources"><div class="wrap">
     <div class="section-head"><h2>تازه‌ترین منابع</h2><p>آخرین فایل‌های PDF که در مخزن آموزشی اضافه یا به‌روزرسانی شده‌اند.</p></div>
     <div id="latest-resource-list" class="latest-resource-list" aria-live="polite"><p class="search-message">در حال دریافت تازه‌ترین منابع…</p></div>
+  </div></section>
+
+  <section id="latest-updates" class="latest-updates"><div class="wrap">
+    <div class="section-head"><h2>تازه‌ترین مطالب آکادمی</h2><p>ویدیوهای تازه منتشرشده و آخرین مقالات پژوهشی، در کنار منابع آموزشی به‌روزشده.</p></div>
+    <div class="latest-update-columns">
+      <div><h3 class="latest-subhead">تازه‌ترین ویدیوها</h3><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div><a class="more" href="videos.html">مشاهده همه ویدیوها ←</a></div>
+      <div><h3 class="latest-subhead">تازه‌ترین مقالات پژوهشی</h3><div id="latest-paper-list" class="latest-paper-list" aria-live="polite"><p class="search-message">در حال دریافت مقالات تازه…</p></div><a class="more" href="publications.html#papers">مشاهده همه مقالات ←</a></div>
+    </div>
   </div></section>
   <section id="publications" class="about"><div class="wrap">
     <div class="section-head"><h2>کتاب‌ها و انتشارات علمی</h2><p>دسترسی به کتاب‌های تألیفی و مقالات پژوهشی از مخزن مستقل انتشارات.</p></div>
@@ -309,6 +336,65 @@
   const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده دوره‌ها ←";
   info.append(tag,title,description,link);card.append(img,info);target.append(card);
  });
+})();
+</script>
+
+
+<script>
+(()=>{
+ const videoTarget=document.getElementById("latest-video-list");
+ const paperTarget=document.getElementById("latest-paper-list");
+ const faDate=value=>value?new Date(value).toLocaleDateString("fa-IR"):"";
+ const showMessage=(target,message)=>{if(!target)return;const p=document.createElement("p");p.className="search-message";p.textContent=message;target.replaceChildren(p);};
+ async function loadLatestVideos(){
+  if(!videoTarget)return;
+  try{
+   const response=await fetch("videos.json",{cache:"no-cache"});if(!response.ok)throw Error("videos manifest unavailable");
+   const manifest=await response.json(),all=[];
+   (manifest.playlists||[]).forEach(playlist=>(playlist.videos||[]).forEach(video=>all.push({...video,playlistTitle:playlist.title})));
+   all.sort((a,b)=>Date.parse(b.publishedAt||0)-Date.parse(a.publishedAt||0));
+   const latest=all.filter(video=>video.id&&video.title).slice(0,4);videoTarget.replaceChildren();
+   if(!latest.length){showMessage(videoTarget,"فعلاً ویدیوی تازه‌ای برای نمایش وجود ندارد.");return;}
+   latest.forEach(video=>{
+    const a=document.createElement("a");a.className="latest-video";a.href="https://www.youtube.com/watch?v="+encodeURIComponent(video.id);a.target="_blank";a.rel="noopener";
+    const img=document.createElement("img");img.src=video.thumbnail||("https://i.ytimg.com/vi/"+encodeURIComponent(video.id)+"/hqdefault.jpg");img.alt=video.title;img.loading="lazy";
+    const info=document.createElement("span");info.className="latest-video-info";
+    const title=document.createElement("span");title.className="latest-video-title";title.textContent=video.title;
+    const meta=document.createElement("small");meta.className="latest-video-meta";meta.textContent=(video.playlistTitle||"ویدیوی آموزشی")+" · "+faDate(video.publishedAt);
+    info.append(title,meta);a.append(img,info);videoTarget.append(a);
+   });
+  }catch(error){showMessage(videoTarget,"دریافت ویدیوهای تازه در حال حاضر ممکن نیست.");}
+ }
+ async function loadLatestPapers(){
+  if(!paperTarget)return;
+  try{
+   const endpoint="https://api.github.com/repos/amesforush/My-Publications/commits?path=My-Papers&per_page=12";
+   const response=await fetch(endpoint,{headers:{"Accept":"application/vnd.github+json"}});if(!response.ok)throw Error("publication history unavailable");
+   const commits=await response.json(),papers=[],seen=new Set();
+   for(const commit of commits){
+    if(papers.length>=5)break;
+    const detailResponse=await fetch("https://api.github.com/repos/amesforush/My-Publications/commits/"+commit.sha,{headers:{"Accept":"application/vnd.github+json"}});
+    if(!detailResponse.ok)continue;
+    const detail=await detailResponse.json();
+    (detail.files||[]).forEach(file=>{
+     if(papers.length>=5||!file.filename||!file.filename.startsWith("My-Papers/")||!file.filename.toLowerCase().endsWith(".pdf")||file.status==="removed"||seen.has(file.filename))return;
+     if(!["added","modified","renamed"].includes(file.status))return;
+     seen.add(file.filename);papers.push({path:file.filename,date:commit.commit.committer?.date||commit.commit.author?.date||"",status:file.status});
+    });
+   }
+   paperTarget.replaceChildren();
+   if(!papers.length){showMessage(paperTarget,"برای مشاهده فهرست کامل مقالات پژوهشی وارد صفحه انتشارات شوید.");return;}
+   papers.forEach(paper=>{
+    const a=document.createElement("a");a.className="latest-paper";a.href="https://github.com/amesforush/My-Publications/blob/main/"+paper.path.split("/").map(encodeURIComponent).join("/");a.target="_blank";a.rel="noopener";
+    const icon=document.createElement("span");icon.className="latest-resource-icon";icon.textContent="PDF";
+    const info=document.createElement("span");info.className="latest-resource-info";
+    const title=document.createElement("span");title.className="latest-resource-name";title.textContent=paper.path.split("/").pop().replace(/\s+/g," ");
+    const meta=document.createElement("small");meta.className="latest-resource-meta";meta.textContent=faDate(paper.date)+" · "+(paper.status==="added"?"افزوده‌شده":paper.status==="renamed"?"تغییرنام‌یافته":"به‌روزرسانی‌شده");
+    info.append(title,meta);a.append(icon,info);paperTarget.append(a);
+   });
+  }catch(error){showMessage(paperTarget,"دریافت خودکار تاریخچه مقالات ممکن نشد؛ فهرست کامل در صفحه انتشارات در دسترس است.");}
+ }
+ loadLatestVideos();loadLatestPapers();
 })();
 </script>
 
