@@ -50,7 +50,7 @@
 </div></header>
 <main class="wrap">
   <section class="hero"><h1>ویدیوهای آموزشی</h1><p>پلی‌لیست‌ها و دوره‌های ویدئویی کانال رسمی آکادمی؛ پخش مستقیم از YouTube.</p></section>
-  <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها..." aria-label="جست‌وجو"><span class="count" id="count">در حال دریافت فهرست...</span></div>
+  <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها..." aria-label="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها"><span class="count" id="count">در حال دریافت فهرست...</span></div>
   <section class="player-wrap" id="player-wrap" aria-live="polite">
     <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
     <div class="frame"><iframe id="player" title="پخش‌کننده ویدیوهای YouTube" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -104,6 +104,41 @@ function render(){
     count.textContent=grouped.length+' پلی‌لیست';grid.innerHTML=playlistCards(grouped);return;
   }
   const q=search.value.trim().toLocaleLowerCase('fa');
+  if(q){
+    const playlistMatches=playlists.filter(p=>{
+      const owner=categories.find(c=>c.playlistIds.includes(p.id));
+      const title=owner?.displayTitles?.[p.id]||p.title||'';
+      return title.toLocaleLowerCase('fa').includes(q);
+    }).map(p=>{
+      const owner=categories.find(c=>c.playlistIds.includes(p.id));
+      return {...p,displayTitle:owner?.displayTitles?.[p.id]||p.title};
+    });
+    const videoMatches=[];
+    playlists.forEach(p=>{
+      const owner=categories.find(c=>c.playlistIds.includes(p.id));
+      const playlistTitle=owner?.displayTitles?.[p.id]||p.title||'بدون عنوان';
+      (Array.isArray(p.videos)?p.videos:[]).forEach(v=>{
+        if((v.title||'').toLocaleLowerCase('fa').includes(q)){
+          videoMatches.push({video:v,playlistTitle,playlistId:p.id});
+        }
+      });
+    });
+    const categoryMatches=categories.filter(c=>c.title.toLocaleLowerCase('fa').includes(q));
+    count.textContent=playlistMatches.length+' پلی‌لیست · '+videoMatches.length+' ویدیو · '+categoryMatches.length+' دسته';
+    const categoryCards=categoryMatches.map(c=>{
+      const first=playlists.find(p=>p.id===c.playlistIds[0]);
+      const cover=c.key==='high-school'?'School.png':c.key==='podcasts'?'Galva.png':c.key==='exercise'?'EXAM.png':c.key==='numerical-analysis'?'NUM.png':c.key==='differential-equations'?'ODE-PDE.png':c.key==='university-math'?'math-university-cover.jpg':c.key==='learning'?'ML-Nw-cover.png':c.key==='programming'?'Pro-py-C.png':c.key==='operations'?'Lin_OR.png':c.key==='software'?'LATEX-MATLAB.png':first?.thumbnail;
+      return '<button class="playlist category-card" type="button" data-category="'+safeText(c.key)+'"><div class="thumb">'+(cover?'<img loading="lazy" src="'+safeText(cover)+'" alt="">':'')+'<span class="play">📚</span></div><div class="details"><h2>'+safeText(c.title)+'</h2><p>'+c.playlistIds.length+' پلی‌لیست · مشاهده دوره‌های این بخش</p></div></button>';
+    }).join('');
+    const videoCards=videoMatches.map(({video,playlistTitle})=>'<button class="video-card" type="button" data-video-id="'+safeText(video.id)+'" data-title="'+safeText(video.title||'ویدیوی بدون عنوان')+'"><img loading="lazy" src="'+safeText(video.thumbnail||'')+'" alt=""><span><h3>'+safeText(video.title||'ویدیوی بدون عنوان')+'</h3><p>از پلی‌لیست: '+safeText(playlistTitle)+' · پخش ویدیو</p></span></button>').join('');
+    const sections=[];
+    if(categoryCards)sections.push(categoryCards);
+    if(playlistMatches.length)sections.push('<div class="empty" style="grid-column:1/-1">پلی‌لیست‌های مرتبط</div>'+playlistCards(playlistMatches));
+    if(videoCards)sections.push('<div class="empty" style="grid-column:1/-1">ویدیوهای مرتبط</div>'+videoCards);
+    grid.className='grid';
+    grid.innerHTML=sections.join('')||'<div class="empty">موردی مطابق جست‌وجو پیدا نشد.</div>';
+    return;
+  }
   const groupedIds=new Set(categories.flatMap(c=>c.playlistIds));
   const others=playlists.filter(p=>!groupedIds.has(p.id));
   const filtered=others.filter(p=>(p.title||'').toLocaleLowerCase('fa').includes(q));
