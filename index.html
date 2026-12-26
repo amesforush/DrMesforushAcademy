@@ -84,23 +84,6 @@
     @media(max-width:900px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column;gap:12px}nav{width:100%;flex:0 1 auto;justify-content:flex-start;gap:10px 15px;flex-wrap:wrap;white-space:normal}.hero{padding:55px 0}.grid{grid-template-columns:1fr 1fr}.about-box{grid-template-columns:1fr}}
     @media(max-width:480px){.grid{grid-template-columns:1fr}.card{padding:19px}section{padding:43px 0}}
 
-    .global-search{max-width:850px;margin:0 auto 34px;padding:22px;background:#fff;border:1px solid #dce9df;border-radius:18px;box-shadow:0 8px 24px rgba(30,75,50,.06)}
-    .global-search label{display:block;font-weight:800;margin-bottom:10px;color:var(--ink)}
-    .global-search-row{display:flex;gap:9px}
-    .global-search input{flex:1;min-width:0;border:1px solid #cbdccf;border-radius:11px;padding:13px 15px;background:#fbfdfb;color:var(--ink);font:inherit;outline:none}
-    .global-search input:focus{border-color:#1d5b49;box-shadow:0 0 0 3px rgba(29,91,73,.1)}
-    .global-search button{border:0;border-radius:11px;background:#1d5b49;color:#fff;padding:0 23px;font:inherit;font-weight:700;cursor:pointer}
-    .search-hint{font-size:13px;color:var(--muted);margin:9px 0 0}
-    .global-search-results{display:grid;gap:7px;margin-top:12px}
-    .global-search-results:empty{display:none}
-    .global-search-group{display:grid;gap:7px;margin-top:13px}
-    .global-search-group h3{margin:5px 2px 2px;color:var(--green);font-size:15px}
-    .global-search-result{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:#f2f7f3;color:var(--ink);text-decoration:none}
-    .global-search-result:hover{background:#e5f0e8}
-    .global-search-result small{color:var(--muted);white-space:nowrap}
-    .search-message{color:var(--muted);font-size:14px;margin:5px 0}
-    @media(max-width:520px){.global-search-row{flex-direction:column}.global-search button{padding:12px}.global-search-result{align-items:flex-start;flex-direction:column;gap:3px}.global-search-result small{white-space:normal}}
-    .resource-count{display:inline-block;margin:2px 0 12px;padding:5px 10px;border-radius:20px;background:#e8f2ea;color:#1d5b49;font-size:12px;font-weight:800}
 
     .latest-resource-icon{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;background:#e8f2ea;border-radius:10px;color:#1d5b49;font-weight:800;font-size:12px}
     .latest-resource-name{display:block;color:var(--green);font-weight:700;font-size:14px;overflow-wrap:anywhere;line-height:1.7}
@@ -144,7 +127,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home"><img class="brand-logo" src="logo.webp?v=3" alt="لوگوی آکادمی دکتر مس‌فروش"><span>آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></span></a>
-    <nav aria-label="منوی اصلی"><a href="#home">خانه</a><a href="#library">کتابخانه آموزشی</a><a href="#publications">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
+    <nav aria-label="منوی اصلی"><a href="#home">خانه</a><a href="category.html" target="_blank" rel="noopener noreferrer">کتابخانه آموزشی</a><a href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
   </div>
 </header>
 <main>
@@ -152,16 +135,7 @@
     <div class="eyebrow">یادگیری • آموزش • پژوهش</div>
     <h1>آکادمی دکتر مس‌فروش | آموزش، پژوهش و دانش</h1>
     <p>دسترسی آزاد به مجموعه‌ای از دوره‌های آموزشی، منابع دانشگاهی، کتاب‌ها و مقالات علمی در حوزه ریاضیات، علوم محاسباتی و برنامه‌نویسی.</p>
-    <div class="actions"><a class="btn primary" href="#library">ورود به کتابخانه آموزشی</a><a class="btn secondary" href="videos.html">مشاهده ویدیوهای آموزشی</a><a class="btn secondary" href="#latest-updates">مشاهده تازه‌ترین مطالب</a></div>
-  </div></section>
-
-  <section class="site-search-section" aria-label="جست‌وجوی سراسری آکادمی"><div class="wrap">
-    <div class="global-search">
-      <label for="library-search">جست‌وجوی سراسری آکادمی</label>
-      <div class="global-search-row"><input id="library-search" type="search" placeholder="نام درس، ویدیو، پلی‌لیست، کتاب، مقاله یا فایل را بنویسید..." autocomplete="off"><button id="library-search-btn" type="button">جست‌وجو</button></div>
-      <p class="search-hint">جست‌وجو هم‌زمان در ویدیوها، پلی‌لیست‌ها، کتاب‌ها، مقالات و فایل‌های آموزشی</p>
-      <div id="library-search-results" class="global-search-results" aria-live="polite"></div>
-    </div>
+    <div class="actions"><a class="btn primary" href="category.html" target="_blank" rel="noopener noreferrer">ورود به کتابخانه آموزشی</a><a class="btn secondary" href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات علمی</a><a class="btn secondary" href="videos.html">مشاهده ویدیوهای آموزشی</a><a class="btn secondary" href="#latest-updates">مشاهده تازه‌ترین مطالب</a></div>
   </div></section>
 
   <section id="featured-courses" class="featured-courses"><div class="wrap">
@@ -170,29 +144,10 @@
       <p class="search-message">در حال انتخاب دوره‌های پیشنهادی…</p>
     </div>
   </div></section>
-  <section id="library"><div class="wrap">
-    <div class="section-head"><h2>کتابخانه آموزشی</h2><p>برای مشاهده منابع هر حوزه، وارد بخش مربوط شوید.</p></div>
-    <div class="grid">
-      <a class="card" href="category.html?subject=linear-algebra"><div class="icon">∑</div><h3>جبر خطی</h3><p>مبانی جبر خطی و جبر خطی عددی</p><span class="resource-count" data-root="Linear-Algebra">در حال شمارش منابع…</span><span class="more">مشاهده منابع ←</span></a>
-      <a class="card" href="category.html?subject=differential-equations"><div class="icon">∂</div><h3>معادلات دیفرانسیل</h3><p>معادلات دیفرانسیل معمولی و جزئی</p><span class="resource-count" data-root="Ordinary-and-Partial-Differential-Equations">در حال شمارش منابع…</span><span class="more">مشاهده منابع ←</span></a>
-      <a class="card" href="category.html?subject=calculus"><div class="icon">∫</div><h3>ریاضیات دانشگاهی</h3><p>پیش‌نیازهای ریاضی و حساب دیفرانسیل و انتگرال</p><span class="resource-count" data-root="Calculus-and-University-Mathematics">در حال شمارش منابع…</span><span class="more">مشاهده منابع ←</span></a>
-      <a class="card" href="category.html?subject=school-math"><div class="icon">⌗</div><h3>ریاضیات مدرسه</h3><p>منابع و آموزش‌های ریاضیات دوره مدرسه</p><span class="resource-count" data-root="School-Mathematics">در حال شمارش منابع…</span><span class="more">مشاهده منابع ←</span></a>
-      <a class="card" href="category.html?subject=programming"><div class="icon">⌘</div><h3>برنامه‌نویسی</h3><p>آموزش مبانی کامپیوتر و برنامه‌نویسی C++ و Python</p><span class="resource-count" data-root="Programming">در حال شمارش منابع…</span><span class="more">مشاهده منابع ←</span></a>
-      <a class="card" href="category.html?subject=numerical-math"><div class="icon">▦</div><h3>آنالیز عددی و محاسبات عددی</h3><p>آموزش روش‌های عددی، تحلیل خطا و محاسبات علمی</p><span class="resource-count" data-root="Numerical-Analysis-and-Computational-Mathematics">در حال شمارش منابع…</span><span class="more">مشاهده منابع ←</span></a>
-    </div>
-  </div></section>
   <section id="latest-updates" class="latest-updates"><div class="wrap">
     <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2><p>آخرین ویدیوهای منتشرشده در کانال یوتیوب آکادمی دکتر مس‌فروش.</p></div>
     <div class="latest-update-columns">
       <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div><a class="more" href="videos.html">مشاهده همه ویدیوها ←</a></div>
-    </div>
-  </div></section>
-  <section id="publications" class="about"><div class="wrap">
-    <div class="section-head"><h2>کتاب‌ها و انتشارات علمی</h2><p>دسترسی به کتاب‌های تألیفی و مقالات پژوهشی از مخزن مستقل انتشارات.</p></div>
-    <div class="grid">
-      <a class="card" href="publications.html#books"><div class="icon">📚</div><h3>کتاب‌های من</h3><p>کتاب‌ها و منابع تألیفی، از جمله راهنمای خودآموز MATLAB و مقدمه‌ای بر روش عناصر متناهی.</p><span class="more">مشاهده کتاب‌ها ←</span></a>
-      <a class="card" href="publications.html#papers"><div class="icon">📄</div><h3>مقالات پژوهشی</h3><p>فهرست مقالات و آثار علمی منتشرشده.</p><span class="more">مشاهده مقالات ←</span></a>
-      <a class="card" href="https://github.com/amesforush/My-Publications"><div class="icon">⌘</div><h3>مخزن انتشارات</h3><p>مشاهده تمام فایل‌ها و پوشه‌های مخزن My-Publications.</p><span class="more">ورود به مخزن ←</span></a>
     </div>
   </div></section>
   <section id="about"><div class="wrap about-box">
@@ -213,119 +168,7 @@
   </div></section>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span><span class="site-views">بازدید کل: <strong id="site-visit-count">—</strong></span></div></footer>
-<script>
-(()=>{
- const input=document.getElementById("library-search"),button=document.getElementById("library-search-btn"),results=document.getElementById("library-search-results");
- if(!input||!button||!results)return;
- const treeApi="https://api.github.com/repos/amesforush/DrMesforushAcademy/git/trees/main?recursive=1";
- const publicationsUrl="publications-tree.json";
- const categories=[
-  ["Linear-Algebra","جبر خطی"],["Ordinary-and-Partial-Differential-Equations","معادلات دیفرانسیل"],
-  ["Calculus-and-University-Mathematics","ریاضیات دانشگاهی"],["School-Mathematics","ریاضیات مدرسه"],
-  ["Programming","برنامه‌نویسی"],["Numerical-Analysis-and-Computational-Mathematics","آنالیز عددی و محاسبات عددی"]
- ];
- const normalize=value=>String(value||"").toLocaleLowerCase("fa").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[\u200c\u200f]/g," ").replace(/\s+/g," ").trim();
- const encodePath=path=>path.split("/").map(encodeURIComponent).join("/");
- const categoryName=path=>{const c=categories.find(([root])=>path.startsWith(root+"/"));return c?c[1]:"سایر منابع آموزشی";};
- const titleForPublication=path=>{
-  const file=path.split("/").pop();
-  const known={
-   "MATLAB_A4.pdf":"خودآموز سریع MATLAB ـ نسخه A4",
-   "MATLAB_A5.pdf":"خودآموز سریع MATLAB ـ نسخه A5",
-   "An-Introduction-to-the-Finite-Element-Method.pdf":"مقدمه‌ای بر روش عناصر متناهی",
-   "A New Idea.pdf":"A New Idea for Enforcing Essential Boundary Conditions in the Element-Free Galerkin Method for Solving Elliptic Partial Differential Equations"
-  };
-  return known[file]||file.replace(/\.pdf$/i,"").replace(/[-_]/g," ");
- };
- let files=null,filesLoading=null,videos=null,videosLoading=null,publications=null,publicationsLoading=null;
- const message=value=>{results.replaceChildren();const p=document.createElement("p");p.className="search-message";p.textContent=value;results.append(p);};
- function getFiles(){
-  if(files)return Promise.resolve(files);
-  if(!filesLoading)filesLoading=fetch(treeApi,{headers:{"Accept":"application/vnd.github+json"}}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{if(data.truncated)throw Error("فهرست منابع کامل دریافت نشد");files=(data.tree||[]).filter(x=>x.type==="blob"&&categories.some(([root])=>x.path.startsWith(root+"/")));return files;});
-  return filesLoading;
- }
- function getVideos(){
-  if(videos)return Promise.resolve(videos);
-  if(!videosLoading)videosLoading=fetch("videos.json").then(r=>{if(!r.ok)throw Error("videos manifest unavailable");return r.json();}).then(data=>{videos=Array.isArray(data.playlists)?data.playlists:[];return videos;});
-  return videosLoading;
- }
- function getPublications(){
-  if(publications)return Promise.resolve(publications);
-  if(!publicationsLoading)publicationsLoading=fetch(publicationsUrl).then(r=>{if(!r.ok)throw Error("publications manifest unavailable");return r.json();}).then(data=>{publications=Array.isArray(data.entries)?data.entries:[];return publications;});
-  return publicationsLoading;
- }
- function makeResult(title,meta,url,external){
-  const a=document.createElement("a");a.className="global-search-result";a.href=url;
-  if(external){a.target="_blank";a.rel="noopener noreferrer";}
-  const name=document.createElement("span");name.textContent=title;
-  const detail=document.createElement("small");detail.textContent=meta;
-  a.append(name,detail);return a;
- }
- function appendGroup(title,items,total){
-  if(!items.length)return;
-  const group=document.createElement("div");group.className="global-search-group";
-  const heading=document.createElement("h3");heading.textContent=title+" · "+total.toLocaleString("fa-IR")+" نتیجه";
-  group.append(heading);
-  items.forEach(item=>group.append(makeResult(item.title,item.meta,item.url,item.external)));
-  if(total>items.length){const more=document.createElement("p");more.className="search-message";more.textContent=""+(total-items.length).toLocaleString("fa-IR")+" نتیجه دیگر در این بخش وجود دارد.";group.append(more);}
-  results.append(group);
- }
- async function runSearch(){
-  const raw=input.value.trim(),q=normalize(raw);
-  if(q.length<2){message("برای جست‌وجو، دست‌کم دو حرف وارد کنید.");return;}
-  message("در حال جست‌وجو در همه بخش‌های آکادمی…");
-  const [resourceResult,videoResult,publicationResult]=await Promise.allSettled([getFiles(),getVideos(),getPublications()]);
-  results.replaceChildren();
-  let totalGroups=0;
-  if(resourceResult.status==="fulfilled"){
-   const matches=resourceResult.value.filter(file=>normalize(file.path).includes(q)).sort((a,b)=>a.path.localeCompare(b.path,"fa"));
-   const shown=matches.slice(0,7).map(file=>({
-    title:file.path.split("/").pop(),
-    meta:categoryName(file.path)+" · "+file.path.substring(0,file.path.lastIndexOf("/")),
-    url:"https://github.com/amesforush/DrMesforushAcademy/blob/main/"+encodePath(file.path),external:true
-   }));
-   if(matches.length){appendGroup("جزوه‌ها و فایل‌های آموزشی",shown,matches.length);totalGroups++;}
-  }else{
-   const p=document.createElement("p");p.className="search-message";p.textContent="فهرست فایل‌های آموزشی فعلاً در دسترس نیست.";results.append(p);
-  }
-  if(videoResult.status==="fulfilled"){
-   const playlistMatches=videoResult.value.filter(p=>normalize(p.title+" "+(p.description||"")).includes(q));
-   const videoMatches=[],seenVideos=new Set();
-   videoResult.value.forEach(playlist=>(Array.isArray(playlist.videos)?playlist.videos:[]).forEach(video=>{
-    const key=video.id||video.title;
-    if(!seenVideos.has(key)&&normalize(video.title).includes(q)){seenVideos.add(key);videoMatches.push({video,playlist});}
-   }));
-   appendGroup("پلی‌لیست‌های آموزشی",playlistMatches.slice(0,6).map(p=>({
-    title:p.title,meta:(p.itemCount||0).toLocaleString("fa-IR")+" ویدیو · مشاهده در سایت",
-    url:"videos.html?playlist="+encodeURIComponent(p.id),external:false
-   })),playlistMatches.length);
-   if(playlistMatches.length)totalGroups++;
-   appendGroup("ویدیوهای آموزشی",videoMatches.slice(0,7).map(({video,playlist})=>({
-    title:video.title,meta:"از پلی‌لیست: "+(playlist.title||"آموزشی")+" · پخش در YouTube",
-    url:"https://www.youtube.com/watch?v="+encodeURIComponent(video.id),external:true
-   })),videoMatches.length);
-   if(videoMatches.length)totalGroups++;
-  }else{
-   const p=document.createElement("p");p.className="search-message";p.textContent="فهرست ویدیوها و پلی‌لیست‌ها فعلاً در دسترس نیست.";results.append(p);
-  }
-  if(publicationResult.status==="fulfilled"){
-   const matches=publicationResult.value.filter(file=>file.type==="blob"&&/\.pdf$/i.test(file.path)&&(/^My-Books\//.test(file.path)||/^My-Papers\//.test(file.path))&&normalize(titleForPublication(file.path)+" "+file.path).includes(q));
-   const shown=matches.slice(0,6).map(file=>({
-    title:titleForPublication(file.path),meta:file.path.startsWith("My-Books/")?"کتاب و منبع آموزشی":"مقاله پژوهشی",
-    url:"https://github.com/amesforush/My-Publications/blob/main/"+encodePath(file.path),external:true
-   }));
-   if(matches.length){appendGroup("کتاب‌ها و مقالات پژوهشی",shown,matches.length);totalGroups++;}
-  }else{
-   const p=document.createElement("p");p.className="search-message";p.textContent="فهرست کتاب‌ها و مقالات فعلاً در دسترس نیست.";results.append(p);
-  }
-  if(!totalGroups){
-   const p=document.createElement("p");p.className="search-message";p.textContent="موردی مطابق «"+raw+"» پیدا نشد. عبارت دیگری را امتحان کنید.";results.append(p);
-  }
- }
- button.addEventListener("click",runSearch);
- input.addEventListener("keydown",event=>{if(event.key==="Enter")runSearch();});
-})();
-</script>
+
 
 <script>
 (()=>{
