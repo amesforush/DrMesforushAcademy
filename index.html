@@ -149,25 +149,7 @@
     @media(max-width:900px){.home-layout{width:min(760px,94%);grid-template-columns:1fr;gap:14px;padding-top:15px}.main-column{grid-row:1}.side-column{grid-row:2}.main-column .hero{padding:32px 0}.main-column .hero-inner{padding:0 20px}}
     @media(max-width:480px){.home-layout{width:94%}.main-column .hero-inner{padding:0 16px}.featured-grid,.latest-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.side-column .wrap{width:calc(100% - 24px)}}
 
-    /* فشرده‌تر کردن ستون پلی‌لیست‌ها و ویدیوهای تازه */
-    .side-column>section{padding:15px 0}
-    .side-column .wrap{width:calc(100% - 26px)}
-    .side-column .section-head{margin-bottom:10px}
-    .side-column .section-head h2{font-size:18px;margin-bottom:2px}
-    .side-column .section-head p{font-size:11px;line-height:1.6}
-    .side-column .featured-grid,.side-column .latest-video-grid{gap:8px}
-    .side-column .featured-card,.side-column .latest-video{border-radius:10px}
-    .side-column .featured-cover{aspect-ratio:16/7;max-height:105px}
-    .side-column .featured-info{padding:8px}
-    .side-column .featured-tag{font-size:9px;padding:2px 7px;margin-bottom:4px}
-    .side-column .featured-info h3{font-size:12px;line-height:1.55;margin-bottom:4px}
-    .side-column .featured-info p{font-size:10px;line-height:1.55}
-    .side-column .featured-link{font-size:10px;padding-top:6px}
-    .side-column .latest-video img{aspect-ratio:16/7}
-    .side-column .latest-video-info{padding:7px 8px}
-    .side-column .latest-video-title{font-size:11px;line-height:1.55}
-    .side-column .latest-video-meta{font-size:9px;margin-top:3px}
-    .side-column .more{font-size:11px;margin-top:8px}
+
   </style>
 
   <script type="application/ld+json">
@@ -241,7 +223,7 @@
     const j=Math.floor(Math.random()*(i+1));
     [playlists[i],playlists[j]]=[playlists[j],playlists[i]];
    }
-   const selected=playlists.slice(0,4);
+   const selected=playlists.slice(0,2);
    target.replaceChildren();
    if(!selected.length){showMessage("در حال حاضر پلی‌لیستی برای نمایش وجود ندارد.");return;}
    selected.forEach(playlist=>{
@@ -280,15 +262,14 @@
    const manifest=await response.json(),all=[];
    (manifest.playlists||[]).forEach(playlist=>(playlist.videos||[]).forEach(video=>all.push({...video,playlistTitle:playlist.title})));
    all.sort((a,b)=>Date.parse(b.publishedAt||0)-Date.parse(a.publishedAt||0));
-   const latest=all.filter(video=>video.id&&video.title).slice(0,4);videoTarget.replaceChildren();
+   const latest=all.filter(video=>video.id&&video.title).slice(0,2);videoTarget.replaceChildren();
    if(!latest.length){showMessage(videoTarget,"فعلاً ویدیوی تازه‌ای برای نمایش وجود ندارد.");return;}
    latest.forEach(video=>{
     const a=document.createElement("a");a.className="latest-video";a.href="https://www.youtube.com/watch?v="+encodeURIComponent(video.id);a.target="_blank";a.rel="noopener";
     const img=document.createElement("img");img.src=video.thumbnail||("https://i.ytimg.com/vi/"+encodeURIComponent(video.id)+"/hqdefault.jpg");img.alt=video.title;img.loading="lazy";
     const info=document.createElement("span");info.className="latest-video-info";
     const title=document.createElement("span");title.className="latest-video-title";title.textContent=video.title;
-    const meta=document.createElement("small");meta.className="latest-video-meta";meta.textContent=(video.playlistTitle||"ویدیوی آموزشی")+" · "+faDate(video.publishedAt);
-    info.append(title,meta);a.append(img,info);videoTarget.append(a);
+    info.append(title);a.append(img,info);videoTarget.append(a);
    });
   }catch(error){showMessage(videoTarget,"دریافت ویدیوهای تازه در حال حاضر ممکن نیست.");}
  }
