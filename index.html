@@ -154,7 +154,7 @@
   </div></section>
 
   <section id="featured-courses" class="featured-courses"><div class="wrap">
-    <div class="section-head"><h2>دوره‌های پیشنهادی</h2><p>در هر بار ورود به سایت، چهار مسیر آموزشی به‌صورت تصادفی از میان دوره‌های آکادمی انتخاب می‌شوند.</p></div>
+    <div class="section-head"><h2>پلی‌لیست‌های پیشنهادی</h2><p>در هر بار ورود به سایت، چهار پلی‌لیست به‌صورت تصادفی از میان تمام پلی‌لیست‌های کانال انتخاب می‌شوند.</p></div>
     <div class="featured-grid" id="featured-course-grid" aria-live="polite">
       <p class="search-message">در حال انتخاب دوره‌های پیشنهادی…</p>
     </div>
@@ -266,37 +266,45 @@
 (()=>{
  const target=document.getElementById("featured-course-grid");
  if(!target)return;
- const courses=[
-  {key:"learning",title:"یادگیری ماشین و علم داده",tag:"هوش مصنوعی و داده",description:"آشنایی با مبانی یادگیری ماشین، شبکه‌های عصبی و ابزارهای تحلیل داده.",cover:"ML-Nw-cover.png"},
-  {key:"programming",title:"مبانی کامپیوتر و برنامه‌نویسی",tag:"مهارت‌های برنامه‌نویسی",description:"یادگیری مفاهیم پایه کامپیوتر و زبان‌های برنامه‌نویسی.",cover:"Pro-py-C.png"},
-  {key:"operations",title:"جبرخطی و تحقیق در عملیات",tag:"ریاضیات و بهینه‌سازی",description:"مطالعه مبانی جبر خطی، ماتریس‌ها و روش‌های تحقیق در عملیات.",cover:"Lin_OR.png"},
-  {key:"software",title:"نرم‌افزارهای ریاضی و محاسباتی",tag:"ابزارهای محاسباتی",description:"آشنایی با نرم‌افزارها و ابزارهای کاربردی در ریاضیات و محاسبات.",cover:"LATEX-MATLAB.png"},
-  {key:"differential-equations",title:"معادلات دیفرانسیل و معادلات با مشتقات جزئی",tag:"ریاضیات کاربردی",description:"مطالعه معادلات دیفرانسیل و روش‌های مرتبط با حل آن‌ها.",cover:"ODE-PDE.png"},
-  {key:"university-math",title:"ریاضیات عمومی دانشگاهی",tag:"ریاضیات پایه دانشگاه",description:"مرور و یادگیری مباحث مهم ریاضیات عمومی و حساب دیفرانسیل و انتگرال.",cover:"math-university-cover.jpg"},
-  {key:"numerical-analysis",title:"آنالیز عددی و محاسبات عددی",tag:"ریاضیات محاسباتی",description:"آشنایی با روش‌های عددی و محاسبات علمی برای حل مسائل ریاضی.",cover:"NUM.png"},
-  {key:"exercise",title:"حل تمرین درس‌های مختلف",tag:"تمرین و یادگیری",description:"مشاهده حل تشریحی تمرین‌ها و نمونه‌مسائل در درس‌های گوناگون.",cover:"EXAM.png"},
-  {key:"high-school",title:"ریاضیات دبیرستانی و آمادگی آزمون",tag:"ریاضیات مدرسه",description:"آموزش و مرور مباحث ریاضی دوره دبیرستان و آمادگی آزمون‌ها.",cover:"School.png"},
-  {key:"podcasts",title:"پادکست و ویدیوهای مفید",tag:"دانش عمومی و تکمیلی",description:"مجموعه‌ای از ویدیوها و مطالب تکمیلی علمی و آموزشی.",cover:"Galva.png"}
- ];
- for(let i=courses.length-1;i>0;i--){
-  const j=Math.floor(Math.random()*(i+1));
-  [courses[i],courses[j]]=[courses[j],courses[i]];
+ const showMessage=message=>{
+  const p=document.createElement("p");p.className="search-message";p.textContent=message;target.replaceChildren(p);
+ };
+ async function loadFeaturedPlaylists(){
+  try{
+   const response=await fetch("videos.json",{cache:"no-cache"});
+   if(!response.ok)throw Error("Playlist manifest unavailable");
+   const manifest=await response.json();
+   const playlists=(manifest.playlists||[]).filter(p=>p&&p.id&&p.title);
+   for(let i=playlists.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [playlists[i],playlists[j]]=[playlists[j],playlists[i]];
+   }
+   const selected=playlists.slice(0,4);
+   target.replaceChildren();
+   if(!selected.length){showMessage("در حال حاضر پلی‌لیستی برای نمایش وجود ندارد.");return;}
+   selected.forEach(playlist=>{
+    const card=document.createElement("a");
+    card.className="featured-card";
+    card.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
+    card.target="_blank";card.rel="noopener noreferrer";
+    const img=document.createElement("img");
+    img.className="featured-cover";
+    img.src=playlist.thumbnail||"";
+    img.alt=playlist.title;
+    img.loading="lazy";
+    const info=document.createElement("div");info.className="featured-info";
+    const tag=document.createElement("span");tag.className="featured-tag";
+    tag.textContent=(playlist.itemCount||0).toLocaleString("fa-IR")+" ویدیو";
+    const title=document.createElement("h3");title.textContent=playlist.title;
+    const description=document.createElement("p");
+    const raw=(playlist.description||"").replace(/https?:\\/\\/\\S+/g,"").replace(/\\s+/g," ").trim();
+    description.textContent=raw?(raw.length>145?raw.slice(0,142)+"…":raw):"مشاهده ویدیوهای این مجموعه آموزشی در کانال آکادمی.";
+    const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده پلی‌لیست در یوتیوب ←";
+    info.append(tag,title,description,link);card.append(img,info);target.append(card);
+   });
+  }catch(error){showMessage("دریافت پلی‌لیست‌های پیشنهادی در حال حاضر ممکن نیست.");}
  }
- const selected=courses.slice(0,4);
- target.replaceChildren();
- selected.forEach(course=>{
-  const card=document.createElement("a");
-  card.className="featured-card";
-  card.href="videos.html?category="+encodeURIComponent(course.key);
-  const img=document.createElement("img");
-  img.className="featured-cover";img.src=course.cover;img.alt=course.title;img.loading="lazy";
-  const info=document.createElement("div");info.className="featured-info";
-  const tag=document.createElement("span");tag.className="featured-tag";tag.textContent=course.tag;
-  const title=document.createElement("h3");title.textContent=course.title;
-  const description=document.createElement("p");description.textContent=course.description;
-  const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده دوره‌ها ←";
-  info.append(tag,title,description,link);card.append(img,info);target.append(card);
- });
+ loadFeaturedPlaylists();
 })();
 </script>
 
