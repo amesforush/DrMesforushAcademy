@@ -55,7 +55,7 @@
     <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
     <div class="frame"><iframe id="player" title="پخش‌کننده ویدیوهای YouTube" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   </section>
-  <div class="back-row" id="back-row"><button class="back-btn" id="back-playlists" type="button">← بازگشت به همه پلی‌لیست‌ها</button></div>
+  <div class="back-row" id="back-row"><button class="back-btn" id="back-playlists" type="button">← بازگشت به دسته‌ها و پلی‌لیست‌ها</button></div>
   <div id="playlist-grid" class="grid"><div class="empty">در حال بارگذاری پلی‌لیست‌ها...</div></div>
 </main>
 <footer><div class="wrap">ویدیوها روی سرورهای YouTube میزبانی می‌شوند و هیچ فایل ویدیویی در مخزن GitHub ذخیره نمی‌شود.</div></footer>
@@ -63,8 +63,10 @@
 const grid=document.getElementById('playlist-grid'),search=document.getElementById('search'),count=document.getElementById('count');
 const playerWrap=document.getElementById('player-wrap'),player=document.getElementById('player'),playerTitle=document.getElementById('player-title');
 const backRow=document.getElementById('back-row');
-let playlists=[],activePlaylist=null,activeCategory=false;
-const learningCategory={title:'یادگیری ماشین و علم داده',playlistIds:['PLOSXimu0czz4','PLkwcg2bJtvvY0M-CjvmfBzGl1dgrvBAjN','PLkwcg2bJtvvYAr0aaUHjKBegQoTfa5odQ','PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs'],displayTitles:{'PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs':'آموزش NumPy و SymPy'}};
+let playlists=[],activePlaylist=null,activeCategory=null;
+const learningCategory={key:'learning',title:'یادگیری ماشین و علم داده',playlistIds:['PLOSXimu0czz4','PLkwcg2bJtvvY0M-CjvmfBzGl1dgrvBAjN','PLkwcg2bJtvvYAr0aaUHjKBegQoTfa5odQ','PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs'],displayTitles:{'PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs':'آموزش NumPy و SymPy'}};
+const programmingCategory={key:'programming',title:'مبانی کامپیوتر و برنامه‌نویسی',playlistIds:['PLkwcg2bJtvvYuyFQ9h8smvcw3zA91WHzL','PLkwcg2bJtvvb37PQkOZ40rJ2jcAdPpxXt','PLkwcg2bJtvvbwR9jY1f33FtN1-4SzB2Aj','PLkwcg2bJtvvYqkyhUeoCLrcHqtXpRLdHu','PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD']};
+const categories=[learningCategory,programmingCategory];
 function safeText(value){
   return String(value||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 }
@@ -89,19 +91,19 @@ function render(){
   }
   backRow.style.display=activeCategory?'block':'none'; search.parentElement.style.display=activeCategory?'none':'flex'; grid.className='grid';
   if(activeCategory){
-    const grouped=learningCategory.playlistIds.map(id=>{const p=playlists.find(x=>x.id===id);return p?{...p,displayTitle:learningCategory.displayTitles[id]||p.title}:null;}).filter(Boolean);
+    const selectedCategory=categories.find(c=>c.key===activeCategory);
+    const grouped=selectedCategory.playlistIds.map(id=>{const p=playlists.find(x=>x.id===id);return p?{...p,displayTitle:selectedCategory.displayTitles?.[id]||p.title}:null;}).filter(Boolean);
     count.textContent=grouped.length+' پلی‌لیست';grid.innerHTML=playlistCards(grouped);return;
   }
   const q=search.value.trim().toLocaleLowerCase('fa');
-  const groupedIds=new Set(learningCategory.playlistIds);
+  const groupedIds=new Set(categories.flatMap(c=>c.playlistIds));
   const others=playlists.filter(p=>!groupedIds.has(p.id));
   const filtered=others.filter(p=>(p.title||'').toLocaleLowerCase('fa').includes(q));
-  const showCategory=!q||learningCategory.title.toLocaleLowerCase('fa').includes(q);
-  count.textContent=(showCategory?'۱ دسته آموزشی · ':'')+filtered.length+' پلی‌لیست دیگر';
-  const first=playlists.find(p=>p.id===learningCategory.playlistIds[0]);
-  const category=showCategory?'<button class="playlist category-card" type="button" data-category="learning"><div class="thumb"><img loading="lazy" src="'+safeText(first?.thumbnail||'')+'" alt=""><span class="play">📚</span></div><div class="details"><h2>'+safeText(learningCategory.title)+'</h2><p>۴ پلی‌لیست · مشاهده دوره‌های این بخش</p><span class="category-label">دسته آموزشی</span></div></button>':'';
-  if(!category&&!filtered.length){grid.innerHTML='<div class="empty">موردی مطابق جست‌وجو پیدا نشد.</div>';return;}
-  grid.innerHTML=category+playlistCards(filtered);
+  const visibleCategories=categories.filter(c=>!q||c.title.toLocaleLowerCase('fa').includes(q));
+  count.textContent=visibleCategories.length+' دسته آموزشی · '+filtered.length+' پلی‌لیست دیگر';
+  const categoryCards=visibleCategories.map(c=>{const first=playlists.find(p=>p.id===c.playlistIds[0]);return '<button class="playlist category-card" type="button" data-category="'+safeText(c.key)+'"><div class="thumb">'+(first?.thumbnail?'<img loading="lazy" src="'+safeText(first.thumbnail)+'" alt="">':'')+'<span class="play">📚</span></div><div class="details"><h2>'+safeText(c.title)+'</h2><p>'+c.playlistIds.length+' پلی‌لیست · مشاهده دوره‌های این بخش</p><span class="category-label">دسته آموزشی</span></div></button>';}).join('');
+  if(!categoryCards&&!filtered.length){grid.innerHTML='<div class="empty">موردی مطابق جست‌وجو پیدا نشد.</div>';return;}
+  grid.innerHTML=categoryCards+playlistCards(filtered);
 }
 grid.addEventListener('click',e=>{
   const video=e.target.closest('.video-card');
@@ -113,13 +115,14 @@ grid.addEventListener('click',e=>{
     return;
   }
   const category=e.target.closest('[data-category]');
-  if(category){activeCategory=true;render();grid.scrollIntoView({behavior:'smooth',block:'start'});return;}
+  if(category){activeCategory=category.dataset.category;render();grid.scrollIntoView({behavior:'smooth',block:'start'});return;}
   const card=e.target.closest('.playlist');
   if(!card)return;
   const selected=playlists.find(p=>p.id===card.dataset.id)||null;
   if(!selected)return;
-  activeCategory=false;
-  activePlaylist={...selected,displayTitle:learningCategory.displayTitles[selected.id]||selected.title};
+  const ownerCategory=categories.find(c=>c.playlistIds.includes(selected.id));
+  activeCategory=ownerCategory?ownerCategory.key:null;
+  activePlaylist={...selected,displayTitle:ownerCategory?.displayTitles?.[selected.id]||selected.title};
   render();
   grid.scrollIntoView({behavior:'smooth',block:'start'});
 });
