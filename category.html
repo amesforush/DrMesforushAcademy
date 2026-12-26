@@ -83,7 +83,7 @@ if(!key){
  document.querySelector('meta[property="og:title"]').setAttribute("content",document.title);
  document.querySelector('meta[name="twitter:title"]').setAttribute("content",document.title);
  document.querySelector(".hero").style.display="none";
- document.querySelector(".overview-section").style.display="none";
+ const overviewSection=document.querySelector(".overview-section");if(overviewSection)overviewSection.style.display="none";
  document.querySelector(".resource-section").style.display="none";
  document.getElementById("browse").style.display="none";
  document.getElementById("path-note").style.display="none";
