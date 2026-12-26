@@ -70,6 +70,14 @@
     .card h3{margin:0 0 5px;color:var(--green);font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.more{display:inline-block;margin-top:13px;color:var(--green2);font-size:13px;font-weight:700}
     .about{background:transparent}.about-box{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}.about h2{color:var(--green);margin:0 0 10px}.about p{color:#53625a;margin:0}
     .quote{background:rgba(255,255,255,.58);border-right:4px solid var(--gold);padding:22px;border-radius:10px;color:var(--green);font-weight:700}
+    .donation-section{background:linear-gradient(120deg,rgba(239,246,240,.9),rgba(255,250,239,.92));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .donation-box{max-width:900px;margin:0 auto;text-align:center;padding:34px 30px;background:rgba(255,255,255,.76);border:1px solid #dce8dd;border-radius:18px;box-shadow:0 10px 30px #183b3009}
+    .donation-icon{width:54px;height:54px;margin:0 auto 13px;display:grid;place-items:center;border-radius:16px;background:#f8eee3;color:#a45c36;font-size:27px}
+    .donation-box h2{margin:0 0 10px;color:var(--green);font-size:25px}
+    .donation-box p{max-width:690px;margin:0 auto 22px;color:var(--muted);line-height:2}
+    .donation-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 25px;border-radius:10px;background:#1d5b49;color:#fff;font-weight:800;font-size:15px;transition:.18s}
+    .donation-btn:hover{background:#164536;transform:translateY(-2px);box-shadow:0 7px 18px #183b3020}
+    @media(max-width:480px){.donation-box{padding:27px 18px}.donation-box h2{font-size:22px}}
     .links{display:flex;gap:12px;flex-wrap:wrap}.linkbox{background:#fff;border:1px solid var(--line);padding:15px 18px;border-radius:10px;font-weight:700;color:var(--green)}
     footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid var(--line);padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}footer a{color:#f0d7a5}
     @media(max-width:900px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column;gap:12px}nav{width:100%;flex:0 1 auto;justify-content:flex-start;gap:10px 15px;flex-wrap:wrap;white-space:normal}.hero{padding:55px 0}.grid{grid-template-columns:1fr 1fr}.about-box{grid-template-columns:1fr}}
@@ -202,6 +210,14 @@
   <section id="about"><div class="wrap about-box">
     <div><h2>درباره آکادمی</h2><p>آکادمی دکتر مس‌فروش با هدف فراهم‌کردن دسترسی آسان به محتوای آموزشی و منابع علمی شکل گرفته است. در این وب‌سایت می‌توانید به مجموعه‌ای از مطالب آموزشی، کتاب‌ها، مقالات و منابع مرتبط با درس‌ها و دوره‌های ویدئویی دسترسی پیدا کنید.</p></div>
     <div><div class="quote">دانش زمانی ارزشمندتر می‌شود که به اشتراک گذاشته شود.</div><p style="margin-top:14px"><a class="btn primary" href="about.html">آشنایی بیشتر با آکادمی ←</a></p></div>
+  </div></section>
+  <section id="donation" class="donation-section"><div class="wrap">
+    <div class="donation-box">
+      <div class="donation-icon" aria-hidden="true">♥</div>
+      <h2>حمایت از آکادمی دکتر مس‌فروش</h2>
+      <p>تمامی محتوای آموزشی آکادمی با هدف گسترش دانش و دسترسی آزاد به آموزش ارائه می‌شود. اگر این مطالب برای شما مفید بوده‌اند، حمایت شما کمک می‌کند این مسیر آموزشی مستقل و رایگان ادامه پیدا کند.</p>
+      <a class="donation-btn" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">حمایت مالی از آکادمی <span aria-hidden="true">←</span></a>
+    </div>
   </div></section>
   <section id="contact"><div class="wrap">
     <div class="section-head"><h2>ارتباط با من</h2><p>برای پرسش‌ها، پیشنهادها و همکاری‌های آموزشی و پژوهشی، از راه‌های ارتباطی زیر استفاده کنید.</p></div>
