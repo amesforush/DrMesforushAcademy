@@ -299,7 +299,7 @@
     const description=document.createElement("p");
     const raw=(playlist.description||"").split("http")[0].trim();
     description.textContent=raw?(raw.length>145?raw.slice(0,142)+"…":raw):"مشاهده ویدیوهای این مجموعه آموزشی در کانال آکادمی.";
-    const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده پلی‌لیست در یوتیوب ←";
+    const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده پلی‌لیست ←";
     info.append(tag,title,description,link);card.append(img,info);target.append(card);
    });
   }catch(error){showMessage("دریافت پلی‌لیست‌های پیشنهادی در حال حاضر ممکن نیست.");}
