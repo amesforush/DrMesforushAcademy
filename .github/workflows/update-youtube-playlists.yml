@@ -1,6 +1,10 @@
 name: Update YouTube playlists
 
 on:
+  push:
+    paths:
+      - ".github/scripts/update_youtube_manifest.py"
+      - ".github/workflows/update-youtube-playlists.yml"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
