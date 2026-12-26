@@ -106,24 +106,9 @@
   </div></section>
 
   <section id="featured-courses" class="featured-courses"><div class="wrap">
-    <div class="section-head"><h2>دوره‌های پیشنهادی</h2><p>برای شروع یادگیری، یکی از مسیرهای آموزشی منتخب آکادمی را انتخاب کنید.</p></div>
-    <div class="featured-grid">
-      <a class="featured-card" href="videos.html?category=learning">
-        <img class="featured-cover" src="ML-Nw-cover.png" alt="یادگیری ماشین و علم داده" loading="lazy">
-        <div class="featured-info"><span class="featured-tag">هوش مصنوعی و داده</span><h3>یادگیری ماشین و علم داده</h3><p>آشنایی با مبانی یادگیری ماشین، شبکه‌های عصبی و ابزارهای تحلیل داده.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
-      </a>
-      <a class="featured-card" href="videos.html?category=programming">
-        <img class="featured-cover" src="Pro-py-C.png" alt="مبانی کامپیوتر و برنامه‌نویسی" loading="lazy">
-        <div class="featured-info"><span class="featured-tag">مهارت‌های برنامه‌نویسی</span><h3>مبانی کامپیوتر و برنامه‌نویسی</h3><p>یادگیری مفاهیم پایه کامپیوتر و زبان‌های برنامه‌نویسی.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
-      </a>
-      <a class="featured-card" href="videos.html?category=numerical-analysis">
-        <img class="featured-cover" src="NUM.png" alt="آنالیز عددی و محاسبات عددی" loading="lazy">
-        <div class="featured-info"><span class="featured-tag">ریاضیات محاسباتی</span><h3>آنالیز عددی و محاسبات عددی</h3><p>آشنایی با روش‌های عددی و محاسبات علمی برای حل مسائل ریاضی.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
-      </a>
-      <a class="featured-card" href="videos.html?category=differential-equations">
-        <img class="featured-cover" src="ODE-PDE.png" alt="معادلات دیفرانسیل و معادلات با مشتقات جزئی" loading="lazy">
-        <div class="featured-info"><span class="featured-tag">ریاضیات کاربردی</span><h3>معادلات دیفرانسیل و معادلات با مشتقات جزئی</h3><p>مطالعه معادلات دیفرانسیل و روش‌های مرتبط با حل آن‌ها.</p><span class="featured-link">مشاهده دوره‌ها ←</span></div>
-      </a>
+    <div class="section-head"><h2>دوره‌های پیشنهادی</h2><p>در هر بار ورود به سایت، چهار مسیر آموزشی به‌صورت تصادفی از میان دوره‌های آکادمی انتخاب می‌شوند.</p></div>
+    <div class="featured-grid" id="featured-course-grid" aria-live="polite">
+      <p class="search-message">در حال انتخاب دوره‌های پیشنهادی…</p>
     </div>
   </div></section>
   <section id="library"><div class="wrap">
@@ -254,6 +239,44 @@
  loadLatestResources();
  button.addEventListener("click",runSearch);
  input.addEventListener("keydown",e=>{if(e.key==="Enter")runSearch();});
+})();
+</script>
+
+<script>
+(()=>{
+ const target=document.getElementById("featured-course-grid");
+ if(!target)return;
+ const courses=[
+  {key:"learning",title:"یادگیری ماشین و علم داده",tag:"هوش مصنوعی و داده",description:"آشنایی با مبانی یادگیری ماشین، شبکه‌های عصبی و ابزارهای تحلیل داده.",cover:"ML-Nw-cover.png"},
+  {key:"programming",title:"مبانی کامپیوتر و برنامه‌نویسی",tag:"مهارت‌های برنامه‌نویسی",description:"یادگیری مفاهیم پایه کامپیوتر و زبان‌های برنامه‌نویسی.",cover:"Pro-py-C.png"},
+  {key:"operations",title:"جبرخطی و تحقیق در عملیات",tag:"ریاضیات و بهینه‌سازی",description:"مطالعه مبانی جبر خطی، ماتریس‌ها و روش‌های تحقیق در عملیات.",cover:"Lin_OR.png"},
+  {key:"software",title:"نرم‌افزارهای ریاضی و محاسباتی",tag:"ابزارهای محاسباتی",description:"آشنایی با نرم‌افزارها و ابزارهای کاربردی در ریاضیات و محاسبات.",cover:"LATEX-MATLAB.png"},
+  {key:"differential-equations",title:"معادلات دیفرانسیل و معادلات با مشتقات جزئی",tag:"ریاضیات کاربردی",description:"مطالعه معادلات دیفرانسیل و روش‌های مرتبط با حل آن‌ها.",cover:"ODE-PDE.png"},
+  {key:"university-math",title:"ریاضیات عمومی دانشگاهی",tag:"ریاضیات پایه دانشگاه",description:"مرور و یادگیری مباحث مهم ریاضیات عمومی و حساب دیفرانسیل و انتگرال.",cover:"math-university-cover.jpg"},
+  {key:"numerical-analysis",title:"آنالیز عددی و محاسبات عددی",tag:"ریاضیات محاسباتی",description:"آشنایی با روش‌های عددی و محاسبات علمی برای حل مسائل ریاضی.",cover:"NUM.png"},
+  {key:"exercise",title:"حل تمرین درس‌های مختلف",tag:"تمرین و یادگیری",description:"مشاهده حل تشریحی تمرین‌ها و نمونه‌مسائل در درس‌های گوناگون.",cover:"EXAM.png"},
+  {key:"high-school",title:"ریاضیات دبیرستانی و آمادگی آزمون",tag:"ریاضیات مدرسه",description:"آموزش و مرور مباحث ریاضی دوره دبیرستان و آمادگی آزمون‌ها.",cover:"School.png"},
+  {key:"podcasts",title:"پادکست و ویدیوهای مفید",tag:"دانش عمومی و تکمیلی",description:"مجموعه‌ای از ویدیوها و مطالب تکمیلی علمی و آموزشی.",cover:"Galva.png"}
+ ];
+ for(let i=courses.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [courses[i],courses[j]]=[courses[j],courses[i]];
+ }
+ const selected=courses.slice(0,4);
+ target.replaceChildren();
+ selected.forEach(course=>{
+  const card=document.createElement("a");
+  card.className="featured-card";
+  card.href="videos.html?category="+encodeURIComponent(course.key);
+  const img=document.createElement("img");
+  img.className="featured-cover";img.src=course.cover;img.alt=course.title;img.loading="lazy";
+  const info=document.createElement("div");info.className="featured-info";
+  const tag=document.createElement("span");tag.className="featured-tag";tag.textContent=course.tag;
+  const title=document.createElement("h3");title.textContent=course.title;
+  const description=document.createElement("p");description.textContent=course.description;
+  const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده دوره‌ها ←";
+  info.append(tag,title,description,link);card.append(img,info);target.append(card);
+ });
 })();
 </script>
 </body>
