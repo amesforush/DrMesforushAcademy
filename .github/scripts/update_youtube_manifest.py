@@ -16,6 +16,43 @@ def get_json(endpoint, params):
     with urllib.request.urlopen(request, timeout=45) as response:
         return json.load(response)
 
+def get_playlist_videos(playlist_id):
+    """Return every available video in a public playlist, in playlist order."""
+    videos = []
+    page_token = None
+    while True:
+        params = {
+            "part": "snippet,contentDetails",
+            "playlistId": playlist_id,
+            "maxResults": 50,
+        }
+        if page_token:
+            params["pageToken"] = page_token
+        result = get_json("playlistItems", params)
+        for entry in result.get("items", []):
+            snippet = entry.get("snippet", {})
+            video_id = snippet.get("resourceId", {}).get("videoId")
+            if not video_id:
+                continue
+            thumbs = snippet.get("thumbnails", {})
+            thumbnail = (
+                thumbs.get("high") or thumbs.get("medium")
+                or thumbs.get("default") or {}
+            ).get("url", "")
+            videos.append({
+                "id": video_id,
+                "title": snippet.get("title", "ویدیوی بدون عنوان"),
+                "description": snippet.get("description", ""),
+                "thumbnail": thumbnail,
+                "publishedAt": snippet.get("publishedAt", ""),
+                "position": snippet.get("position", len(videos)),
+            })
+        page_token = result.get("nextPageToken")
+        if not page_token:
+            break
+    return videos
+
+
 def main():
     if not API_KEY:
         print("YOUTUBE_API_KEY is not configured; skipping YouTube manifest update.")
@@ -58,6 +95,7 @@ def main():
                 "publishedAt": snippet.get("publishedAt", ""),
                 "itemCount": item.get("contentDetails", {}).get("itemCount", 0),
                 "channelTitle": snippet.get("channelTitle", ""),
+                "videos": get_playlist_videos(item["id"]),
             })
         page_token = result.get("nextPageToken")
         if not page_token:
@@ -77,7 +115,8 @@ def main():
     with open("videos.json", "w", encoding="utf-8", newline="\n") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
-    print(f"Updated videos.json with {len(playlists)} public playlists.")
+    total_videos = sum(len(playlist.get("videos", [])) for playlist in playlists)
+    print(f"Updated videos.json with {len(playlists)} public playlists and {total_videos} videos.")
 
 if __name__ == "__main__":
     main()
