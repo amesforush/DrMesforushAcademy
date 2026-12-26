@@ -229,7 +229,13 @@
       .side-column>section{display:flex;flex-direction:column;min-height:0}
       .side-column>section>.wrap{width:calc(100% - 24px);flex:1;min-height:0;display:flex;flex-direction:column}
       .side-column .section-head{flex:0 0 auto;margin-bottom:10px}
-      .side-column #featured-courses .featured-grid,
+      .side-column #featured-courses .featured-grid{
+        flex:1;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);align-items:stretch
+      }
+      /* زنجیره ارتفاع بخش تازه‌ها مانند پلی‌لیست‌های پیشنهادی */
+      .side-column #latest-updates .wrap,
+      .side-column #latest-updates .latest-update-columns,
+      .side-column #latest-updates .latest-update-columns>div{flex:1;min-height:0;display:flex;flex-direction:column}
       .side-column #latest-updates .latest-video-grid{
         flex:1;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);align-items:stretch
       }
