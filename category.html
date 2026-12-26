@@ -186,6 +186,11 @@ async function loadResources(){try{
  const data=await response.json();if(data.truncated)throw new Error("truncated");
  const entries=data.tree.filter(x=>x.path===item.path||x.path.startsWith(item.path+"/"));
  if(!entries.some(x=>x.path===item.path&&x.type==="tree"))throw new Error("folder missing");
+ const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Pre-Mathematics":"ریاضی پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی"};
+ const lessonFolders=sortByName(entries.filter(x=>x.type==="tree"&&x.path!==item.path&&x.path.slice(0,x.path.lastIndexOf("/"))===item.path));
+ const lessonNames=lessonFolders.map(x=>{const name=x.path.split("/").pop();return lessonTranslations[name]||name.replaceAll("-"," ");});
+ const descriptionElement=document.getElementById("description");
+ if(descriptionElement)descriptionElement.textContent=lessonNames.length?"درس‌های این بخش: "+lessonNames.join("، "):"هنوز درسی در این بخش ثبت نشده است.";
  const files=entries.filter(x=>x.type==="blob");const dirs=entries.filter(x=>x.type==="tree");resourceTree.replaceChildren();
  sortByName(dirs.filter(x=>x.path!==item.path&&x.path.slice(0,x.path.lastIndexOf("/"))===item.path)).forEach(x=>resourceTree.append(folderNode(x.path,entries)));
  addFileGroups(resourceTree,files.filter(x=>x.path.slice(0,x.path.lastIndexOf("/"))===item.path));
