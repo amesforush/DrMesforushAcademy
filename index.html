@@ -263,7 +263,7 @@
     <section id="latest-updates" class="latest-updates"><div class="wrap">
       <div class="section-head"><h2>تازه‌ترین ویدیوهای آکادمی</h2></div>
       <div class="latest-update-columns">
-        <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div><a class="more" href="videos.html">مشاهده همه ویدیوها ←</a></div>
+        <div><div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div></div>
       </div>
     </div></section>
   </aside>
@@ -301,12 +301,7 @@
     img.src=playlist.thumbnail||"";
     img.alt=playlist.title;
     img.loading="lazy";
-    const info=document.createElement("div");info.className="featured-info";
-    const tag=document.createElement("span");tag.className="featured-tag";
-    tag.textContent=(playlist.itemCount||0).toLocaleString("fa-IR")+" ویدیو";
-    const title=document.createElement("h3");title.textContent=playlist.title;
-    const link=document.createElement("span");link.className="featured-link";link.textContent="مشاهده پلی‌لیست ←";
-    info.append(tag,title,link);card.append(img,info);target.append(card);
+    card.append(img);target.append(card);
    });
   }catch(error){showMessage("دریافت پلی‌لیست‌های پیشنهادی در حال حاضر ممکن نیست.");}
  }
@@ -332,9 +327,7 @@
    latest.forEach(video=>{
     const a=document.createElement("a");a.className="latest-video";a.href="https://www.youtube.com/watch?v="+encodeURIComponent(video.id);a.target="_blank";a.rel="noopener";
     const img=document.createElement("img");img.src=video.thumbnail||("https://i.ytimg.com/vi/"+encodeURIComponent(video.id)+"/hqdefault.jpg");img.alt=video.title;img.loading="lazy";
-    const info=document.createElement("span");info.className="latest-video-info";
-    const title=document.createElement("span");title.className="latest-video-title";title.textContent=video.title;
-    info.append(title);a.append(img,info);videoTarget.append(a);
+    a.append(img);videoTarget.append(a);
    });
   }catch(error){showMessage(videoTarget,"دریافت ویدیوهای تازه در حال حاضر ممکن نیست.");}
  }
