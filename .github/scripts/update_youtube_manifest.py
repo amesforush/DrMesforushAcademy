@@ -150,7 +150,9 @@ def main():
         json.dump(payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
     total_videos = sum(len(playlist.get("videos", [])) for playlist in playlists)
-    print(f"Updated videos.json with {len(playlists)} public playlists and {total_videos} videos.")
+    print(f"Updated videos.json with {len(playlists)} public playlists, {total_videos} playlist videos, and {len(latest_videos)} latest channel uploads.")
+    if latest_videos:
+        print("Newest channel upload: " + latest_videos[0]["title"] + " (" + latest_videos[0]["publishedAt"] + ")")
 
 if __name__ == "__main__":
     main()
