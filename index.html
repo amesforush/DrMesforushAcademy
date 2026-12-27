@@ -211,6 +211,12 @@
       .main-column .hero{padding:17px 0}
       .main-column section:not(.hero),.side-column>section{padding:11px 0}
     }
+    /* نمایش سه دکمه اصلی در یک ردیف، فقط در موبایل */
+    @media(max-width:600px){
+      .main-column .actions{display:flex;flex-wrap:nowrap;gap:5px;width:100%}
+      .main-column .actions .btn{flex:1 1 0;min-width:0;min-height:42px;padding:6px 3px;font-size:9px;line-height:1.45;text-align:center;white-space:normal}
+    }
+
     @media(max-width:480px){
       .main-column h1{font-size:21px}
       .main-column .hero p{font-size:11px}
