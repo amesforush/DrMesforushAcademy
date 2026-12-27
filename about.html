@@ -59,5 +59,32 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <section><div class="panel"><h2 class="section-title">دسترسی به محتوای آکادمی</h2><p>برای دنبال‌کردن دوره‌های ویدئویی و مشاهده منابع و فایل‌ها می‌توانید از پیوندهای زیر استفاده کنید.</p><div class="actions"><a class="btn primary" href="https://www.youtube.com/@DrMesforushAcademy/playlists" target="_blank" rel="noopener">دوره‌های ویدئویی در YouTube</a><a class="btn secondary" href="https://github.com/amesforush/DrMesforushAcademy" target="_blank" rel="noopener">مخزن آموزشی در GitHub</a><a class="btn secondary" href="https://github.com/amesforush/My-Publications" target="_blank" rel="noopener">مخزن انتشارات</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><a href="index.html">بازگشت به صفحه اصلی</a></div></footer>
-<script data-goatcounter="https://drmesforush.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var key="drmesforush-goatcounter-optout";
+  var disabled=false;
+  try {
+    disabled=localStorage.getItem(key)==="1";
+    var toggle=document.getElementById("gc-optout-toggle");
+    if(toggle){
+      toggle.textContent=disabled?"فعال‌سازی شمارش بازدیدهای من":"عدم شمارش بازدیدهای من";
+      toggle.addEventListener("click",function(event){
+        event.preventDefault();
+        try {
+          if(localStorage.getItem(key)==="1") localStorage.removeItem(key);
+          else localStorage.setItem(key,"1");
+          location.reload();
+        } catch(error) {}
+      });
+    }
+  } catch(error) {}
+  if(!disabled){
+    var script=document.createElement("script");
+    script.async=true;
+    script.src="https://gc.zgo.at/count.js";
+    script.dataset.goatcounter="https://drmesforush.goatcounter.com/count";
+    document.head.appendChild(script);
+  }
+})();
+</script>
 </body></html>
