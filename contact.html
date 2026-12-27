@@ -58,32 +58,6 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <div class="actions"><a class="btn primary" href="mailto:ali.mesforush@shahroodut.ac.ir">ارسال ایمیل</a><a class="btn secondary" href="index.html">بازگشت به صفحه اصلی</a></div>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><span>Dr. Mesforoush Academy</span></div></footer>
-<script>
-(function(){
-  var key="drmesforush-goatcounter-optout";
-  var disabled=false;
-  try {
-    disabled=localStorage.getItem(key)==="1";
-    var toggle=document.getElementById("gc-optout-toggle");
-    if(toggle){
-      toggle.textContent=disabled?"فعال‌سازی شمارش بازدیدهای من":"عدم شمارش بازدیدهای من";
-      toggle.addEventListener("click",function(event){
-        event.preventDefault();
-        try {
-          if(localStorage.getItem(key)==="1") localStorage.removeItem(key);
-          else localStorage.setItem(key,"1");
-          location.reload();
-        } catch(error) {}
-      });
-    }
-  } catch(error) {}
-  if(!disabled){
-    var script=document.createElement("script");
-    script.async=true;
-    script.src="https://gc.zgo.at/count.js";
-    script.dataset.goatcounter="https://drmesforush.goatcounter.com/count";
-    document.head.appendChild(script);
-  }
-})();
-</script>
+<script data-goatcounter="https://drmesforush.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body></html>
