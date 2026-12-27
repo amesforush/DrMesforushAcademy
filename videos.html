@@ -52,6 +52,41 @@
     .video-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:13px;margin:18px 0 42px}
     footer{text-align:center;color:var(--muted);padding:24px 0 38px;border-top:1px solid var(--line);font-size:13px}
     @media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}nav{gap:10px 14px}.hero{padding-top:28px}.player-wrap{padding:9px}}
+    /* چیدمان موبایل هماهنگ با صفحه کتاب‌ها و مقالات؛ استایل دسکتاپ بدون تغییر */
+    @media(max-width:600px){
+      header .nav{
+        width:94%;padding:9px 0 11px;min-height:0;
+        display:flex;flex-direction:column;align-items:stretch;gap:9px;
+      }
+      header .brand{
+        width:100%;justify-content:center;gap:10px;
+        font-size:14px;line-height:1.5;
+      }
+      header .brand img{width:52px;height:52px;object-fit:contain;padding:2px}
+      header .brand small{font-size:9px;text-align:right}
+      header nav{
+        width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:stretch;justify-content:stretch;gap:7px;
+        white-space:normal;font-size:11px;
+      }
+      header nav>a{
+        min-width:0;min-height:38px;padding:7px 5px;
+        display:flex;justify-content:center;align-items:center;text-align:center;
+        line-height:1.5;white-space:normal;background:rgba(255,255,255,.72);
+        border:1px solid var(--line);border-radius:8px;
+      }
+      header nav>a:last-child{grid-column:1 / -1}
+      main.wrap{width:94%}
+      .hero{padding:32px 0 18px}
+      .hero h1{font-size:27px}
+      .hero p{font-size:13px;line-height:1.8}
+      .toolbar{
+        background:#fff;border:1px solid var(--line);border-radius:12px;
+        padding:12px;margin:10px 0 20px;gap:9px;
+      }
+      .toolbar input{min-width:0;width:100%;font-size:13px;padding:10px 12px}
+      .count{font-size:12px}
+    }
   </style>
 </head>
 <body>
@@ -61,10 +96,6 @@
 </div></header>
 <main class="wrap">
   <section class="hero"><h1>ویدیوهای آموزشی</h1><p>پلی‌لیست‌ها و دوره‌های ویدئویی کانال رسمی آکادمی؛ پخش مستقیم از YouTube.</p></section>
-  <section class="playlist-intro" aria-label="معرفی دوره‌ها و ویدیوهای آموزشی">
-    <p>در این بخش می‌توانید مجموعه‌ای از ویدیوها و پلی‌لیست‌های آموزشی آکادمی دکتر مس‌فروش را در موضوعات گوناگون دنبال کنید. محتوای آموزشی شامل ریاضیات عمومی دانشگاهی، جبر خطی، تحقیق در عملیات، معادلات دیفرانسیل و معادلات دیفرانسیل با مشتقات جزئی، آنالیز عددی و محاسبات عددی است.</p>
-    <p>همچنین دسته‌هایی برای مبانی کامپیوتر و برنامه‌نویسی، نرم‌افزارهای ریاضی و محاسباتی، یادگیری ماشین و علم داده، حل تمرین درس‌ها و ریاضیات دبیرستانی در نظر گرفته شده است. ویدیوها و فهرست پلی‌لیست‌ها از کانال رسمی آکادمی در YouTube دریافت می‌شوند. برای یافتن محتوای موردنظر، می‌توانید عنوان یک درس، موضوع یا ویدیو را جست‌وجو کنید.</p>
-  </section>
   <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها..." aria-label="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها"><span class="count" id="count">در حال دریافت فهرست...</span></div>
   <section class="player-wrap" id="player-wrap" aria-live="polite">
     <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
