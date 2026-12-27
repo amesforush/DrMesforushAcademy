@@ -210,32 +210,6 @@ fetch('videos.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error('manifest u
   if(!playlists.length)grid.innerHTML='<div class="empty">هنوز فهرست پلی‌لیست‌ها دریافت نشده است.</div>';
 }).catch(()=>{count.textContent='';grid.innerHTML='<div class="empty">دریافت فهرست ویدیوها ممکن نشد. لطفاً کمی بعد دوباره تلاش کنید.</div>';});
 </script>
-<script>
-(function(){
-  var key="drmesforush-goatcounter-optout";
-  var disabled=false;
-  try {
-    disabled=localStorage.getItem(key)==="1";
-    var toggle=document.getElementById("gc-optout-toggle");
-    if(toggle){
-      toggle.textContent=disabled?"فعال‌سازی شمارش بازدیدهای من":"عدم شمارش بازدیدهای من";
-      toggle.addEventListener("click",function(event){
-        event.preventDefault();
-        try {
-          if(localStorage.getItem(key)==="1") localStorage.removeItem(key);
-          else localStorage.setItem(key,"1");
-          location.reload();
-        } catch(error) {}
-      });
-    }
-  } catch(error) {}
-  if(!disabled){
-    var script=document.createElement("script");
-    script.async=true;
-    script.src="https://gc.zgo.at/count.js";
-    script.dataset.goatcounter="https://drmesforush.goatcounter.com/count";
-    document.head.appendChild(script);
-  }
-})();
-</script>
+<script data-goatcounter="https://drmesforush.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body></html>
