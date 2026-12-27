@@ -49,6 +49,35 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 @media(max-width:560px){.library-search{padding:16px;margin:22px 0 26px}.library-search-results{grid-template-columns:1fr}}
 
 
+
+/* چیدمان موبایل هماهنگ با صفحات کتاب‌ها و مقالات و ویدیوها؛ دسکتاپ بدون تغییر */
+@media(max-width:600px){
+  header .top{
+    width:94%;padding:9px 0 11px;
+    display:flex;flex-direction:column;align-items:stretch;gap:9px;
+  }
+  header .brand-wrap{width:100%;justify-content:center;gap:10px}
+  header .logo{width:52px;height:52px;padding:2px}
+  header .brand{font-size:14px;line-height:1.5}
+  header .brand small{font-size:9px}
+  header .contact-link{
+    width:100%;min-height:38px;padding:7px 5px;
+    display:flex;justify-content:center;align-items:center;
+    text-align:center;font-size:12px;line-height:1.5;
+    background:rgba(255,255,255,.72);border:1px solid #d8e6dc;border-radius:8px;
+  }
+  main.wrap{width:94%;padding-top:24px}
+  .hero{margin-top:16px;padding:22px 17px;border-radius:16px}
+  .hero h1{font-size:25px;line-height:1.6}
+  .hero p{font-size:13px;line-height:1.9}
+  .resource-section{margin-top:24px}
+  #resource-search{max-width:none;width:100%;font-size:13px;padding:10px 12px}
+  .resource-filters{gap:7px}
+  .resource-filters select{min-width:0;flex:1;font-size:13px}
+  .resource-folder{padding:12px}
+  .resource-children{padding-right:10px}
+  .action{display:flex;justify-content:center;text-align:center;padding:10px 14px}
+}
 </style></head>
 <body>
 <header><div class="wrap top"><div class="brand-wrap"><img class="logo" src="logo.webp" alt="لوگوی آکادمی"><div class="brand">آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></div></div><a class="contact-link" href="contact.html">ارتباط با من</a></div></header>
