@@ -480,7 +480,9 @@
    const manifest=await response.json(),all=[];
    (manifest.playlists||[]).forEach(playlist=>(playlist.videos||[]).forEach(video=>all.push({...video,playlistTitle:playlist.title})));
    all.sort((a,b)=>Date.parse(b.publishedAt||0)-Date.parse(a.publishedAt||0));
-   const latest=all.filter(video=>video.id&&video.title).slice(0,2);videoTarget.replaceChildren();
+   const source=Array.isArray(manifest.latestVideos)&&manifest.latestVideos.length?manifest.latestVideos:all;
+   source.sort((a,b)=>Date.parse(b.publishedAt||0)-Date.parse(a.publishedAt||0));
+   const latest=source.filter(video=>video.id&&video.title).slice(0,2);videoTarget.replaceChildren();
    if(!latest.length){showMessage(videoTarget,"فعلاً ویدیوی تازه‌ای برای نمایش وجود ندارد.");return;}
    latest.forEach(video=>{
     const a=document.createElement("a");a.className="featured-card";a.href="https://www.youtube.com/watch?v="+encodeURIComponent(video.id);a.target="_blank";a.rel="noopener noreferrer";
