@@ -22,7 +22,18 @@
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn","IRANSans",Tahoma,Arial,sans-serif;line-height:2}body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:url("logo.webp") center center/ min(54vw,560px) auto no-repeat;opacity:.105}body>*{position:relative;z-index:1}
 .wrap{width:min(1080px,92%);margin:auto}header{background:rgba(237,245,239,.88);border-bottom:1px solid #dce3ef}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.logo{width:96px;height:96px;object-fit:contain;background:transparent;border-radius:12px;padding:4px}.brand-wrap{display:flex;align-items:center;gap:16px}.brand{font-weight:700;color:var(--green);font-size:18px}.brand small{display:block;color:var(--muted);font-size:11px;direction:ltr;text-align:right}.contact-link{color:var(--green2);font-weight:700;font-size:14px}.contact-link:hover{text-decoration:underline}
-main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:rgba(255,255,255,.48);color:var(--ink);border:1px solid #dce3ef;border-radius:22px;padding:34px 36px;box-shadow:0 8px 24px #173e3008}.eyebrow{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:var(--muted);max-width:760px}.section-title{margin:34px 0 14px;font-size:21px;color:var(--green)}
+.nav{min-height:108px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:4px 0}
+.brand{display:flex;align-items:center;gap:13px;font-weight:700;flex:0 0 auto;color:var(--green);text-decoration:none}
+.brand-logo{width:92px;height:92px;object-fit:contain;display:block;flex:0 0 auto;background:transparent;border-radius:12px;padding:5px;box-sizing:content-box}
+.brand small{display:block;color:var(--muted);font-weight:400;font-size:12px;direction:ltr;text-align:right}
+nav{display:flex;flex:1 1 0;min-width:0;justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:8px;font-size:13px;color:var(--ink);white-space:nowrap}
+nav a{display:inline-flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
+nav a:hover{color:var(--green2)}
+nav .contact-nav-link{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;border-radius:50%;vertical-align:middle;flex:0 0 auto}
+nav .donation-nav-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 13px;border-radius:8px;background:#1d5b49;color:#fff;font-weight:700;white-space:nowrap;transition:.18s}
+nav .donation-nav-link:hover{background:#164536;color:#fff}
+\nmain{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:rgba(255,255,255,.48);color:var(--ink);border:1px solid #dce3ef;border-radius:22px;padding:34px 36px;box-shadow:0 8px 24px #173e3008}.eyebrow{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:var(--muted);max-width:760px}.section-title{margin:34px 0 14px;font-size:21px;color:var(--green)}
 .action{display:inline-block;margin-top:24px;padding:11px 20px;background:var(--green2);color:#fff;border-radius:10px;text-decoration:none;font-weight:700}
 .note{margin-top:24px;color:var(--muted);font-size:13px}footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid #dce3ef;padding:18px 0;font-size:13px}
 @media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
@@ -52,19 +63,32 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 
 /* چیدمان موبایل هماهنگ با صفحات کتاب‌ها و مقالات و ویدیوها؛ دسکتاپ بدون تغییر */
 @media(max-width:600px){
-  header .top{
-    width:94%;padding:9px 0 11px;
+  header .nav{
+    width:94%;min-height:0;padding:9px 0 11px;
     display:flex;flex-direction:column;align-items:stretch;gap:9px;
   }
-  header .brand-wrap{width:100%;justify-content:center;gap:10px}
-  header .logo{width:52px;height:52px;padding:2px}
-  header .brand{font-size:14px;line-height:1.5}
-  header .brand small{font-size:9px}
-  header .contact-link{
-    width:100%;min-height:38px;padding:7px 5px;
+  header .brand{
+    width:100%;justify-content:center;gap:10px;
+    font-size:14px;line-height:1.5;
+  }
+  header .brand-logo{width:52px;height:52px;padding:2px}
+  header .brand small{font-size:9px;text-align:right}
+  header nav{
+    width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:stretch;justify-content:stretch;gap:7px;
+    white-space:normal;font-size:11px;
+  }
+  header nav>a{
+    min-width:0;min-height:38px;padding:7px 5px;
     display:flex;justify-content:center;align-items:center;
-    text-align:center;font-size:12px;line-height:1.5;
+    text-align:center;line-height:1.5;white-space:normal;
     background:rgba(255,255,255,.72);border:1px solid #d8e6dc;border-radius:8px;
+  }
+  header nav .contact-nav-link{gap:5px;flex-direction:row}
+  header nav .contact-nav-link img{width:27px;height:27px}
+  header nav .donation-nav-link{
+    grid-column:1 / -1;min-height:36px;padding:6px 10px;
+    background:#1d5b49;border-color:#1d5b49;color:#fff;
   }
   main.wrap{width:94%;padding-top:24px}
   .hero{margin-top:16px;padding:22px 17px;border-radius:16px}
@@ -80,7 +104,12 @@ main{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-wei
 }
 </style></head>
 <body>
-<header><div class="wrap top"><div class="brand-wrap"><img class="logo" src="logo.webp" alt="لوگوی آکادمی"><div class="brand">آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></div></div><a class="contact-link" href="contact.html">ارتباط با من</a></div></header>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img class="brand-logo" src="logo.webp?v=3" alt="لوگوی آکادمی دکتر مس‌فروش"><span>آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></span></a>
+    <nav aria-label="منوی اصلی"><a href="index.html">خانه</a><a href="category.html" target="_blank" rel="noopener noreferrer">کتابخانه آموزشی</a><a href="publications.html" target="_blank" rel="noopener noreferrer">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
+  </div>
+</header>
 <main class="wrap">
 <a class="back" href="index.html">← بازگشت به صفحه اصلی</a>
 <section class="hero"><div class="eyebrow">کتابخانه آموزشی آکادمی</div><h1 id="title">کتابخانه آموزشی ریاضیات و برنامه‌نویسی</h1><p id="description">دسترسی به جزوه‌ها، کتاب‌ها و منابع آموزشی رایگان در جبر خطی، معادلات دیفرانسیل، ریاضیات دانشگاهی، برنامه‌نویسی و آنالیز عددی.</p></section>
