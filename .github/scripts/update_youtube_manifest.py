@@ -53,6 +53,35 @@ def get_playlist_videos(playlist_id):
     return videos
 
 
+
+def get_latest_uploads(uploads_playlist_id, limit=10):
+    """Return the newest channel uploads, regardless of playlist membership."""
+    result = get_json("playlistItems", {
+        "part": "snippet,contentDetails",
+        "playlistId": uploads_playlist_id,
+        "maxResults": limit,
+    })
+    videos = []
+    for entry in result.get("items", []):
+        snippet = entry.get("snippet", {})
+        video_id = snippet.get("resourceId", {}).get("videoId")
+        if not video_id:
+            continue
+        thumbs = snippet.get("thumbnails", {})
+        thumbnail = (
+            thumbs.get("high") or thumbs.get("medium")
+            or thumbs.get("default") or {}
+        ).get("url", "")
+        details = entry.get("contentDetails", {})
+        videos.append({
+            "id": video_id,
+            "title": snippet.get("title", "ویدیوی بدون عنوان"),
+            "description": snippet.get("description", ""),
+            "thumbnail": thumbnail,
+            "publishedAt": details.get("videoPublishedAt") or snippet.get("publishedAt", ""),
+        })
+    return videos
+
 def main():
     if not API_KEY:
         print("YOUTUBE_API_KEY is not configured; skipping YouTube manifest update.")
@@ -68,6 +97,10 @@ def main():
         raise RuntimeError(f"YouTube channel not found for handle {HANDLE}")
     channel_item = items[0]
     channel_id = channel_item["id"]
+    uploads_playlist_id = channel_item.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+    if not uploads_playlist_id:
+        raise RuntimeError("YouTube uploads playlist was not found for the channel")
+    latest_videos = get_latest_uploads(uploads_playlist_id, limit=10)
 
     playlists = []
     page_token = None
@@ -110,6 +143,7 @@ def main():
         },
         "updatedAt": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(),
         "playlistCount": len(playlists),
+        "latestVideos": latest_videos,
         "playlists": playlists,
     }
     with open("videos.json", "w", encoding="utf-8", newline="\n") as file:
