@@ -101,32 +101,6 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
  fetch(manifestUrl).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{entries=data.entries||[];render();if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}}).catch(()=>{content.replaceChildren();const e=document.createElement("p");e.className="status";e.textContent="دریافت فهرست انتشارات ممکن نشد. لطفاً صفحه را دوباره بارگذاری کنید.";content.append(e);});
 })();
 </script>
-<script>
-(function(){
-  var key="drmesforush-goatcounter-optout";
-  var disabled=false;
-  try {
-    disabled=localStorage.getItem(key)==="1";
-    var toggle=document.getElementById("gc-optout-toggle");
-    if(toggle){
-      toggle.textContent=disabled?"فعال‌سازی شمارش بازدیدهای من":"عدم شمارش بازدیدهای من";
-      toggle.addEventListener("click",function(event){
-        event.preventDefault();
-        try {
-          if(localStorage.getItem(key)==="1") localStorage.removeItem(key);
-          else localStorage.setItem(key,"1");
-          location.reload();
-        } catch(error) {}
-      });
-    }
-  } catch(error) {}
-  if(!disabled){
-    var script=document.createElement("script");
-    script.async=true;
-    script.src="https://gc.zgo.at/count.js";
-    script.dataset.goatcounter="https://drmesforush.goatcounter.com/count";
-    document.head.appendChild(script);
-  }
-})();
-</script>
+<script data-goatcounter="https://drmesforush.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body></html>
