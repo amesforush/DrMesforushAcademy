@@ -5,6 +5,7 @@ on:
     paths:
       - ".github/scripts/update_youtube_manifest.py"
       - ".github/workflows/update-youtube-playlists.yml"
+      - "videos.json"
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
