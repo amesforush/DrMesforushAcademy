@@ -102,6 +102,19 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
   .resource-children{padding-right:10px}
   .action{display:flex;justify-content:center;text-align:center;padding:10px 14px}
 }
+
+/* منوی یکپارچه صفحات آکادمی در نمایشگرهای دسکتاپ */
+@media(min-width:901px){
+  header .nav{width:min(1080px,92%);min-height:96px;margin:0 auto;padding:7px 0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:14px}
+  header .brand{display:flex;align-items:center;flex:0 0 auto;gap:9px;font-size:13px;white-space:nowrap}
+  header .brand-logo,header .brand img{width:68px;height:68px;object-fit:contain;flex:0 0 auto}
+  header .brand small{font-size:10px}
+  header nav{display:flex;flex:1 1 auto;min-width:0;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:6px;font-size:11px;white-space:nowrap}
+  header nav>a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+  header nav .contact-nav-link{display:inline-flex;align-items:center;gap:4px}
+  header nav .contact-nav-link img{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
+  header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
+}
 </style></head>
 <body>
 <header>
