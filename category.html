@@ -134,7 +134,6 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 <p id="resource-status" class="resource-status" role="status">در حال دریافت فهرست منابع…</p>
 <div id="resource-tree" class="resource-tree"></div>
 </section>
-<a class="action" id="browse" href="#" target="_blank" rel="noopener">مشاهده همه منابع این بخش در GitHub</a>
 <p class="note" id="path-note"></p><p class="note">با انتخاب هر زیر‌بخش، به فایل‌ها و منابع همان پوشه هدایت می‌شوید. فایل‌های PDF در مرورگر قابل مشاهده هستند.</p>
 </main>
 <footer><div class="wrap">© آکادمی دکتر مس‌فروش</div></footer>
@@ -156,7 +155,6 @@ if(!key){
  document.querySelector(".hero").style.display="none";
  const overviewSection=document.querySelector(".overview-section");if(overviewSection)overviewSection.style.display="none";
  document.querySelector(".resource-section").style.display="none";
- document.getElementById("browse").style.display="none";
  document.getElementById("path-note").style.display="none";
  document.querySelectorAll(".note").forEach(x=>x.style.display="none");
  const section=document.createElement("section");
@@ -234,7 +232,6 @@ document.querySelector('meta[name="twitter:description"]').setAttribute("content
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
 document.getElementById("path-note").textContent=item.pathNote||"";
-document.getElementById("browse").href="https://github.com/amesforush/DrMesforushAcademy/tree/main/"+item.path;
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
@@ -280,7 +277,7 @@ async function loadResources(){try{
  addFileGroups(resourceTree,files.filter(x=>x.path.slice(0,x.path.lastIndexOf("/"))===item.path));
  if(!files.length)resourceTree.append(node("p","resource-empty","هنوز فایلی در این بخش قرار نگرفته است."));
  resourceStatus.textContent=files.length+" فایل و "+(dirs.length-1)+" پوشه و زیرپوشه در این بخش پیدا شد.";
-}catch(e){resourceStatus.textContent="دریافت خودکار فهرست ممکن نشد. منابع را می‌توانید از مخزن GitHub ببینید.";const a=node("a","action","ورود به پوشه این بخش در GitHub");a.href=gh(item.path,true);a.target="_blank";a.rel="noopener";resourceTree.replaceChildren(a);}}
+}catch(e){resourceStatus.textContent="دریافت خودکار فهرست منابع ممکن نشد. لطفاً بعداً دوباره تلاش کنید.";resourceTree.replaceChildren();}}
 function applyResourceFilters(){const q=resourceSearch.value.trim().toLocaleLowerCase(),kind=resourceTypeFilter.value;
  resourceTree.querySelectorAll(".resource-file").forEach(a=>{a.hidden=(!!q&&!a.dataset.search.includes(q))||(kind!=="all"&&a.dataset.kind!==kind);});
  resourceTree.querySelectorAll(".resource-file-group").forEach(g=>{const visible=[...g.querySelectorAll(".resource-file")].some(a=>!a.hidden);g.hidden=!visible;});
