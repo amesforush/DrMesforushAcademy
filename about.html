@@ -75,6 +75,18 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   .note{padding:15px 16px;font-size:13px}
 }
 
+/* تنظیم منوی بالای صفحه درباره آکادمی در نمایشگرهای دسکتاپ */
+@media(min-width:901px){
+  header .nav{min-height:96px;gap:18px;align-items:center}
+  header .brand{flex:0 0 auto;gap:9px;font-size:14px;white-space:nowrap}
+  header .brand-logo{width:68px;height:68px;object-fit:contain}
+  header nav{flex:1 1 auto;min-width:0;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:7px 12px;font-size:12px}
+  header nav>a{white-space:nowrap}
+  header nav .contact-nav-link{gap:5px}
+  header nav .contact-nav-link img{width:42px;height:42px}
+  header nav .donation-nav-link{padding:6px 10px}
+}
+
 /* دکمه حمایت مالی در منوی اصلی */
 header nav .donation-nav-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 13px;border-radius:8px;background:#1d5b49;color:#fff;font-weight:700;white-space:nowrap;text-decoration:none;transition:.18s}
 header nav .donation-nav-link:hover{background:#164536;color:#fff}
