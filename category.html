@@ -336,7 +336,7 @@ async function loadResources(){try{
 
  const lessonNames=lessonFolders.map(x=>{const name=x.path.split("/").pop();return lessonTranslations[name]||name.replaceAll("-"," ");});
  // فقط پلی‌لیست‌هایی نمایش داده می‌شوند که عنوانشان با یکی از درس‌های فهرست منابع همین بخش منطبق باشد.
- const normalizeLessonTitle=value=>value.normalize("NFC").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d)).replace(/[٠-٩]/g,d=>"۰۱۲۳۴۵٦٧٨٩".indexOf(d)).replace(/[\\u064B-\\u065F\\u0670]/g,"").replace(/[^\\p{L}\\p{N}]+/gu,"").toLowerCase();
+ const normalizeLessonTitle=value=>value.normalize("NFC").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d)).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\u064B-\u065F\u0670]/g,"").replace(/[^\p{L}\p{N}]+/gu,"").toLowerCase();
  const playlistTitleAliases={
   "حسابان ۱ ـ پایه یازدهم":["حسابان (۱) ویژه دانش‌آموزان یازدهم ریاضی"],
   "برنامه‌نویسی با C++":["برنامه نویسی به زبان C++"],
