@@ -408,6 +408,15 @@
   header nav .contact-nav-link img{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
+
+/* در نمای موبایل فقط یک پلی‌لیست و یک ویدیوی تازه نمایش داده شود */
+@media(max-width:600px){
+  .side-column #featured-course-grid,
+  .side-column #latest-video-list{grid-template-columns:minmax(0,1fr)}
+  .side-column #featured-course-grid>.featured-card:nth-child(n+2),
+  .side-column #latest-video-list>.featured-card:nth-child(n+2){display:none}
+}
+
 </style>
 
   <script type="application/ld+json">
