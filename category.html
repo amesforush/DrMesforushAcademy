@@ -135,7 +135,7 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 <p id="resource-status" class="resource-status" role="status">در حال دریافت فهرست منابع…</p>
 <div id="resource-tree" class="resource-tree"></div>
 </section>
-<p class="note" id="path-note"></p><p class="note">با انتخاب هر زیر‌بخش، به فایل‌ها و منابع همان پوشه هدایت می‌شوید. فایل‌های PDF در مرورگر قابل مشاهده هستند.</p>
+
 </main>
 <footer><div class="wrap">© آکادمی دکتر مس‌فروش</div></footer>
 <script>
@@ -156,7 +156,7 @@ if(!key){
  document.querySelector(".hero").style.display="none";
  const overviewSection=document.querySelector(".overview-section");if(overviewSection)overviewSection.style.display="none";
  document.querySelector(".resource-section").style.display="none";
- document.getElementById("path-note").style.display="none";
+ 
  document.querySelectorAll(".note").forEach(x=>x.style.display="none");
  const section=document.createElement("section");
  section.className="subject-index";
@@ -232,7 +232,7 @@ document.querySelector('meta[name="twitter:title"]').setAttribute("content",docu
 document.querySelector('meta[name="twitter:description"]').setAttribute("content",item.description);
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
-document.getElementById("path-note").textContent=item.pathNote||"";
+
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
@@ -248,7 +248,7 @@ function addFileGroups(parent,files){
  [[ "فایل‌های PDF",pdfs ],[ "سایر فایل‌ها",others ]].forEach(([label,items])=>{
   if(!items.length)return;
   const group=node("section","resource-file-group");
-  group.append(node("h4","resource-group-title",label+" ("+items.length+")"));
+  if(label==="فایل‌های PDF")group.append(node("h4","resource-group-title",label+" ("+items.length+")"));
   items.forEach(file=>{const a=node("a","resource-file",file.path.split("/").pop());a.href=gh(file.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=file.path.toLocaleLowerCase();a.dataset.kind=classifyResource(file.path);group.append(a);});
   parent.append(group);
  });
