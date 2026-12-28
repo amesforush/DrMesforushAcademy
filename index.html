@@ -409,12 +409,21 @@
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
 
-/* در نمای موبایل فقط یک پلی‌لیست و یک ویدیوی تازه نمایش داده شود */
+/* در نمای موبایل فقط یک کارت نمایش داده شود و تصویر تمام عرض بخش را بگیرد */
 @media(max-width:600px){
   .side-column #featured-course-grid,
-  .side-column #latest-video-list{grid-template-columns:minmax(0,1fr)}
+  .side-column #latest-video-list{grid-template-columns:minmax(0,1fr);width:100%}
   .side-column #featured-course-grid>.featured-card:nth-child(n+2),
   .side-column #latest-video-list>.featured-card:nth-child(n+2){display:none}
+  .side-column #featured-course-grid>.featured-card,
+  .side-column #latest-video-list>.featured-card{
+    display:flex;flex-direction:column;width:100%;min-width:0;grid-column:1/-1
+  }
+  .side-column #featured-course-grid>.featured-card img,
+  .side-column #latest-video-list>.featured-card img{
+    display:block;width:100%;height:auto;max-height:none;min-height:0;
+    aspect-ratio:16/9;object-fit:cover;flex:0 0 auto
+  }
 }
 
 </style>
