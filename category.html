@@ -117,7 +117,7 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
 
-/* چیدمان آزمایشی دو ستونه فقط برای صفحه برنامه‌نویسی در دسکتاپ */
+/* چیدمان دو ستونه منابع و پلی‌لیست‌های متناظر در صفحات کتابخانه */
 .subject-content-layout{display:contents}
 .subject-playlist-sidebar{display:none}
 @media(min-width:901px){
@@ -296,40 +296,6 @@ const playlistIdsBySubject={
     "PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD"
   ]
 };
-if(playlistIdsBySubject[key]){
- const resourceSection=document.querySelector(".resource-section");
- const layout=document.createElement("div");
- layout.className="subject-content-layout";
- const sidebar=document.createElement("aside");
- sidebar.className="subject-playlist-sidebar";
- sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی مرتبط");
- const playlistHeading=node("h2","section-title","پلی‌لیست‌های مرتبط");
- const playlistIntro=node("p","subject-playlist-intro","ویدیوهای آموزشی مرتبط با درس‌های این بخش");
- const playlistList=node("div","subject-playlist-list");
- playlistList.append(node("p","subject-playlist-loading","در حال دریافت پلی‌لیست‌ها…"));
- sidebar.append(playlistHeading,playlistIntro,playlistList);
- resourceSection.parentNode.insertBefore(layout,resourceSection);
- layout.append(resourceSection,sidebar);
- fetch("videos.json").then(response=>{if(!response.ok)throw new Error("playlist data unavailable");return response.json();}).then(videoData=>{
-  const selected=playlistIdsBySubject[key].map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean);
-  playlistList.replaceChildren();
-  if(!selected.length){playlistList.append(node("p","subject-playlist-loading","در حال حاضر پلی‌لیست مرتبطی ثبت نشده است."));return;}
-  selected.forEach(playlist=>{
-   const link=node("a","subject-playlist-card");
-   link.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
-   link.target="_blank";link.rel="noopener noreferrer";
-   const image=document.createElement("img");
-   image.src=playlist.thumbnail;image.alt="تصویر پلی‌لیست "+playlist.title;image.loading="lazy";
-   const details=document.createElement("div");
-   details.append(node("strong","",playlist.title));
-   details.append(node("span","",playlist.itemCount+" ویدیو"));
-   link.append(image,details);playlistList.append(link);
-  });
- }).catch(()=>{
-  playlistList.replaceChildren(node("p","subject-playlist-loading","دریافت فهرست پلی‌لیست‌ها در حال حاضر ممکن نیست."));
- });
-}
-
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
@@ -367,7 +333,60 @@ async function loadResources(){try{
  if(!entries.some(x=>x.path===item.path&&x.type==="tree"))throw new Error("folder missing");
  const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضی پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++"};
  const lessonFolders=sortByName(entries.filter(x=>x.type==="tree"&&x.path!==item.path&&x.path.slice(0,x.path.lastIndexOf("/"))===item.path));
+
  const lessonNames=lessonFolders.map(x=>{const name=x.path.split("/").pop();return lessonTranslations[name]||name.replaceAll("-"," ");});
+ // فقط پلی‌لیست‌هایی نمایش داده می‌شوند که عنوانشان با یکی از درس‌های فهرست منابع همین بخش منطبق باشد.
+ const normalizeLessonTitle=value=>value.normalize("NFC").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d)).replace(/[٠-٩]/g,d=>"۰۱۲۳۴۵٦٧٨٩".indexOf(d)).replace(/[\\u064B-\\u065F\\u0670]/g,"").replace(/[^\\p{L}\\p{N}]+/gu,"").toLowerCase();
+ const playlistTitleAliases={
+  "حسابان ۱ ـ پایه یازدهم":["حسابان (۱) ویژه دانش‌آموزان یازدهم ریاضی"],
+  "برنامه‌نویسی با C++":["برنامه نویسی به زبان C++"],
+  "مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳":["مبانی کامپیوتر با پایتون ۳"],
+  "آنالیز عددی دو":["آنالیز عددی (دو)"]
+ };
+ if(playlistIdsBySubject[key]){
+  try{
+   const videoResponse=await fetch("videos.json");
+   if(!videoResponse.ok)throw new Error("playlist data unavailable");
+   const videoData=await videoResponse.json();
+   const selected=playlistIdsBySubject[key].map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean).filter(playlist=>{
+    const title=normalizeLessonTitle(playlist.title);
+    return lessonNames.some(lesson=>{
+     const lessonTitle=normalizeLessonTitle(lesson);
+     const aliases=(playlistTitleAliases[lesson]||[]).map(normalizeLessonTitle);
+     return (lessonTitle.length>=5&&(title.includes(lessonTitle)||lessonTitle.includes(title)))||aliases.some(alias=>alias.length>=5&&(title.includes(alias)||alias.includes(title)));
+    });
+   });
+   const resourceSection=document.querySelector(".resource-section");
+   const layout=document.createElement("div");
+   layout.className="subject-content-layout";
+   const sidebar=document.createElement("aside");
+   sidebar.className="subject-playlist-sidebar";
+   sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی متناظر با درس‌های این بخش");
+   const playlistHeading=node("h2","section-title","پلی‌لیست‌های متناظر با درس‌ها");
+   const playlistIntro=node("p","subject-playlist-intro","فقط پلی‌لیست‌هایی نمایش داده می‌شوند که با عنوان درس‌های فهرست منابع این بخش مطابقت دارند.");
+   const playlistList=node("div","subject-playlist-list");
+   if(selected.length){
+    selected.forEach(playlist=>{
+     const link=node("a","subject-playlist-card");
+     link.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
+     link.target="_blank";link.rel="noopener noreferrer";
+     const image=document.createElement("img");
+     image.src=playlist.thumbnail;image.alt="تصویر پلی‌لیست "+playlist.title;image.loading="lazy";
+     const details=document.createElement("div");
+     details.append(node("strong","",playlist.title));
+     details.append(node("span","",playlist.itemCount+" ویدیو"));
+     link.append(image,details);playlistList.append(link);
+    });
+   }else{
+    playlistList.append(node("p","subject-playlist-loading","برای عنوان‌های فعلی این بخش، پلی‌لیست متناظری ثبت نشده است."));
+   }
+   sidebar.append(playlistHeading,playlistIntro,playlistList);
+   resourceSection.parentNode.insertBefore(layout,resourceSection);
+   layout.append(resourceSection,sidebar);
+  }catch(error){
+   console.error(error);
+  }
+ }
  const descriptionElement=document.getElementById("description");
  if(descriptionElement)descriptionElement.textContent=lessonNames.length?"درس‌های این بخش: "+lessonNames.join("، "):"هنوز درسی در این بخش ثبت نشده است.";
  const files=entries.filter(x=>x.type==="blob");const dirs=entries.filter(x=>x.type==="tree");resourceTree.replaceChildren();
