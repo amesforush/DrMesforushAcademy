@@ -116,6 +116,25 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
   header nav .contact-nav-link img{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
+
+/* چیدمان آزمایشی دو ستونه فقط برای صفحه برنامه‌نویسی در دسکتاپ */
+.subject-content-layout{display:contents}
+.programming-playlist-sidebar{display:none}
+@media(min-width:901px){
+  .subject-content-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;direction:rtl;margin-top:34px}
+  .subject-content-layout>.resource-section{grid-column:1;min-width:0;margin-top:0}
+  .programming-playlist-sidebar{display:block;grid-column:2;min-width:0;margin-top:0;padding:20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:16px;box-shadow:0 7px 20px #173e3008}
+  .programming-playlist-sidebar .section-title{margin:0 0 6px}
+  .programming-playlist-intro{margin:0 0 16px;color:var(--muted);font-size:13px}
+  .programming-playlist-list{display:grid;gap:12px}
+  .programming-playlist-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;padding:10px;background:rgba(255,255,255,.9);border:1px solid #e0ebe3;border-radius:12px;text-decoration:none;transition:.18s;min-width:0}
+  .programming-playlist-card:hover{border-color:#9bbca5;transform:translateY(-2px);box-shadow:0 6px 16px #173e3010}
+  .programming-playlist-card img{display:block;width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#e5f0e8}
+  .programming-playlist-card strong{display:block;color:var(--green);font-size:13px;line-height:1.8}
+  .programming-playlist-card span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+  .programming-playlist-loading{color:var(--muted);font-size:13px;padding:12px 0}
+}
+
 </style></head>
 <body>
 <header>
@@ -232,6 +251,48 @@ document.querySelector('meta[name="twitter:title"]').setAttribute("content",docu
 document.querySelector('meta[name="twitter:description"]').setAttribute("content",item.description);
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
+
+if(key==="programming"){
+ const resourceSection=document.querySelector(".resource-section");
+ const layout=document.createElement("div");
+ layout.className="subject-content-layout";
+ const sidebar=document.createElement("aside");
+ sidebar.className="programming-playlist-sidebar";
+ sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی برنامه‌نویسی");
+ const playlistHeading=node("h2","section-title","پلی‌لیست‌های مرتبط");
+ const playlistIntro=node("p","programming-playlist-intro","ویدیوهای آموزشی مرتبط با درس‌های این بخش");
+ const playlistList=node("div","programming-playlist-list");
+ playlistList.append(node("p","programming-playlist-loading","در حال دریافت پلی‌لیست‌ها…"));
+ sidebar.append(playlistHeading,playlistIntro,playlistList);
+ resourceSection.parentNode.insertBefore(layout,resourceSection);
+ layout.append(resourceSection,sidebar);
+ const programmingPlaylistIds=[
+  "PLkwcg2bJtvvb37PQkOZ40rJ2jcAdPpxXt",
+  "PLkwcg2bJtvvYuyFQ9h8smvcw3zA91WHzL",
+  "PLkwcg2bJtvvYqkyhUeoCLrcHqtXpRLdHu",
+  "PLkwcg2bJtvvb8eWWBUyAk8NfoL9MS7RkD",
+  "PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD"
+ ];
+ fetch("videos.json").then(response=>{if(!response.ok)throw new Error("playlist data unavailable");return response.json();}).then(videoData=>{
+  const selected=programmingPlaylistIds.map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean);
+  playlistList.replaceChildren();
+  if(!selected.length){playlistList.append(node("p","programming-playlist-loading","در حال حاضر پلی‌لیست مرتبطی ثبت نشده است."));return;}
+  selected.forEach(playlist=>{
+   const link=node("a","programming-playlist-card");
+   link.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
+   link.target="_blank";link.rel="noopener noreferrer";
+   const image=document.createElement("img");
+   image.src=playlist.thumbnail;image.alt="تصویر پلی‌لیست "+playlist.title;image.loading="lazy";
+   const details=document.createElement("div");
+   details.append(node("strong","",playlist.title));
+   details.append(node("span","",playlist.itemCount+" ویدیو"));
+   link.append(image,details);playlistList.append(link);
+  });
+ }).catch(()=>{
+  playlistList.replaceChildren(node("p","programming-playlist-loading","دریافت فهرست پلی‌لیست‌ها در حال حاضر ممکن نیست."));
+ });
+}
+
 
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
