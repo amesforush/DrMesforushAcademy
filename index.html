@@ -383,7 +383,32 @@
     .global-result small{display:block;color:var(--muted);font-size:11px;line-height:1.7;margin-top:2px;overflow-wrap:anywhere}
     .global-search-empty{padding:14px;background:#f8fbf8;border-radius:9px;color:var(--muted);font-size:13px}
     @media(max-width:600px){.global-search{width:94%;margin-top:9px;padding:10px;gap:8px;flex-wrap:wrap}.global-search label{width:100%;font-size:13px}.global-search input[type="search"]{font-size:12px;padding:9px 10px}.global-search button{padding:9px 13px;font-size:12px}.global-search-results{width:94%;padding:12px}.global-search-results-head h2{font-size:16px}}
-  </style>
+  
+/* پر شدن فضای ستون پلی‌لیست و ویدیوی تازه در دسکتاپ */
+@media(min-width:901px){
+  .side-column{align-self:stretch;grid-template-rows:minmax(0,1fr)}
+  .side-column>section{height:100%;min-height:0}
+  .side-column>section>.wrap{height:100%;min-height:0}
+  .side-column #featured-courses .featured-grid,
+  .side-column #latest-updates .latest-video-grid{flex:1 1 auto;min-height:0;align-content:stretch}
+  .side-column #featured-courses .featured-card,
+  .side-column #latest-updates .latest-video{height:100%;min-height:0;display:flex;flex-direction:column}
+  .side-column .featured-cover,.side-column .latest-video img{width:100%;height:100%;min-height:0;max-height:none;flex:1 1 auto;aspect-ratio:auto;object-fit:contain}
+}
+
+/* منوی یکپارچه صفحات آکادمی در نمایشگرهای دسکتاپ */
+@media(min-width:901px){
+  header .nav{width:min(1080px,92%);min-height:96px;margin:0 auto;padding:7px 0;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:14px}
+  header .brand{display:flex;align-items:center;flex:0 0 auto;gap:9px;font-size:13px;white-space:nowrap}
+  header .brand-logo,header .brand img{width:68px;height:68px;object-fit:contain;flex:0 0 auto}
+  header .brand small{font-size:10px}
+  header nav{display:flex;flex:1 1 auto;min-width:0;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:6px;font-size:11px;white-space:nowrap}
+  header nav>a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+  header nav .contact-nav-link{display:inline-flex;align-items:center;gap:4px}
+  header nav .contact-nav-link img{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
+  header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
+}
+</style>
 
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"EducationalOrganization","name":"آکادمی دکتر مس‌فروش","alternateName":"Dr. Mesforoush Academy","url":"https://amesforush.github.io/DrMesforushAcademy/","logo":"https://amesforush.github.io/DrMesforushAcademy/logo.webp","email":"ali.mesforush@shahroodut.ac.ir","sameAs":["https://www.youtube.com/@DrMesforushAcademy","https://github.com/amesforush","https://t.me/LATEX_Mesforush","https://www.linkedin.com/in/ali-mesforush-05654615/"]}
@@ -424,7 +449,7 @@
       </div>
     </div></section>
     <section id="latest-updates" class="latest-updates"><div class="wrap">
-      <div class="section-head"><h2>تازه‌ترین ویدیو آکادمی</h2></div>
+      <div class="section-head"><h2>جدیدترین ویدیو</h2></div>
       <div id="latest-video-list" class="latest-video-grid" aria-live="polite"><p class="search-message">در حال دریافت ویدیوهای تازه…</p></div>
     </div></section>
   </aside>
