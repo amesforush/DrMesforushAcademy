@@ -122,7 +122,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 <nav><a href="index.html">صفحه اصلی</a><a href="category.html">کتابخانه آموزشی</a><a href="publications.html">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
 </div></header>
 <main class="wrap">
-<div class="toolbar"><input id="search" class="search" type="search" placeholder="جست‌وجو در نام کتاب‌ها و مقالات..." autocomplete="off"><div class="filters">
+<div class="toolbar"><div class="filters">
 <button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="books">کتاب‌ها</button><button class="filter" data-filter="papers">مقالات پژوهشی</button>
 </div></div>
 <div id="content"><p class="status">در حال دریافت فهرست انتشارات…</p></div>
@@ -132,7 +132,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 (()=> {
  const manifestUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/publications-tree.json";
  const rawBase="https://github.com/amesforush/My-Publications/blob/main/";
- const content=document.getElementById("content"),search=document.getElementById("search"),buttons=[...document.querySelectorAll(".filter")];
+ const content=document.getElementById("content"),buttons=[...document.querySelectorAll(".filter")];
  let entries=[],active="all";
  const clean=s=>s.replace(/\\n/g," ").replace(/\s+/g," ").trim();
  const urlFor=p=>rawBase+p.split("/").map(encodeURIComponent).join("/");
@@ -158,18 +158,16 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   files.forEach(f=>grid.append(card(f,kind)));wrap.append(h,p,grid);return wrap;
  }
  function render(){
-  const q=search.value.trim().toLocaleLowerCase();content.replaceChildren();
+  content.replaceChildren();
   const books=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Books/")&&x.path.toLowerCase().endsWith(".pdf"));
   const papers=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Papers/")&&x.path.toLowerCase().endsWith(".pdf"));
-  const filterFiles=xs=>xs.filter(x=>!q||clean(x.path).toLocaleLowerCase().includes(q));
-  const b=filterFiles(books),p=filterFiles(papers);
+  const b=books,p=papers;
   if(active==="all"||active==="books")content.append(section("کتاب‌های من","کتاب‌ها و منابع تألیفی",b,"books"));
   if(active==="all"||active==="papers")content.append(section("مقالات پژوهشی","فهرست مقالات علمی",p,"papers"));
   const shown=(active==="books"?b:active==="papers"?p:[...b,...p]).length;
-  if(!shown){const e=document.createElement("p");e.className="empty";e.textContent="موردی مطابق عبارت جست‌وجو پیدا نشد.";content.append(e);}
+  if(!shown){const e=document.createElement("p");e.className="empty";e.textContent="موردی برای نمایش وجود ندارد.";content.append(e);}
  }
  buttons.forEach(btn=>btn.addEventListener("click",()=>{active=btn.dataset.filter;buttons.forEach(b=>b.classList.toggle("active",b===btn));render();}));
- search.addEventListener("input",render);
  fetch(manifestUrl).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{entries=data.entries||[];render();if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}}).catch(()=>{content.replaceChildren();const e=document.createElement("p");e.className="status";e.textContent="دریافت فهرست انتشارات ممکن نشد. لطفاً صفحه را دوباره بارگذاری کنید.";content.append(e);});
 })();
 </script>
