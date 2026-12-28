@@ -54,32 +54,40 @@ def get_playlist_videos(playlist_id):
 
 
 
-def get_latest_uploads(uploads_playlist_id, limit=10):
-    """Return the newest channel uploads, regardless of playlist membership."""
-    result = get_json("playlistItems", {
-        "part": "snippet,contentDetails",
-        "playlistId": uploads_playlist_id,
-        "maxResults": limit,
-    })
+def get_all_uploads(uploads_playlist_id):
+    """Return every available channel upload, including videos outside public playlists."""
     videos = []
-    for entry in result.get("items", []):
-        snippet = entry.get("snippet", {})
-        video_id = snippet.get("resourceId", {}).get("videoId")
-        if not video_id:
-            continue
-        thumbs = snippet.get("thumbnails", {})
-        thumbnail = (
-            thumbs.get("high") or thumbs.get("medium")
-            or thumbs.get("default") or {}
-        ).get("url", "")
-        details = entry.get("contentDetails", {})
-        videos.append({
-            "id": video_id,
-            "title": snippet.get("title", "ویدیوی بدون عنوان"),
-            "description": snippet.get("description", ""),
-            "thumbnail": thumbnail,
-            "publishedAt": details.get("videoPublishedAt") or snippet.get("publishedAt", ""),
-        })
+    page_token = None
+    while True:
+        params = {
+            "part": "snippet,contentDetails",
+            "playlistId": uploads_playlist_id,
+            "maxResults": 50,
+        }
+        if page_token:
+            params["pageToken"] = page_token
+        result = get_json("playlistItems", params)
+        for entry in result.get("items", []):
+            snippet = entry.get("snippet", {})
+            video_id = snippet.get("resourceId", {}).get("videoId")
+            if not video_id:
+                continue
+            thumbs = snippet.get("thumbnails", {})
+            thumbnail = (
+                thumbs.get("high") or thumbs.get("medium")
+                or thumbs.get("default") or {}
+            ).get("url", "")
+            details = entry.get("contentDetails", {})
+            videos.append({
+                "id": video_id,
+                "title": snippet.get("title", "ویدیوی بدون عنوان"),
+                "description": snippet.get("description", ""),
+                "thumbnail": thumbnail,
+                "publishedAt": details.get("videoPublishedAt") or snippet.get("publishedAt", ""),
+            })
+        page_token = result.get("nextPageToken")
+        if not page_token:
+            break
     return videos
 
 def main():
@@ -100,7 +108,8 @@ def main():
     uploads_playlist_id = channel_item.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
     if not uploads_playlist_id:
         raise RuntimeError("YouTube uploads playlist was not found for the channel")
-    latest_videos = get_latest_uploads(uploads_playlist_id, limit=10)
+    all_videos = get_all_uploads(uploads_playlist_id)
+    latest_videos = all_videos[:10]
 
     playlists = []
     page_token = None
@@ -144,13 +153,14 @@ def main():
         "updatedAt": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(),
         "playlistCount": len(playlists),
         "latestVideos": latest_videos,
+        "allVideos": all_videos,
         "playlists": playlists,
     }
     with open("videos.json", "w", encoding="utf-8", newline="\n") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
         file.write("\n")
     total_videos = sum(len(playlist.get("videos", [])) for playlist in playlists)
-    print(f"Updated videos.json with {len(playlists)} public playlists, {total_videos} playlist videos, and {len(latest_videos)} latest channel uploads.")
+    print(f"Updated videos.json with {len(playlists)} public playlists, {total_videos} playlist videos, {len(all_videos)} total channel uploads, and {len(latest_videos)} latest channel uploads.")
     if latest_videos:
         print("Newest channel upload: " + latest_videos[0]["title"] + " (" + latest_videos[0]["publishedAt"] + ")")
 
