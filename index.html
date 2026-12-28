@@ -488,10 +488,11 @@
    if(!response.ok)throw Error("Video manifest unavailable");
    const manifest=await response.json();
    const uniqueVideos=new Map();
-   (manifest.playlists||[]).forEach(playlist=>{
-    (playlist.videos||[]).forEach(video=>{
-     if(video&&video.id&&video.title&&!uniqueVideos.has(video.id))uniqueVideos.set(video.id,video);
-    });
+   const sourceVideos=Array.isArray(manifest.allVideos)&&manifest.allVideos.length
+    ?manifest.allVideos
+    :(manifest.playlists||[]).flatMap(playlist=>playlist.videos||[]);
+   sourceVideos.forEach(video=>{
+    if(video&&video.id&&video.title&&!uniqueVideos.has(video.id))uniqueVideos.set(video.id,video);
    });
    const videos=[...uniqueVideos.values()];
    if(!videos.length){showMessage("در حال حاضر ویدیویی برای نمایش وجود ندارد.");return;}
