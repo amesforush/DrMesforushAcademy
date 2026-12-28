@@ -119,20 +119,20 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 
 /* چیدمان آزمایشی دو ستونه فقط برای صفحه برنامه‌نویسی در دسکتاپ */
 .subject-content-layout{display:contents}
-.programming-playlist-sidebar{display:none}
+.subject-playlist-sidebar{display:none}
 @media(min-width:901px){
   .subject-content-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;direction:rtl;margin-top:34px}
   .subject-content-layout>.resource-section{grid-column:1;min-width:0;margin-top:0}
-  .programming-playlist-sidebar{display:block;grid-column:2;min-width:0;margin-top:0;padding:20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:16px;box-shadow:0 7px 20px #173e3008}
-  .programming-playlist-sidebar .section-title{margin:0 0 6px}
-  .programming-playlist-intro{margin:0 0 16px;color:var(--muted);font-size:13px}
-  .programming-playlist-list{display:grid;gap:12px}
-  .programming-playlist-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;padding:10px;background:rgba(255,255,255,.9);border:1px solid #e0ebe3;border-radius:12px;text-decoration:none;transition:.18s;min-width:0}
-  .programming-playlist-card:hover{border-color:#9bbca5;transform:translateY(-2px);box-shadow:0 6px 16px #173e3010}
-  .programming-playlist-card img{display:block;width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#e5f0e8}
-  .programming-playlist-card strong{display:block;color:var(--green);font-size:13px;line-height:1.8}
-  .programming-playlist-card span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
-  .programming-playlist-loading{color:var(--muted);font-size:13px;padding:12px 0}
+  .subject-playlist-sidebar{display:block;grid-column:2;min-width:0;margin-top:0;padding:20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:16px;box-shadow:0 7px 20px #173e3008}
+  .subject-playlist-sidebar .section-title{margin:0 0 6px}
+  .subject-playlist-intro{margin:0 0 16px;color:var(--muted);font-size:13px}
+  .subject-playlist-list{display:grid;gap:12px}
+  .subject-playlist-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center;padding:10px;background:rgba(255,255,255,.9);border:1px solid #e0ebe3;border-radius:12px;text-decoration:none;transition:.18s;min-width:0}
+  .subject-playlist-card:hover{border-color:#9bbca5;transform:translateY(-2px);box-shadow:0 6px 16px #173e3010}
+  .subject-playlist-card img{display:block;width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#e5f0e8}
+  .subject-playlist-card strong{display:block;color:var(--green);font-size:13px;line-height:1.8}
+  .subject-playlist-card span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+  .subject-playlist-loading{color:var(--muted);font-size:13px;padding:12px 0}
 }
 
 </style></head>
@@ -252,33 +252,70 @@ document.querySelector('meta[name="twitter:description"]').setAttribute("content
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
 
-if(key==="programming"){
+const playlistIdsBySubject={
+  "linear-algebra": [
+    "PLkwcg2bJtvvYaEpSQ7gwWlqvrS53E0LIf",
+    "PLkwcg2bJtvvY7H7xQkUbRwJn44CNzykl_",
+    "PLkwcg2bJtvvYjoNFNYskJP3SM-HVVBLZ8",
+    "PLkwcg2bJtvva0zKDcL8316WVrXIvKMDuy"
+  ],
+  "differential-equations": [
+    "PLkwcg2bJtvvaC-kKGfciUcGs0O4jNiHew",
+    "PLkwcg2bJtvvbJ9CLhfhp16hTL1zGFweSc",
+    "PLkwcg2bJtvvaIHGJftFUE8aDNMSQdyjG1",
+    "PLkwcg2bJtvvYpzQwjAoJ6IIU83oOaj6Fx"
+  ],
+  "calculus": [
+    "PLkwcg2bJtvvbOUvc07VObz2CqUwIDpnx0",
+    "PLkwcg2bJtvvbYWxCkuA90WbA9tPEb1lSN",
+    "PLkwcg2bJtvvY_XhzYGyHOSMTq4soNVpwf",
+    "PLkwcg2bJtvvYpzQwjAoJ6IIU83oOaj6Fx",
+    "PLkwcg2bJtvvbAy9gHjoiSkhCjjB8LvWC5"
+  ],
+  "school-math": [
+    "PLkwcg2bJtvvbBePUK7pw3alAavmgFKncD",
+    "PLkwcg2bJtvvbQlezfG4BcZBb9xH46FT7m",
+    "PLkwcg2bJtvvY4fz5nziKnWSaxzUDyC4kP",
+    "PLbFuzb1ftgwE"
+  ],
+  "numerical-math": [
+    "PLkwcg2bJtvvZFJovu2ht1jN-ybs8imqPY",
+    "PLkwcg2bJtvvZYhBlOrDr0rJgaT-mbVVgy",
+    "PLkwcg2bJtvvameETJdlmHAVDbfVB37wbF",
+    "PLkwcg2bJtvvar-krkQDbQdXTOgiovH0Gt",
+    "PLkwcg2bJtvvYsfFVLviVmyO1nElyy7wmN",
+    "PLkwcg2bJtvvbgY_x1uKloKfX_Qq3FLc-x",
+    "PLkwcg2bJtvvb8mAV9B3SC4L-njTcADphu",
+    "PLkwcg2bJtvvZV3hpPX093XvXu6PQHzzbI"
+  ],
+  "programming": [
+    "PLkwcg2bJtvvb37PQkOZ40rJ2jcAdPpxXt",
+    "PLkwcg2bJtvvYuyFQ9h8smvcw3zA91WHzL",
+    "PLkwcg2bJtvvYqkyhUeoCLrcHqtXpRLdHu",
+    "PLkwcg2bJtvvb8eWWBUyAk8NfoL9MS7RkD",
+    "PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD"
+  ]
+};
+if(playlistIdsBySubject[key]){
  const resourceSection=document.querySelector(".resource-section");
  const layout=document.createElement("div");
  layout.className="subject-content-layout";
  const sidebar=document.createElement("aside");
- sidebar.className="programming-playlist-sidebar";
- sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی برنامه‌نویسی");
+ sidebar.className="subject-playlist-sidebar";
+ sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی مرتبط");
  const playlistHeading=node("h2","section-title","پلی‌لیست‌های مرتبط");
- const playlistIntro=node("p","programming-playlist-intro","ویدیوهای آموزشی مرتبط با درس‌های این بخش");
- const playlistList=node("div","programming-playlist-list");
- playlistList.append(node("p","programming-playlist-loading","در حال دریافت پلی‌لیست‌ها…"));
+ const playlistIntro=node("p","subject-playlist-intro","ویدیوهای آموزشی مرتبط با درس‌های این بخش");
+ const playlistList=node("div","subject-playlist-list");
+ playlistList.append(node("p","subject-playlist-loading","در حال دریافت پلی‌لیست‌ها…"));
  sidebar.append(playlistHeading,playlistIntro,playlistList);
  resourceSection.parentNode.insertBefore(layout,resourceSection);
  layout.append(resourceSection,sidebar);
- const programmingPlaylistIds=[
-  "PLkwcg2bJtvvb37PQkOZ40rJ2jcAdPpxXt",
-  "PLkwcg2bJtvvYuyFQ9h8smvcw3zA91WHzL",
-  "PLkwcg2bJtvvYqkyhUeoCLrcHqtXpRLdHu",
-  "PLkwcg2bJtvvb8eWWBUyAk8NfoL9MS7RkD",
-  "PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD"
- ];
  fetch("videos.json").then(response=>{if(!response.ok)throw new Error("playlist data unavailable");return response.json();}).then(videoData=>{
-  const selected=programmingPlaylistIds.map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean);
+  const selected=playlistIdsBySubject[key].map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean);
   playlistList.replaceChildren();
-  if(!selected.length){playlistList.append(node("p","programming-playlist-loading","در حال حاضر پلی‌لیست مرتبطی ثبت نشده است."));return;}
+  if(!selected.length){playlistList.append(node("p","subject-playlist-loading","در حال حاضر پلی‌لیست مرتبطی ثبت نشده است."));return;}
   selected.forEach(playlist=>{
-   const link=node("a","programming-playlist-card");
+   const link=node("a","subject-playlist-card");
    link.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
    link.target="_blank";link.rel="noopener noreferrer";
    const image=document.createElement("img");
@@ -289,10 +326,9 @@ if(key==="programming"){
    link.append(image,details);playlistList.append(link);
   });
  }).catch(()=>{
-  playlistList.replaceChildren(node("p","programming-playlist-loading","دریافت فهرست پلی‌لیست‌ها در حال حاضر ممکن نیست."));
+  playlistList.replaceChildren(node("p","subject-playlist-loading","دریافت فهرست پلی‌لیست‌ها در حال حاضر ممکن نیست."));
  });
 }
-
 
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
