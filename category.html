@@ -191,7 +191,7 @@ if(!key){
  section.append(searchBox);
  const libraryTreeUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
  let libraryIndexPromise=null;
- function normalizeLibraryText(value){return String(value||"").toLocaleLowerCase().replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[\u064B-\u065F\u0670]/g,"").replace(/ـ/g," ").replace(/[_.-]+/g," ").replace(/\s+/g," ").trim();}
+ function normalizeLibraryText(value){return String(value||"").toLocaleLowerCase().replace(/[يىئ]/g,"ی").replace(/ك/g,"ک").replace(/[\u064B-\u065F\u0670]/g,"").replace(/ـ/g," ").replace(/[_.-]+/g," ").replace(/\s+/g," ").trim();}
  function loadLibraryIndex(){if(!libraryIndexPromise)libraryIndexPromise=fetch(libraryTreeUrl).then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json();}).then(json=>{if(json.truncated)throw new Error("فهرست ناقص است");const roots=Object.values(data).map(subject=>subject.path);return json.tree.filter(entry=>entry.type==="blob"&&roots.some(root=>entry.path.startsWith(root+"/"))).map(entry=>{const root=roots.find(path=>entry.path.startsWith(path+"/"));const slug=Object.keys(data).find(key=>data[key].path===root);return {path:entry.path,name:entry.path.split("/").pop(),subject:data[slug].title,slug,search:normalizeLibraryText(entry.path)};});});return libraryIndexPromise;}
  let librarySearchTimer=null;
  searchInput.addEventListener("input",()=>{
