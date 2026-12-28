@@ -232,23 +232,23 @@
 
     /* چیدمان یکسان و هم‌ارتفاع برای پلی‌لیست‌ها و ویدیوهای تازه */
     @media(min-width:901px){
-      .side-column{display:flex;flex-direction:column;min-height:0}
-      .side-column>section{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
-      .side-column>section>.wrap{width:calc(100% - 24px);flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+      /* دو بخش تازه‌ها در دسکتاپ کنار هم قرار می‌گیرند. */
+      .side-column{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:12px;min-height:0}
+      .side-column>section{min-width:0;min-height:0;margin:0;display:flex;flex-direction:column}
+      .side-column>section>.wrap{width:calc(100% - 24px);flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
       .side-column .section-head{flex:0 0 auto;margin-bottom:10px}
       .side-column #featured-courses .featured-grid,
       .side-column #latest-updates .latest-video-grid{
-        display:grid;flex:1 1 0;min-height:0;
-        grid-template-columns:minmax(0,1fr);
-        grid-template-rows:minmax(0,1fr);align-items:stretch;gap:12px
+        display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;
+        align-content:start;gap:10px;min-width:0
       }
-      /* در دسکتاپ فقط یک کارت عریض در هر بخش نمایش داده می‌شود؛ موبایل بدون تغییر می‌ماند. */
+      /* در دسکتاپ یک کارت در هر بخش؛ اندازه تصویر متناسب و بدون برش. */
       .side-column #featured-courses .featured-card:nth-child(n+2),
       .side-column #latest-updates .latest-video:nth-child(n+2){display:none}
-      .side-column .featured-card,.side-column .latest-video{height:100%;min-height:0;display:flex;flex-direction:column}
+      .side-column .featured-card,.side-column .latest-video{width:100%;height:auto;min-height:0;display:flex;flex-direction:column}
       .side-column .featured-cover,.side-column .latest-video img{
         display:block;width:100%;height:auto;min-height:0;max-height:none;
-        flex:1 1 auto;aspect-ratio:16/9;object-fit:cover;background:#e5f0e8
+        flex:0 0 auto;aspect-ratio:16/9;object-fit:contain;background:#e5f0e8
       }
     }
 
