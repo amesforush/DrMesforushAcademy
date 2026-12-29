@@ -108,6 +108,28 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   header nav .contact-nav-link img{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
+
+/* بازطراحی فشرده صفحه درباره آکادمی در دسکتاپ؛ موبایل بدون تغییر */
+@media(min-width:901px){
+  header .nav, footer .wrap{width:min(1200px,94%)}
+  header .nav{min-height:84px;padding:5px 0;gap:18px}
+  header .brand{gap:8px;font-size:13px}
+  header .brand-logo{width:62px;height:62px}
+  header nav{gap:5px 9px;font-size:11px}
+  header nav .contact-nav-link img{width:36px;height:36px}
+  header nav .donation-nav-link{padding:5px 9px}
+  main.wrap{width:min(1120px,92%);padding:26px 0 42px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(270px,.8fr);column-gap:28px;align-items:center}
+  main>.hero{grid-column:1;grid-row:1;margin:0;padding:24px 0}
+  main>section:not(.hero){grid-column:2;grid-row:1;margin:0}
+  .hero .eyebrow{font-size:12px;letter-spacing:.1px}
+  .hero h1{font-size:32px;line-height:1.55;margin:7px 0 10px}
+  .hero p{max-width:680px;font-size:14px;line-height:2.05}
+  .section-title{font-size:19px;margin-bottom:9px}
+  .panel{padding:20px 21px;border-radius:16px;box-shadow:0 8px 24px rgba(21,61,50,.055)}
+  .panel p{font-size:13px;line-height:1.95}
+  .panel p+p{margin-top:7px}
+  footer{padding:18px 0}
+}
 </style>
 </head>
 <body>
