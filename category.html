@@ -35,12 +35,11 @@ nav .donation-nav-link{display:inline-flex;align-items:center;justify-content:ce
 nav .donation-nav-link:hover{background:#164536;color:#fff}
 \nmain{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:rgba(255,255,255,.48);color:var(--ink);border:1px solid #dce3ef;border-radius:22px;padding:34px 36px;box-shadow:0 8px 24px #173e3008}.eyebrow{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:var(--muted);max-width:760px}.section-title
 @media(min-width:901px){
-  .hero.subject-header-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:34px;row-gap:14px;align-items:center}
-  .subject-header-title{min-width:0}
+  .hero.subject-header-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:0;row-gap:14px;align-items:center}
+  .subject-header-title{min-width:0;padding-inline-end:24px}
   .subject-header-title .eyebrow{margin-bottom:4px}
   .subject-header-title h1{margin:0;line-height:1.55}
-  .subject-header-search{min-width:0;padding:18px 20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:14px}
-  .subject-header-search label{display:block;margin:0 0 7px;color:var(--green);font-size:14px;font-weight:700}
+  .subject-header-search{min-width:0;padding-inline-start:24px;border-inline-start:1px solid #d5e4d9}
   .subject-header-search #resource-search{display:block;width:100%;max-width:none;margin:0;padding:11px 14px}
   .hero.subject-header-split>p{grid-column:1 / -1;margin-top:2px}
 }
@@ -332,10 +331,7 @@ if(key==="differential-equations"&&window.matchMedia("(min-width: 901px)").match
  titleSide.append(eyebrow,title);
  const searchSide=document.createElement("div");
  searchSide.className="subject-header-search";
- const searchLabel=document.createElement("label");
- searchLabel.htmlFor="resource-search";
- searchLabel.textContent="جست‌وجو در منابع این بخش";
- searchSide.append(searchLabel,search);
+ searchSide.append(search);
  hero.classList.add("subject-header-split");
  hero.replaceChildren(titleSide,searchSide,description);
 }
