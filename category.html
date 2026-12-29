@@ -270,12 +270,12 @@ const playlistIdsBySubject={
     "PLkwcg2bJtvvbYWxCkuA90WbA9tPEb1lSN",
     "PLkwcg2bJtvvY_XhzYGyHOSMTq4soNVpwf",
     "PLkwcg2bJtvvYpzQwjAoJ6IIU83oOaj6Fx",
-    "PLkwcg2bJtvvbAy9gHjoiSkhCjjB8LvWC5"
+    "PLkwcg2bJtvvbAy9gHjoiSkhCjjB8LvWC5",
+    "PLkwcg2bJtvvY4fz5nziKnWSaxzUDyC4kP"
   ],
   "school-math": [
     "PLkwcg2bJtvvbBePUK7pw3alAavmgFKncD",
     "PLkwcg2bJtvvbQlezfG4BcZBb9xH46FT7m",
-    "PLkwcg2bJtvvY4fz5nziKnWSaxzUDyC4kP",
     "PLbFuzb1ftgwE"
   ],
   "numerical-math": [
@@ -361,8 +361,8 @@ async function loadResources(){try{
    layout.className="subject-content-layout";
    const sidebar=document.createElement("aside");
    sidebar.className="subject-playlist-sidebar";
-   sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی متناظر با درس‌های این بخش");
-   const playlistHeading=node("h2","section-title","پلی‌لیست‌های متناظر با درس‌ها");
+   sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی مربوط به درس‌های این بخش");
+   const playlistHeading=node("h2","section-title","پلی‌لیست‌های مربوط به درس‌ها");
    const playlistIntro=node("p","subject-playlist-intro","فقط پلی‌لیست‌هایی نمایش داده می‌شوند که با عنوان درس‌های فهرست منابع این بخش مطابقت دارند.");
    const playlistList=node("div","subject-playlist-list");
    if(selected.length){
