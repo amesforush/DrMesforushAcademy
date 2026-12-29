@@ -5,9 +5,16 @@
     "handle": "@DrMesforushAcademy",
     "url": "https://www.youtube.com/@DrMesforushAcademy"
   },
-  "updatedAt": "2026-12-29T03:45:46.246311+00:00",
+  "updatedAt": "2026-12-29T12:44:37.113557+00:00",
   "playlistCount": 63,
   "latestVideos": [
+    {
+      "id": "dEyJysOPhuU",
+      "title": "آموزش C درس۷۲ پردازش فایل و چند دستور بسیار مهم",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/dEyJysOPhuU/hqdefault.jpg",
+      "publishedAt": "2026-12-29T06:22:13Z"
+    },
     {
       "id": "MPDxYBy0A00",
       "title": "مبانی شبکه های عصبی درس ۵: معرفی لایه پنهان",
@@ -70,16 +77,16 @@
       "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
       "thumbnail": "https://i.ytimg.com/vi/DCSfmLZpsBE/hqdefault.jpg",
       "publishedAt": "2026-12-20T14:29:19Z"
-    },
-    {
-      "id": "0wrXpih78qE",
-      "title": "آموزش C درس ۶۹: روش های مختلف باز کردن فایل",
-      "description": "لطفا آنلاین ببینید.\nحامی باش (ارزی و ریالی)\nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش های مختلف باز کردن فایل پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.#برنامه‌نویسی \n#C++\n#programming",
-      "thumbnail": "https://i.ytimg.com/vi/0wrXpih78qE/hqdefault.jpg",
-      "publishedAt": "2026-12-20T04:48:10Z"
     }
   ],
   "allVideos": [
+    {
+      "id": "dEyJysOPhuU",
+      "title": "آموزش C درس۷۲ پردازش فایل و چند دستور بسیار مهم",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/dEyJysOPhuU/hqdefault.jpg",
+      "publishedAt": "2026-12-29T06:22:13Z"
+    },
     {
       "id": "MPDxYBy0A00",
       "title": "مبانی شبکه های عصبی درس ۵: معرفی لایه پنهان",
