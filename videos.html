@@ -119,6 +119,42 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   .desktop-home-back a:hover{background:#e5f0e8;border-color:#9bbbaa;transform:translateY(-1px)}
   .desktop-home-back a span{font-size:16px;line-height:1}
 }
+
+/* بازطراحی دسکتاپ؛ قواعد موبایل و منطق نمایش محتوا حفظ می‌شوند */
+@media(min-width:901px){
+  main.wrap{width:min(1160px,92%)}
+  .hero{
+    min-height:176px;margin:24px 0 22px;padding:26px 34px;
+    display:flex;align-items:center;justify-content:space-between;gap:28px;
+    position:relative;overflow:hidden;border:1px solid #d5e5d9;border-radius:22px;
+    background:linear-gradient(112deg,rgba(255,255,255,.97),rgba(231,243,234,.94));
+    box-shadow:0 12px 32px rgba(29,91,73,.06)
+  }
+  .hero:before{content:"";position:absolute;inset:auto -55px -110px auto;width:300px;height:300px;border:1px solid #c7ddce;border-radius:50%;box-shadow:0 0 0 28px rgba(199,221,206,.22),0 0 0 58px rgba(199,221,206,.13)}
+  .hero-copy{position:relative;z-index:1}
+  .hero-kicker{display:block;margin-bottom:5px;color:#719181;font-size:10px;font-weight:800;letter-spacing:2px;direction:ltr;text-align:right}
+  .hero h1{font-size:32px;margin:0 0 5px;line-height:1.55}
+  .desktop-hero-note{display:block;margin:0;color:#63796c;font-size:13px}
+  .hero-mark{position:relative;z-index:1;display:grid;place-items:center;flex:0 0 94px;width:94px;height:94px;border-radius:28px;background:#1d5b49;color:white;font-size:37px;box-shadow:0 12px 24px rgba(29,91,73,.18)}
+  .toolbar{margin:0 0 24px;padding:12px 15px;background:rgba(255,255,255,.84);border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px rgba(32,53,45,.035)}
+  .toolbar input{padding:10px 15px;border-color:#dce8df;background:#fbfdfb}
+  .count{min-width:190px;text-align:left;font-size:12px}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:18px 0 48px}
+  .playlist{border-radius:16px;box-shadow:0 4px 15px rgba(32,53,45,.035)}
+  .playlist:hover{transform:translateY(-4px);box-shadow:0 13px 28px rgba(32,73,53,.10)}
+  .category-card{border-width:1px;background:linear-gradient(145deg,#fff 10%,#f0f7f1 100%)}
+  .category-card .thumb{background:#e5efe7}
+  .category-card .details{padding:15px 16px 17px}
+  .category-card .details h2{font-size:15px;min-height:3.3em}
+  .category-label{margin-top:10px}
+  .details{padding:13px 15px 16px}
+  .details h2{font-size:15px}
+  .player-wrap{padding:20px;border-radius:20px}
+  .player-head{margin-bottom:15px}
+  .frame{max-width:980px;margin:0 auto}
+  .desktop-home-back{margin-top:10px}
+}
+
 </style>
 </head>
 <body>
@@ -128,7 +164,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 </div></header>
 <div class="desktop-home-back"><a href="index.html"><span aria-hidden="true">⌂</span> بازگشت به صفحه اصلی</a></div>
 <main class="wrap">
-  <section class="hero"><h1>ویدیوهای آموزشی</h1></section>
+  <section class="hero"><div class="hero-copy"><span class="hero-kicker">DR. MESFOROUSH ACADEMY</span><h1>ویدیوهای آموزشی</h1><p class="desktop-hero-note">دوره‌ها و مجموعه‌های آموزشی را بر اساس موضوع انتخاب کنید و به‌سادگی به ویدیوها دسترسی داشته باشید.</p></div><div class="hero-mark" aria-hidden="true">▶</div></section>
   <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها..." aria-label="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها"><span class="count" id="count">در حال دریافت فهرست...</span></div>
   <section class="player-wrap" id="player-wrap" aria-live="polite">
     <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
