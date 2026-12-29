@@ -320,7 +320,7 @@ document.querySelector('meta[name="twitter:title"]').setAttribute("content",docu
 document.querySelector('meta[name="twitter:description"]').setAttribute("content",item.description);
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
-if(key==="differential-equations"&&window.matchMedia("(min-width: 901px)").matches){
+if(window.matchMedia("(min-width: 901px)").matches){
  const hero=document.querySelector(".hero");
  const eyebrow=hero.querySelector(".eyebrow");
  const title=document.getElementById("title");
