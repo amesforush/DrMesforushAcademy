@@ -497,8 +497,7 @@ async function loadResources(){try{
    if(selected.length){
     selected.forEach(playlist=>{
      const link=node("a","subject-playlist-card");
-     link.href="https://www.youtube.com/playlist?list="+encodeURIComponent(playlist.id);
-     link.target="_blank";link.rel="noopener noreferrer";
+     link.href="videos.html?playlist="+encodeURIComponent(playlist.id);
      const image=document.createElement("img");
      image.src=playlist.thumbnail;image.alt="تصویر پلی‌لیست "+playlist.title;image.loading="lazy";
      const details=document.createElement("div");
