@@ -63,6 +63,26 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 
 
 
+/* چیدمان فشرده‌تر صفحه اصلی کتابخانه در دسکتاپ */
+@media(min-width:901px){
+  main.wrap{width:min(1280px,96%);padding:22px 0 38px}
+  .subject-index{display:grid;grid-template-columns:minmax(250px,.72fr) minmax(0,1.28fr);column-gap:22px;row-gap:14px;margin-top:8px;align-items:center}
+  .subject-index-header{min-width:0}
+  .subject-index-header .section-title{margin:0 0 3px;font-size:23px}
+  .subject-index-header .overview-intro{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+  .subject-index-search{min-width:0;margin:0;padding:12px 15px;display:grid;grid-template-columns:minmax(170px,.72fr) minmax(0,1.28fr);column-gap:14px;row-gap:5px;align-items:center}
+  .subject-index-search .section-title{margin:0;font-size:16px;line-height:1.6}
+  .subject-index-search .overview-intro{grid-column:1;grid-row:2;margin:0;font-size:11px;line-height:1.6}
+  .subject-index-search #library-global-search{grid-column:2;grid-row:1 / span 2;padding:9px 12px;font-size:13px}
+  .subject-index-search #library-search-status,.subject-index-search .library-search-results{grid-column:1 / -1;margin:2px 0 0}
+  .subject-index .subject-grid{grid-column:1 / -1;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .subject-index .subject-card{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:10px;row-gap:5px;padding:13px 15px;align-items:center;border-radius:12px}
+  .subject-index .subject-icon{width:34px;height:34px;font-size:17px;grid-column:1;grid-row:1}
+  .subject-index .subject-card h3{grid-column:2;grid-row:1;font-size:15px;line-height:1.6}
+  .subject-index .subject-card p{grid-column:1 / -1;font-size:11px;line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .subject-index .subject-more{grid-column:1 / -1;padding-top:1px;font-size:11px}
+}
+
 /* چیدمان موبایل هماهنگ با صفحات کتاب‌ها و مقالات و ویدیوها؛ دسکتاپ بدون تغییر */
 @media(max-width:600px){
   header .nav{
@@ -236,14 +256,17 @@ if(!key){
  const section=document.createElement("section");
  section.className="subject-index";
  section.setAttribute("aria-label","همه بخش‌های کتابخانه آموزشی");
- const heading=document.createElement("h2");heading.className="section-title";heading.textContent="انتخاب موضوع";section.append(heading);
- const intro=document.createElement("p");intro.className="overview-intro";intro.textContent="برای مشاهده منابع هر حوزه، یکی از بخش‌های زیر را انتخاب کنید.";section.append(intro);
+ const indexHeader=document.createElement("div");indexHeader.className="subject-index-header";
+ const heading=document.createElement("h2");heading.className="section-title";heading.textContent="انتخاب موضوع";indexHeader.append(heading);
+ const intro=document.createElement("p");intro.className="overview-intro";intro.textContent="برای مشاهده منابع هر حوزه، یکی از بخش‌های زیر را انتخاب کنید.";indexHeader.append(intro);
+ section.append(indexHeader);
  const searchBox=document.createElement("section");searchBox.className="library-search";
  const searchTitle=document.createElement("h2");searchTitle.className="section-title";searchTitle.textContent="جست‌وجو در کتابخانه آموزشی";searchBox.append(searchTitle);
  const searchIntro=document.createElement("p");searchIntro.className="overview-intro";searchIntro.textContent="عنوان جزوه، کتاب، تمرین یا موضوع موردنظر را جست‌وجو کنید.";searchBox.append(searchIntro);
  const searchInput=document.createElement("input");searchInput.type="search";searchInput.id="library-global-search";searchInput.placeholder="مثلاً مشتق، ماتریس، معادلات دیفرانسیل، Python…";searchInput.setAttribute("aria-label","جست‌وجو در همه منابع کتابخانه");searchBox.append(searchInput);
  const searchStatus=document.createElement("p");searchStatus.className="resource-status";searchStatus.id="library-search-status";searchStatus.setAttribute("role","status");searchStatus.textContent="برای جست‌وجو، عبارت موردنظر را وارد کنید.";searchBox.append(searchStatus);
  const searchResults=document.createElement("div");searchResults.className="library-search-results";searchResults.id="library-search-results";searchBox.append(searchResults);
+ searchBox.classList.add("subject-index-search");
  section.append(searchBox);
  const libraryTreeUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
  let libraryIndexPromise=null;
