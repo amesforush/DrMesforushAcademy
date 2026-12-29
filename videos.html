@@ -109,6 +109,16 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   header nav .contact-nav-link img{width:42px;height:42px;object-fit:contain;flex:0 0 auto}
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
+
+
+/* دکمه بازگشت به صفحه اصلی؛ فقط در نمایشگرهای دسکتاپ */
+.desktop-home-back{display:none}
+@media(min-width:901px){
+  .desktop-home-back{width:min(1080px,92%);margin:12px auto 0;display:flex;justify-content:flex-start}
+  .desktop-home-back a{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid #cbded1;border-radius:10px;background:rgba(255,255,255,.82);color:#1d5b49;font-size:12px;font-weight:700;line-height:1.7;transition:background .18s,border-color .18s,transform .18s}
+  .desktop-home-back a:hover{background:#e5f0e8;border-color:#9bbbaa;transform:translateY(-1px)}
+  .desktop-home-back a span{font-size:16px;line-height:1}
+}
 </style>
 </head>
 <body>
@@ -116,6 +126,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   <a class="brand" href="index.html"><img src="logo.webp" alt="لوگوی آکادمی"><span>آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></span></a>
   <nav aria-label="منوی اصلی"><a href="index.html">خانه</a><a href="category.html">کتابخانه آموزشی</a><a href="publications.html">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
 </div></header>
+<div class="desktop-home-back"><a href="index.html"><span aria-hidden="true">⌂</span> بازگشت به صفحه اصلی</a></div>
 <main class="wrap">
   <section class="hero"><h1>ویدیوهای آموزشی</h1></section>
   <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها..." aria-label="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها"><span class="count" id="count">در حال دریافت فهرست...</span></div>
