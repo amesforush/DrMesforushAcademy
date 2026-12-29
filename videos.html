@@ -124,18 +124,15 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 @media(min-width:901px){
   main.wrap{width:min(1160px,92%)}
   .hero{
-    min-height:176px;margin:24px 0 22px;padding:26px 34px;
-    display:flex;align-items:center;justify-content:space-between;gap:28px;
-    position:relative;overflow:hidden;border:1px solid #d5e5d9;border-radius:22px;
+    width:min(900px,100%);min-height:112px;margin:20px auto 22px;padding:20px 30px;
+    display:flex;align-items:center;justify-content:flex-start;
+    position:relative;overflow:hidden;border:1px solid #d5e5d9;border-radius:18px;
     background:linear-gradient(112deg,rgba(255,255,255,.97),rgba(231,243,234,.94));
-    box-shadow:0 12px 32px rgba(29,91,73,.06)
+    box-shadow:0 8px 22px rgba(29,91,73,.05)
   }
-  .hero:before{content:"";position:absolute;inset:auto -55px -110px auto;width:300px;height:300px;border:1px solid #c7ddce;border-radius:50%;box-shadow:0 0 0 28px rgba(199,221,206,.22),0 0 0 58px rgba(199,221,206,.13)}
+  .hero:before{content:"";position:absolute;inset:auto -70px -145px auto;width:260px;height:260px;border:1px solid #c7ddce;border-radius:50%;box-shadow:0 0 0 25px rgba(199,221,206,.18),0 0 0 50px rgba(199,221,206,.10)}
   .hero-copy{position:relative;z-index:1}
-  .hero-kicker{display:block;margin-bottom:5px;color:#719181;font-size:10px;font-weight:800;letter-spacing:2px;direction:ltr;text-align:right}
-  .hero h1{font-size:32px;margin:0 0 5px;line-height:1.55}
-  .desktop-hero-note{display:block;margin:0;color:#63796c;font-size:13px}
-  .hero-mark{position:relative;z-index:1;display:grid;place-items:center;flex:0 0 94px;width:94px;height:94px;border-radius:28px;background:#1d5b49;color:white;font-size:37px;box-shadow:0 12px 24px rgba(29,91,73,.18)}
+  .hero h1{font-size:29px;margin:0;line-height:1.55}
   .toolbar{margin:0 0 24px;padding:12px 15px;background:rgba(255,255,255,.84);border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px rgba(32,53,45,.035)}
   .toolbar input{padding:10px 15px;border-color:#dce8df;background:#fbfdfb}
   .count{min-width:190px;text-align:left;font-size:12px}
@@ -164,7 +161,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 </div></header>
 <div class="desktop-home-back"><a href="index.html"><span aria-hidden="true">⌂</span> بازگشت به صفحه اصلی</a></div>
 <main class="wrap">
-  <section class="hero"><div class="hero-copy"><span class="hero-kicker">DR. MESFOROUSH ACADEMY</span><h1>ویدیوهای آموزشی</h1><p class="desktop-hero-note">دوره‌ها و مجموعه‌های آموزشی را بر اساس موضوع انتخاب کنید و به‌سادگی به ویدیوها دسترسی داشته باشید.</p></div><div class="hero-mark" aria-hidden="true">▶</div></section>
+  <section class="hero"><div class="hero-copy"><h1>ویدیوهای آموزشی</h1></div></section>
   <div class="toolbar"><input id="search" type="search" placeholder="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها..." aria-label="جست‌وجو در عنوان پلی‌لیست‌ها و ویدیوها"><span class="count" id="count">در حال دریافت فهرست...</span></div>
   <section class="player-wrap" id="player-wrap" aria-live="polite">
     <div class="player-head"><h2 id="player-title">پخش ویدیو</h2><button class="close" id="close-player" type="button">بستن پخش‌کننده</button></div>
