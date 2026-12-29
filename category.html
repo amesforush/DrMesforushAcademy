@@ -33,7 +33,18 @@ nav .contact-nav-link{display:inline-flex;align-items:center;gap:8px;white-space
 nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;border-radius:50%;vertical-align:middle;flex:0 0 auto}
 nav .donation-nav-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 13px;border-radius:8px;background:#1d5b49;color:#fff;font-weight:700;white-space:nowrap;transition:.18s}
 nav .donation-nav-link:hover{background:#164536;color:#fff}
-\nmain{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:rgba(255,255,255,.48);color:var(--ink);border:1px solid #dce3ef;border-radius:22px;padding:34px 36px;box-shadow:0 8px 24px #173e3008}.eyebrow{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:var(--muted);max-width:760px}.section-title{margin:34px 0 14px;font-size:21px;color:var(--green)}
+\nmain{padding:42px 0 64px}.back{color:var(--green2);text-decoration:none;font-weight:700}.hero{margin-top:22px;background:rgba(255,255,255,.48);color:var(--ink);border:1px solid #dce3ef;border-radius:22px;padding:34px 36px;box-shadow:0 8px 24px #173e3008}.eyebrow{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.6;margin:8px 0}.hero p{margin:0;color:var(--muted);max-width:760px}.section-title
+@media(min-width:901px){
+  .hero.subject-header-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:34px;row-gap:14px;align-items:center}
+  .subject-header-title{min-width:0}
+  .subject-header-title .eyebrow{margin-bottom:4px}
+  .subject-header-title h1{margin:0;line-height:1.55}
+  .subject-header-search{min-width:0;padding:18px 20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:14px}
+  .subject-header-search label{display:block;margin:0 0 7px;color:var(--green);font-size:14px;font-weight:700}
+  .subject-header-search #resource-search{display:block;width:100%;max-width:none;margin:0;padding:11px 14px}
+  .hero.subject-header-split>p{grid-column:1 / -1;margin-top:2px}
+}
+.section-title{margin:34px 0 14px;font-size:21px;color:var(--green)}
 .action{display:inline-block;margin-top:24px;padding:11px 20px;background:var(--green2);color:#fff;border-radius:10px;text-decoration:none;font-weight:700}
 .note{margin-top:24px;color:var(--muted);font-size:13px}footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid #dce3ef;padding:18px 0;font-size:13px}
 @media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
@@ -310,6 +321,24 @@ document.querySelector('meta[name="twitter:title"]').setAttribute("content",docu
 document.querySelector('meta[name="twitter:description"]').setAttribute("content",item.description);
 document.getElementById("title").textContent=item.title;
 document.getElementById("description").textContent=item.description;
+if(key==="differential-equations"&&window.matchMedia("(min-width: 901px)").matches){
+ const hero=document.querySelector(".hero");
+ const eyebrow=hero.querySelector(".eyebrow");
+ const title=document.getElementById("title");
+ const description=document.getElementById("description");
+ const search=document.getElementById("resource-search");
+ const titleSide=document.createElement("div");
+ titleSide.className="subject-header-title";
+ titleSide.append(eyebrow,title);
+ const searchSide=document.createElement("div");
+ searchSide.className="subject-header-search";
+ const searchLabel=document.createElement("label");
+ searchLabel.htmlFor="resource-search";
+ searchLabel.textContent="جست‌وجو در منابع این بخش";
+ searchSide.append(searchLabel,search);
+ hero.classList.add("subject-header-split");
+ hero.replaceChildren(titleSide,searchSide,description);
+}
 
 const playlistIdsBySubject={
   "linear-algebra": [
