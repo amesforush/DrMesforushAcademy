@@ -121,9 +121,9 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 .subject-content-layout{display:contents}
 .subject-playlist-sidebar{display:none}
 @media(min-width:901px){
-  .subject-content-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;direction:rtl;margin-top:34px}
-  .subject-content-layout>.resource-section{grid-column:1;min-width:0;margin-top:0}
-  .subject-playlist-sidebar{display:block;grid-column:2;min-width:0;margin-top:0;padding:20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:16px;box-shadow:0 7px 20px #173e3008}
+  .subject-content-layout{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;direction:rtl;margin-top:34px;width:100%}
+  .subject-content-layout>.resource-section{display:block;grid-column:1;min-width:0;margin-top:0}
+  .subject-content-layout>.subject-playlist-sidebar{display:block !important;visibility:visible;grid-column:2;min-width:0;margin-top:0;padding:20px;background:rgba(255,255,255,.62);border:1px solid #d5e4d9;border-radius:16px;box-shadow:0 7px 20px #173e3008}
   .subject-playlist-sidebar .section-title{margin:0 0 6px}
   .subject-playlist-intro{margin:0 0 16px;color:var(--muted);font-size:13px}
   .subject-playlist-list{display:grid;gap:12px}
