@@ -212,6 +212,49 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
   .subject-layout-responsive .subject-playlist-card span{display:block;margin-top:3px;color:var(--muted);font-size:10px}
 }
 
+
+/* بازطراحی فشرده صفحات داخلی کتابخانه در دسکتاپ */
+@media(min-width:901px){
+  main.wrap{width:min(1280px,96%);padding:18px 0 34px}
+  .hero{
+    display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    column-gap:30px;row-gap:0;align-items:center;
+    margin-top:12px;padding:17px 25px;border-radius:16px;
+  }
+  .hero .eyebrow{grid-column:1;grid-row:1;font-size:12px;line-height:1.5}
+  .hero h1{grid-column:1;grid-row:2;margin:2px 0 0;font-size:clamp(23px,2.2vw,30px);line-height:1.45}
+  .hero p{grid-column:2;grid-row:1 / span 2;max-width:none;padding-inline-start:24px;border-inline-start:1px solid #d5e4d9;font-size:13px;line-height:1.85}
+  .subject-content-layout.subject-layout-responsive{
+    grid-template-columns:minmax(0,1.12fr) minmax(350px,.88fr);
+    gap:18px;margin-top:18px;
+  }
+  .subject-content-layout.subject-layout-responsive>.resource-section{min-width:0}
+  .resource-section .section-title{margin:0 0 9px;font-size:19px}
+  .resource-status{margin:0 0 9px;font-size:11px;line-height:1.6}
+  .resource-tree{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-items:start}
+  .resource-folder{padding:10px 12px;border-radius:11px}
+  .resource-folder>summary{font-size:13px;line-height:1.7}
+  .resource-folder-count{font-size:10px}
+  .resource-children{gap:6px;margin:8px 0 1px;padding-right:10px}
+  .resource-file{font-size:11px;line-height:1.65;padding:3px 2px}
+  .resource-file-group{margin-top:3px;padding-top:5px}
+  .resource-group-title{font-size:11px;margin:2px 0}
+  .resource-empty{font-size:12px;padding:8px}
+  .subject-content-layout.subject-layout-responsive>.subject-playlist-sidebar{
+    padding:14px;border-radius:14px;
+  }
+  .subject-playlist-sidebar .section-title{font-size:19px;margin:0 0 4px}
+  .subject-playlist-intro{font-size:11px;line-height:1.75;margin:0 0 10px}
+  .subject-playlist-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .subject-playlist-card{
+    grid-template-columns:86px minmax(0,1fr);gap:8px;
+    padding:8px;border-radius:10px;
+  }
+  .subject-playlist-card img{width:86px;border-radius:7px}
+  .subject-playlist-card strong{font-size:11px;line-height:1.65}
+  .subject-playlist-card span{font-size:10px;margin-top:2px}
+  .subject-playlist-loading{font-size:11px;padding:8px 0}
+}
 </style></head>
 <body>
 <header>
