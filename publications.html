@@ -28,10 +28,7 @@ header{background:rgba(237,245,239,.9);border-bottom:1px solid var(--line)}.nav{
 .brand{display:flex;align-items:center;gap:13px;font-weight:700}.brand-logo{width:82px;height:82px;object-fit:contain}.brand small{display:block;color:var(--muted);font-size:12px;direction:ltr}
 nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}nav a:hover{color:var(--green2)}
 .hero{padding:30px 0 20px}.eyebrow{color:var(--green2);font-size:13px;font-weight:700}h1{font-size:clamp(25px,3vw,34px);margin:5px 0;color:var(--green)}.intro{color:var(--muted);max-width:760px;margin:0;font-size:14px}
-main{padding-bottom:60px}.toolbar{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin:12px 0 20px;display:flex;align-items:center;gap:14px;justify-content:space-between}
-.search{width:100%;border:1px solid #cbdccf;border-radius:10px;padding:12px 14px;font:inherit;background:#fbfdfb;outline:none}.search:focus{border-color:var(--green2);box-shadow:0 0 0 3px #1d5b4918}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0;flex:0 0 auto}.filter{border:1px solid var(--line);background:#f5f9f5;color:var(--green);padding:7px 15px;border-radius:9px;font:inherit;cursor:pointer}.filter.active{background:#1d5b49;color:white;border-color:#1d5b49}
-.section{margin:30px 0}.section h2{color:var(--green);font-size:22px;margin:0 0 5px}.section-desc{color:var(--muted);font-size:13px;margin:0 0 14px}
+main{padding-bottom:60px}.section{margin:30px 0}.section h2{color:var(--green);font-size:22px;margin:0 0 5px}.section-desc{color:var(--muted);font-size:13px;margin:0 0 14px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{display:flex;align-items:flex-start;gap:11px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px;min-width:0;transition:.18s}.item:hover{border-color:#b9cbbf;box-shadow:0 7px 20px #183b3010;transform:translateY(-2px)}
 .symbol{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;background:#e8f2ea;border-radius:9px;color:var(--green2);font-size:16px;font-weight:700}.info{min-width:0;flex:1}.name{display:block;font-weight:700;color:var(--green);overflow-wrap:anywhere;line-height:1.7}.meta{display:block;color:var(--muted);font-size:11px;margin-top:3px}.empty,.status{color:var(--muted);padding:16px;background:#fff;border:1px solid var(--line);border-radius:12px}
 footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -87,10 +84,6 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   }
   header nav>a:last-child{grid-column:1 / -1}
   main.wrap{width:94%}
-  .toolbar{margin:10px 0 20px;padding:12px;border-radius:12px}
-  .search{font-size:13px;padding:10px 12px}
-  .filters{gap:7px;margin-top:10px}
-  .filter{flex:1 1 auto;padding:7px 9px;font-size:12px}
 }
 
 /* دکمه حمایت مالی در منوی اصلی */
@@ -121,9 +114,6 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   .hero{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:26px;padding:22px 26px;margin-top:16px;background:rgba(255,255,255,.62);border:1px solid var(--line);border-radius:15px}
   .hero h1{font-size:29px;line-height:1.5;margin:2px 0 0}
   .hero .intro{font-size:13px;line-height:1.9;max-width:none;padding-inline-start:24px;border-inline-start:1px solid var(--line)}
-  .toolbar{margin:14px 0 18px;padding:11px 14px}
-  .toolbar .search{max-width:480px;padding:9px 12px;font-size:13px}
-  .filter{padding:6px 13px;font-size:12px}
   .section{margin:20px 0}
   .section h2{font-size:20px;margin-bottom:2px}
   .section-desc{font-size:12px;margin-bottom:10px}
@@ -134,10 +124,6 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   .name{font-size:12px;line-height:1.7}
   .meta{font-size:10px}
 }
-@media(max-width:900px){
-  .toolbar{align-items:stretch;flex-direction:column}
-  .toolbar .search{width:100%}
-}
 </style>
 </head>
 <body>
@@ -147,9 +133,6 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 </div></header>
 <main class="wrap">
 <section class="hero"><div><span class="eyebrow">آثار علمی و آموزشی</span><h1>کتاب‌ها و مقالات پژوهشی</h1></div><p class="intro">در این بخش می‌توانید کتاب‌ها، منابع آموزشی و مقالات پژوهشی را مشاهده و دریافت کنید.</p></section>
-<div class="toolbar"><input id="publication-search" class="search" type="search" placeholder="جست‌وجو در عنوان کتاب‌ها و مقالات…" aria-label="جست‌وجو در انتشارات"><div class="filters">
-<button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="books">کتاب‌ها</button><button class="filter" data-filter="papers">مقالات پژوهشی</button>
-</div></div>
 <div id="content"><p class="status">در حال دریافت فهرست انتشارات…</p></div>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><a href="https://github.com/amesforush/My-Publications" target="_blank" rel="noopener">مخزن اصلی انتشارات در GitHub</a></div></footer>
@@ -157,8 +140,8 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 (()=> {
  const manifestUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/publications-tree.json";
  const rawBase="https://github.com/amesforush/My-Publications/blob/main/";
- const content=document.getElementById("content"),buttons=[...document.querySelectorAll(".filter")],searchInput=document.getElementById("publication-search");
- let entries=[],active="all",query="";
+ const content=document.getElementById("content");
+ let entries=[];
  const clean=s=>s.replace(/\\n/g," ").replace(/\s+/g," ").trim();
  const urlFor=p=>rawBase+p.split("/").map(encodeURIComponent).join("/");
  const bookTitles={
@@ -186,15 +169,10 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   content.replaceChildren();
   const books=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Books/")&&x.path.toLowerCase().endsWith(".pdf"));
   const papers=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Papers/")&&x.path.toLowerCase().endsWith(".pdf"));
-  const matches=f=>!query||titleFor(f.path).toLocaleLowerCase("fa").includes(query)||f.path.toLocaleLowerCase("fa").includes(query);
-  const b=books.filter(matches),p=papers.filter(matches);
-  if(active==="all"||active==="books")content.append(section("کتاب‌های من","کتاب‌ها و منابع تألیفی",b,"books"));
-  if(active==="all"||active==="papers")content.append(section("مقالات پژوهشی","فهرست مقالات علمی",p,"papers"));
-  const shown=(active==="books"?b:active==="papers"?p:[...b,...p]).length;
-  if(!shown){const e=document.createElement("p");e.className="empty";e.textContent="موردی برای نمایش وجود ندارد.";content.append(e);}
+  content.append(section("کتاب‌های من","کتاب‌ها و منابع تألیفی",books,"books"));
+  content.append(section("مقالات پژوهشی","فهرست مقالات علمی",papers,"papers"));
+  if(!books.length&&!papers.length){const e=document.createElement("p");e.className="empty";e.textContent="موردی برای نمایش وجود ندارد.";content.append(e);}
  }
- searchInput.addEventListener("input",()=>{query=searchInput.value.trim().toLocaleLowerCase("fa");render();});
- buttons.forEach(btn=>btn.addEventListener("click",()=>{active=btn.dataset.filter;buttons.forEach(b=>b.classList.toggle("active",b===btn));render();}));
  fetch(manifestUrl).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{entries=data.entries||[];render();if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}}).catch(()=>{content.replaceChildren();const e=document.createElement("p");e.className="status";e.textContent="دریافت فهرست انتشارات ممکن نشد. لطفاً صفحه را دوباره بارگذاری کنید.";content.append(e);});
 })();
 </script>
