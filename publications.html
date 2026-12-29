@@ -132,6 +132,16 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   .mobile-publication-filter{flex:1;min-width:0;padding:7px 5px;border:1px solid var(--line);border-radius:8px;background:#f5f9f5;color:var(--green);font:inherit;font-size:12px;cursor:pointer}
   .mobile-publication-filter.active{background:#1d5b49;color:#fff;border-color:#1d5b49}
 }
+
+
+/* دکمه بازگشت به صفحه اصلی؛ فقط در نمایشگرهای دسکتاپ */
+.desktop-home-back{display:none}
+@media(min-width:901px){
+  .desktop-home-back{width:min(1080px,92%);margin:12px auto 0;display:flex;justify-content:flex-start}
+  .desktop-home-back a{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid #cbded1;border-radius:10px;background:rgba(255,255,255,.82);color:#1d5b49;font-size:12px;font-weight:700;line-height:1.7;transition:background .18s,border-color .18s,transform .18s}
+  .desktop-home-back a:hover{background:#e5f0e8;border-color:#9bbbaa;transform:translateY(-1px)}
+  .desktop-home-back a span{font-size:16px;line-height:1}
+}
 </style>
 </head>
 <body>
@@ -139,6 +149,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 <a class="brand" href="index.html"><img class="brand-logo" src="logo.webp?v=3" alt="لوگوی آکادمی"><span>آکادمی دکتر مس‌فروش<small>DR. MESFOROUSH ACADEMY</small></span></a>
 <nav><a href="index.html">صفحه اصلی</a><a href="category.html">کتابخانه آموزشی</a><a href="publications.html">کتاب‌ها و مقالات</a><a href="videos.html">ویدیوهای آموزشی</a><a href="about.html">درباره آکادمی</a><a class="contact-nav-link" href="contact.html">ارتباط با من<img src="Me_Tie_500.png" alt="" aria-hidden="true"></a><a class="donation-nav-link" href="https://hamibash.com/DrMesforushAcademy" target="_blank" rel="noopener noreferrer">♥ حامی باش</a></nav>
 </div></header>
+<div class="desktop-home-back"><a href="index.html"><span aria-hidden="true">⌂</span> بازگشت به صفحه اصلی</a></div>
 <main class="wrap">
 <section class="hero"><div><span class="eyebrow">آثار علمی و آموزشی</span><h1>کتاب‌ها و مقالات پژوهشی</h1></div><p class="intro">در این بخش می‌توانید کتاب‌ها، منابع آموزشی و مقالات پژوهشی را مشاهده و دریافت کنید.</p></section>
 <div class="mobile-publication-filters" aria-label="فیلتر انتشارات"><button class="mobile-publication-filter active" data-view="all">همه</button><button class="mobile-publication-filter" data-view="books">کتاب‌ها</button><button class="mobile-publication-filter" data-view="papers">مقالات پژوهشی</button></div>
