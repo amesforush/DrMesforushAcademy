@@ -39,7 +39,7 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 .note{margin-top:24px;color:var(--muted);font-size:13px}footer{background:rgba(241,244,250,.82);color:var(--muted);border-top:1px solid #dce3ef;padding:18px 0;font-size:13px}
 @media(max-width:560px){.top{gap:10px}.logo{width:76px;height:76px}.hero{padding:25px 22px}}
 
-.resource-section{margin-top:34px}.resource-filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 12px}.resource-filters label{font-size:13px;color:var(--muted);font-weight:700}.resource-filters select{min-width:190px;padding:10px 12px;border:1px solid #cbdccf;border-radius:10px;background:#fff;color:var(--ink);font:inherit;outline-color:var(--green2)}.resource-status{font-size:13px;color:var(--muted);margin:8px 0 14px}.resource-tree{display:grid;gap:12px}.resource-folder{background:rgba(255,255,255,.82);border:1px solid #d5e4d9;border-radius:13px;padding:13px 17px}.resource-folder>summary{cursor:pointer;color:var(--green);font-weight:700;list-style:none}.resource-folder>summary{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;direction:rtl}.resource-folder>summary::-webkit-details-marker{display:none}.resource-folder>summary::before{content:"▼";display:inline-block;flex:0 0 auto;color:var(--green2);font-size:12px;line-height:1;transition:transform .18s ease}.resource-folder[open]>summary::before{transform:rotate(180deg)}.resource-folder-count{font-size:12px;color:var(--muted);font-weight:400}.resource-folder-title{unicode-bidi:isolate}.resource-folder-count{display:inline-block;direction:rtl;unicode-bidi:isolate;white-space:nowrap}.resource-children{display:grid;gap:9px;margin:12px 0 2px;padding-right:14px;border-right:2px solid #dce9df}.resource-file{display:block;color:var(--green2);font-size:13px;text-decoration:none;padding:5px 2px;overflow-wrap:anywhere}.resource-file:hover{text-decoration:underline;color:var(--green)}.resource-empty{color:var(--muted);font-size:14px;padding:12px}
+.resource-section{margin-top:34px}.resource-status{font-size:13px;color:var(--muted);margin:8px 0 14px}.resource-tree{display:grid;gap:12px}.resource-folder{background:rgba(255,255,255,.82);border:1px solid #d5e4d9;border-radius:13px;padding:13px 17px}.resource-folder>summary{cursor:pointer;color:var(--green);font-weight:700;list-style:none}.resource-folder>summary{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;direction:rtl}.resource-folder>summary::-webkit-details-marker{display:none}.resource-folder>summary::before{content:"▼";display:inline-block;flex:0 0 auto;color:var(--green2);font-size:12px;line-height:1;transition:transform .18s ease}.resource-folder[open]>summary::before{transform:rotate(180deg)}.resource-folder-count{font-size:12px;color:var(--muted);font-weight:400}.resource-folder-title{unicode-bidi:isolate}.resource-folder-count{display:inline-block;direction:rtl;unicode-bidi:isolate;white-space:nowrap}.resource-children{display:grid;gap:9px;margin:12px 0 2px;padding-right:14px;border-right:2px solid #dce9df}.resource-file{display:block;color:var(--green2);font-size:13px;text-decoration:none;padding:5px 2px;overflow-wrap:anywhere}.resource-file:hover{text-decoration:underline;color:var(--green)}.resource-empty{color:var(--muted);font-size:14px;padding:12px}
 .resource-file-group{margin-top:5px;padding-top:7px;border-top:1px solid #e4eee6}.resource-group-title{font-size:13px;color:var(--muted);font-weight:700;margin:4px 0}.resource-file-group .resource-file{padding-right:8px}
 .subject-index{margin-top:30px}
 .subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -97,8 +97,6 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
   .hero h1{font-size:25px;line-height:1.6}
   .hero p{font-size:13px;line-height:1.9}
   .resource-section{margin-top:24px}
-  .resource-filters{gap:7px}
-  .resource-filters select{min-width:0;flex:1;font-size:13px}
   .resource-folder{padding:12px}
   .resource-children{padding-right:10px}
   .action{display:flex;justify-content:center;text-align:center;padding:10px 14px}
@@ -209,7 +207,6 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
 <h2 class="section-title">فهرست خودکار منابع</h2>
 
 
-<div class="resource-filters"><label for="resource-type-filter">نوع منبع:</label><select id="resource-type-filter" aria-label="فیلتر نوع منبع"><option value="all">همه منابع</option><option value="book">کتاب‌ها</option><option value="notes">جزوه‌ها</option><option value="exercise">تمرین‌ها</option><option value="article">مقالات</option></select></div>
 <p id="resource-status" class="resource-status" role="status">در حال دریافت فهرست منابع…</p>
 <div id="resource-tree" class="resource-tree"></div>
 </section>
@@ -357,11 +354,9 @@ const playlistIdsBySubject={
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
 const resourceStatus=document.getElementById("resource-status");
-const resourceTypeFilter=document.getElementById("resource-type-filter");
 function node(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el;}
 function gh(path,folder){return "https://github.com/amesforush/DrMesforushAcademy/"+(folder?"tree":"blob")+"/main/"+path.split("/").map(encodeURIComponent).join("/");}
 function sortByName(list){return list.sort((a,b)=>a.path.split("/").pop().localeCompare(b.path.split("/").pop(),"en",{sensitivity:"base"}));}
-function classifyResource(path){const s=path.toLocaleLowerCase();if(/(کتاب|کتابچه|book|textbook)/i.test(s))return "book";if(/(جزوه|lecture[ _-]?notes?|notes|handout)/i.test(s))return "notes";if(/(تمرین|سوال|سؤال|exercise|problem[ _-]?set|worksheet|assignment)/i.test(s))return "exercise";if(/(مقاله|پژوهش|paper|article|publication)/i.test(s))return "article";return "other";}
 function addFileGroups(parent,files){
  const pdfs=sortByName(files.filter(x=>/\.pdf$/i.test(x.path)));
  const others=sortByName(files.filter(x=>!/\.pdf$/i.test(x.path)));
@@ -369,7 +364,7 @@ function addFileGroups(parent,files){
   if(!items.length)return;
   const group=node("section","resource-file-group");
   if(label==="فایل‌های PDF")group.append(node("h4","resource-group-title",label+" ("+items.length+")"));
-  items.forEach(file=>{const a=node("a","resource-file",file.path.split("/").pop());a.href=gh(file.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=file.path.toLocaleLowerCase();a.dataset.kind=classifyResource(file.path);group.append(a);});
+  items.forEach(file=>{const a=node("a","resource-file",file.path.split("/").pop());a.href=gh(file.path,false);a.target="_blank";a.rel="noopener";a.dataset.search=file.path.toLocaleLowerCase();group.append(a);});
   parent.append(group);
  });
 }
@@ -452,12 +447,6 @@ async function loadResources(){try{
  if(!files.length)resourceTree.append(node("p","resource-empty","هنوز فایلی در این بخش قرار نگرفته است."));
  resourceStatus.textContent=files.length+" فایل و "+(dirs.length-1)+" پوشه و زیرپوشه در این بخش پیدا شد.";
 }catch(e){resourceStatus.textContent="دریافت خودکار فهرست منابع ممکن نشد. لطفاً بعداً دوباره تلاش کنید.";resourceTree.replaceChildren();}}
-function applyResourceFilters(){const kind=resourceTypeFilter.value;
- resourceTree.querySelectorAll(".resource-file").forEach(a=>{a.hidden=kind!=="all"&&a.dataset.kind!==kind;});
- resourceTree.querySelectorAll(".resource-file-group").forEach(g=>{const visible=[...g.querySelectorAll(".resource-file")].some(a=>!a.hidden);g.hidden=!visible;});
- resourceTree.querySelectorAll(".resource-folder").forEach(d=>{const visible=[...d.querySelectorAll(".resource-file")].some(a=>!a.hidden),subVisible=[...d.querySelectorAll(".resource-folder")].some(x=>!x.hidden);d.hidden=kind!=="all"&&!visible&&!subVisible;if(kind!=="all"&&!d.hidden)d.open=true;});
-}
-resourceTypeFilter.addEventListener("change",applyResourceFilters);
 loadResources();
 }
 </script><script data-goatcounter="https://drmesforush.goatcounter.com/count"
