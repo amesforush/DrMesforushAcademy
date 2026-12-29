@@ -117,7 +117,7 @@ nav .donation-nav-link:hover{background:#164536;color:#fff}
   header nav .donation-nav-link{padding:5px 8px;white-space:nowrap}
 }
 
-/* چیدمان دو ستونه منابع و پلی‌لیست‌های متناظر در صفحات کتابخانه */
+/* چیدمان دو ستونه منابع و پلی‌لیست‌های مربوط به در صفحات کتابخانه */
 .subject-content-layout{display:contents}
 .subject-playlist-sidebar{display:none}
 @media(min-width:901px){
@@ -378,7 +378,7 @@ async function loadResources(){try{
      link.append(image,details);playlistList.append(link);
     });
    }else{
-    playlistList.append(node("p","subject-playlist-loading","برای عنوان‌های فعلی این بخش، پلی‌لیست متناظری ثبت نشده است."));
+    playlistList.append(node("p","subject-playlist-loading","برای عنوان‌های فعلی این بخش، پلی‌لیست مربوط به این درس‌ها ثبت نشده است."));
    }
    sidebar.append(playlistHeading,playlistIntro,playlistList);
    resourceSection.parentNode.insertBefore(layout,resourceSection);
