@@ -124,6 +124,14 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   .name{font-size:12px;line-height:1.7}
   .meta{font-size:10px}
 }
+
+/* فیلترهای انتشارات فقط در نمای موبایل */
+.mobile-publication-filters{display:none}
+@media(max-width:680px){
+  .mobile-publication-filters{display:flex;gap:7px;margin:10px 0 16px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:11px}
+  .mobile-publication-filter{flex:1;min-width:0;padding:7px 5px;border:1px solid var(--line);border-radius:8px;background:#f5f9f5;color:var(--green);font:inherit;font-size:12px;cursor:pointer}
+  .mobile-publication-filter.active{background:#1d5b49;color:#fff;border-color:#1d5b49}
+}
 </style>
 </head>
 <body>
@@ -133,6 +141,7 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 </div></header>
 <main class="wrap">
 <section class="hero"><div><span class="eyebrow">آثار علمی و آموزشی</span><h1>کتاب‌ها و مقالات پژوهشی</h1></div><p class="intro">در این بخش می‌توانید کتاب‌ها، منابع آموزشی و مقالات پژوهشی را مشاهده و دریافت کنید.</p></section>
+<div class="mobile-publication-filters" aria-label="فیلتر انتشارات"><button class="mobile-publication-filter active" data-view="all">همه</button><button class="mobile-publication-filter" data-view="books">کتاب‌ها</button><button class="mobile-publication-filter" data-view="papers">مقالات پژوهشی</button></div>
 <div id="content"><p class="status">در حال دریافت فهرست انتشارات…</p></div>
 </main>
 <footer><div class="wrap foot"><span>© آکادمی دکتر مس‌فروش</span><a href="https://github.com/amesforush/My-Publications" target="_blank" rel="noopener">مخزن اصلی انتشارات در GitHub</a></div></footer>
@@ -140,8 +149,8 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
 (()=> {
  const manifestUrl="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/publications-tree.json";
  const rawBase="https://github.com/amesforush/My-Publications/blob/main/";
- const content=document.getElementById("content");
- let entries=[];
+ const content=document.getElementById("content"),mobileFilters=[...document.querySelectorAll(".mobile-publication-filter")];
+ let entries=[],mobileView="all";
  const clean=s=>s.replace(/\\n/g," ").replace(/\s+/g," ").trim();
  const urlFor=p=>rawBase+p.split("/").map(encodeURIComponent).join("/");
  const bookTitles={
@@ -169,10 +178,17 @@ header nav .contact-nav-link img{width:58px;height:58px;object-fit:contain;borde
   content.replaceChildren();
   const books=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Books/")&&x.path.toLowerCase().endsWith(".pdf"));
   const papers=entries.filter(x=>x.type==="blob"&&x.path.startsWith("My-Papers/")&&x.path.toLowerCase().endsWith(".pdf"));
-  content.append(section("کتاب‌های من","کتاب‌ها و منابع تألیفی",books,"books"));
-  content.append(section("مقالات پژوهشی","فهرست مقالات علمی",papers,"papers"));
+  const mobileMode=window.matchMedia("(max-width:680px)").matches;
+  if(!mobileMode||mobileView==="all"||mobileView==="books")content.append(section("کتاب‌های من","کتاب‌ها و منابع تألیفی",books,"books"));
+  if(!mobileMode||mobileView==="all"||mobileView==="papers")content.append(section("مقالات پژوهشی","فهرست مقالات علمی",papers,"papers"));
   if(!books.length&&!papers.length){const e=document.createElement("p");e.className="empty";e.textContent="موردی برای نمایش وجود ندارد.";content.append(e);}
  }
+ mobileFilters.forEach(button=>button.addEventListener("click",()=>{
+  mobileView=button.dataset.view;
+  mobileFilters.forEach(item=>item.classList.toggle("active",item===button));
+  render();
+ }));
+ window.addEventListener("resize",render);
  fetch(manifestUrl).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{entries=data.entries||[];render();if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target)target.scrollIntoView({behavior:"smooth",block:"start"});}}).catch(()=>{content.replaceChildren();const e=document.createElement("p");e.className="status";e.textContent="دریافت فهرست انتشارات ممکن نشد. لطفاً صفحه را دوباره بارگذاری کنید.";content.append(e);});
 })();
 </script>
