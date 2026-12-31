@@ -428,6 +428,20 @@ const playlistIdsBySubject={
     "PLkwcg2bJtvvb8eWWBUyAk8NfoL9MS7RkD",
     "PLkwcg2bJtvvYNaKDwwvANmpvDn_H1vteD"
   ]
+,
+  "mathematical-softwares-workshops": [
+    "PLkwcg2bJtvvYrgRVa5GsercaksE1Iwk7X",
+    "PLkwcg2bJtvvbAzuNhlW1bheSsvVQJSuKQ",
+    "PLkwcg2bJtvvYTUEDkB0hh5TI5X3TrdeBm",
+    "PLkwcg2bJtvvazGvsJP3_K5sAYBuyhs6Zs",
+    "PLkwcg2bJtvvY1e34UtUDbzsAMjA2z7H4K",
+    "PLkwcg2bJtvvbUinLy2hui299I1unqiQMj",
+    "PLkwcg2bJtvvZ1xkJvgkfEk10O0wt3p-iN",
+    "PLkwcg2bJtvvYGdjIipTJXxcA2t4Hwmr9s",
+    "PLkwcg2bJtvvbwElYq9afuaotLz1j5t736",
+    "PLkwcg2bJtvvajE-ygnGd-W-0dex3Rp5nW",
+    "PLkwcg2bJtvvYcyEKmM57-tqFNa0kvZHWO"
+  ]
 };
 const repoApi="https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json";
 const resourceTree=document.getElementById("resource-tree");
@@ -478,7 +492,8 @@ async function loadResources(){try{
    const videoResponse=await fetch("videos.json");
    if(!videoResponse.ok)throw new Error("playlist data unavailable");
    const videoData=await videoResponse.json();
-   const selected=playlistIdsBySubject[key].map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean).filter(playlist=>{
+   const availablePlaylists=playlistIdsBySubject[key].map(id=>videoData.playlists.find(p=>p.id===id)).filter(Boolean);
+   const selected=key==="mathematical-softwares-workshops"?availablePlaylists:availablePlaylists.filter(playlist=>{
     const title=normalizeLessonTitle(playlist.title);
     return lessonNames.some(lesson=>{
      const lessonTitle=normalizeLessonTitle(lesson);
@@ -493,7 +508,7 @@ async function loadResources(){try{
    sidebar.className="subject-playlist-sidebar";
    sidebar.setAttribute("aria-label","پلی‌لیست‌های آموزشی مربوط به درس‌های این بخش");
    const playlistHeading=node("h2","section-title","پلی‌لیست‌های مربوط به درس‌ها");
-   const playlistIntro=node("p","subject-playlist-intro","فقط پلی‌لیست‌هایی نمایش داده می‌شوند که با عنوان درس‌های فهرست منابع این بخش مطابقت دارند.");
+   const playlistIntro=node("p","subject-playlist-intro",key==="mathematical-softwares-workshops"?"مجموعه‌ای از پلی‌لیست‌های آموزشی مرتبط با نرم‌افزارهای ریاضی و کارگاه‌های تخصصی.":"فقط پلی‌لیست‌هایی نمایش داده می‌شوند که با عنوان درس‌های فهرست منابع این بخش مطابقت دارند.");
    const playlistList=node("div","subject-playlist-list");
    if(selected.length){
     selected.forEach(playlist=>{
