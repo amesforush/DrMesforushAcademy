@@ -1905,7 +1905,55 @@
       "type": "tree"
     },
     {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/01 مبانی آنالیز عددی خطا پایداری و انواع خطا.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/02 مبانی آنالیز عددی حل معادلات غیر خطی روش تنصیف دوبخش bisection.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/03 مبانی آنالیز عددی حل معادلات غیر خطی روش نقطه ثابت fixed point.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/04 مبانی آنالیز عددی حل معادلات غیر خطی روش نیوتون رافسون newton raphson.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/05 مبانی آنالیز عددی حل معادلات غیر خطی روش دلتا ۲ آیتکن روش وتری و ریشه های چند جمله ای هاDelta  2  and roots of polonomials.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/06 مبانی آنالیز عددی حل معادلات غیر خطی روش هورنر Horner.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/07 مبانی آنالیز عددی درونیابی روش ضرایب نامعین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/08 مبانی آنالیز عددی درونیابی روش لاگرانژ Lagrange Interpolation نامعین.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/09 مبانی آنالیز عددی درونیابی تقسیم تفاضلات و درونیاب نیوتون درونیاب هرمیت درونیاب پیشرو و پسرو نیوتون Newton intepolation divided difference Hermit interpolation.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/10 مبانی آنالیز عددی انتگرال گیری عددی روش ضرایب نامعین روش ذوزنقه ای سپمسون و مستطیلی Simpson.pdf",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/11 مبانی آنالیز عددی انتگرال گیری عددی روش روش های باز و بسته نیوتون کاتس و روش گاوس ۲ و ۳ نقطه ای Newton Cotes Gauss.pdf",
+      "type": "blob"
+    },
+    {
       "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/README.md",
+      "type": "blob"
+    },
+    {
+      "path": "Numerical-Analysis-and-Computational-Mathematics/Numerical-Analysis-1/حل تمرین.pdf",
       "type": "blob"
     },
     {
