@@ -5,7 +5,7 @@
     "handle": "@DrMesforushAcademy",
     "url": "https://www.youtube.com/@DrMesforushAcademy"
   },
-  "updatedAt": "2027-01-01T02:50:52.548180+00:00",
+  "updatedAt": "2027-01-01T11:21:16.804896+00:00",
   "playlistCount": 63,
   "latestVideos": [
     {
@@ -173,8 +173,8 @@
     },
     {
       "id": "DCSfmLZpsBE",
-      "title": "یادگیری ماشین درس ۴۱: روش گرادیان کاهشی برای رگرسیون لجستیک",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۴۱: روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression\n\nدر این درس با نحوه استفاده از الگوریتم **گرادیان کاهشی (Gradient Descent)** در رگرسیون لجستیک آشنا می‌شویم. این الگوریتم با به‌روزرسانی تدریجی پارامترهای مدل، به کمینه‌سازی تابع هزینه و بهبود عملکرد مدل دسته‌بندی کمک می‌کند.\n\nIn this lesson, we explore how the **Gradient Descent algorithm** is used in logistic regression. By iteratively updating the model parameters, this algorithm minimizes the cost function and helps improve the classification model.\n\nاین ویدئو بخشی از مجموعه آموزش یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Machine Learning course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #رگرسیون_لجستیک #گرادیان_کاهشی #دسته_بندی #هوش_مصنوعی #MachineLearning #LogisticRegression #GradientDescent #Classification #ArtificialIntelligence",
       "thumbnail": "https://i.ytimg.com/vi/DCSfmLZpsBE/hqdefault.jpg",
       "publishedAt": "2026-12-20T14:29:19Z"
     },
@@ -187,8 +187,8 @@
     },
     {
       "id": "Ft7JFCFhOLA",
-      "title": "یادگیری ماشین درس ۴۰: روش گرادیان کاهشی برای regularization",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۴۰: روش گرادیان کاهشی با منظم‌سازی | Gradient Descent with Regularization",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### روش گرادیان کاهشی با منظم‌سازی | Gradient Descent with Regularization\n\nدر این ویدئو به بررسی نحوه استفاده از الگوریتم گرادیان کاهشی (Gradient Descent) در حضور منظم‌سازی (Regularization) می‌پردازیم. با اعمال جمله جریمه در تابع هزینه، رابطه به‌روزرسانی پارامترهای مدل اصلاح می‌شود تا علاوه بر کاهش خطای پیش‌بینی، از بزرگی بیش از حد پارامترها و پیچیدگی غیرضروری مدل جلوگیری شود.\n\nIn this video, we explore how the Gradient Descent algorithm works with Regularization. By incorporating a penalty term into the cost function, the parameter update rule is modified to reduce prediction error while preventing excessively large model parameters and unnecessary complexity.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #منظم_سازی #بیش_برازش #GradientDescent #Regularization #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/Ft7JFCFhOLA/hqdefault.jpg",
       "publishedAt": "2026-12-18T14:39:06Z"
     },
@@ -208,22 +208,22 @@
     },
     {
       "id": "THdjBGe-C30",
-      "title": "یادگیری ماشین درس ۳۹: تابع هزینه اصلاح شده برای regularization",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به تابع هزینه اصلاح شده برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۹: تابع هزینه اصلاح‌شده با منظم‌سازی | Regularized Cost Function",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### تابع هزینه اصلاح‌شده با منظم‌سازی | Regularized Cost Function\n\nدر این ویدئو به بررسی تابع هزینه اصلاح‌شده با استفاده از منظم‌سازی (Regularization) می‌پردازیم. با افزودن جمله جریمه به تابع هزینه، می‌توان بزرگی پارامترهای مدل را کنترل کرد و از پیچیدگی بیش از حد آن جلوگیری نمود. همچنین نقش پارامتر منظم‌سازی در ایجاد تعادل میان برازش داده‌های آموزشی و جلوگیری از بیش‌برازش بررسی می‌شود.\n\nIn this video, we examine the modified cost function incorporating Regularization. By adding a penalty term to the cost function, we can control the magnitude of model parameters and prevent excessive model complexity. We also explore the role of the regularization parameter in balancing training data fit and overfitting prevention.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #تابع_هزینه #منظم_سازی #بیش_برازش #RegularizedCostFunction #Regularization #Overfitting #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/THdjBGe-C30/hqdefault.jpg",
       "publishedAt": "2026-12-13T16:41:22Z"
     },
     {
       "id": "z1zKMG7Oxgk",
-      "title": "یادگیری ماشین درس ۳۸: معرفی regularization برای رفع overfittinh",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی regularization برای رفع overfittinh پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۸: معرفی منظم‌سازی برای رفع بیش‌برازش | Regularization to Prevent Overfitting",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی منظم‌سازی برای رفع بیش‌برازش | Regularization to Prevent Overfitting\n\nدر این ویدئو با مفهوم منظم‌سازی (Regularization) در یادگیری ماشین آشنا می‌شویم و نقش آن را در مقابله با بیش‌برازش (Overfitting) بررسی می‌کنیم. منظم‌سازی با افزودن جریمه‌ای به تابع هزینه، پیچیدگی مدل را کنترل می‌کند و به بهبود تعمیم‌پذیری آن در مواجهه با داده‌های جدید کمک می‌کند.\n\nIn this video, we introduce Regularization in machine learning and explore its role in preventing Overfitting. By adding a penalty term to the cost function, regularization controls model complexity and helps improve its ability to generalize to unseen data.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #منظم_سازی #بیش_برازش #رگرسیون #Regularization #Overfitting #MachineLearning #ModelGeneralization #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/z1zKMG7Oxgk/hqdefault.jpg",
       "publishedAt": "2026-12-12T08:06:31Z"
     },
     {
       "id": "qrZasE1OM_A",
-      "title": "یادگیری ماشین درس ۳۷: معرفی مفاهیم overfitting و underfitting",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی مفاهیم overfitting و underfitting پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۷: معرفی بیش‌برازش و کم‌برازش | Overfitting and Underfitting",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی بیش‌برازش و کم‌برازش | Overfitting and Underfitting\n\nدر این ویدئو با دو مفهوم مهم در یادگیری ماشین، یعنی بیش‌برازش (Overfitting) و کم‌برازش (Underfitting) آشنا می‌شویم. بررسی می‌کنیم که چگونه پیچیدگی نامناسب مدل می‌تواند باعث یادگیری ناکافی یا بیش از حد الگوهای داده‌های آموزشی شود و بر توانایی مدل در تعمیم به داده‌های جدید تأثیر بگذارد.\n\nIn this video, we introduce two important concepts in machine learning: Overfitting and Underfitting. We explore how inappropriate model complexity can lead to insufficient or excessive learning of patterns in training data and affect the model's ability to generalize to unseen data.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #بیش_برازش #کم_برازش #Overfitting #Underfitting #MachineLearning #ModelGeneralization #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/qrZasE1OM_A/hqdefault.jpg",
       "publishedAt": "2026-12-11T10:00:45Z"
     },
@@ -236,15 +236,15 @@
     },
     {
       "id": "6kV2KnvORqQ",
-      "title": "یادگیری ماشین درس ۳۶: روش گرادیان کاهشی برای رگرسیون لجستیک",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای رگرسیون لجستیک پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۶: روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression\n\nدر این ویدئو با چگونگی استفاده از الگوریتم گرادیان کاهشی (Gradient Descent) در رگرسیون لجستیک آشنا می‌شویم. هدف، بررسی نحوه محاسبه گرادیان تابع هزینه و به‌روزرسانی پارامترهای مدل برای کمینه‌سازی خطای پیش‌بینی و بهبود عملکرد دسته‌بندی است.\n\nIn this video, we explore how the Gradient Descent algorithm is applied to Logistic Regression. We examine how to calculate the gradient of the cost function and update model parameters to minimize prediction error and improve classification performance.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #رگرسیون_لجستیک #دسته_بندی #GradientDescent #LogisticRegression #Classification #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/6kV2KnvORqQ/hqdefault.jpg",
       "publishedAt": "2026-12-08T16:19:44Z"
     },
     {
       "id": "nedbZhUl_pE",
-      "title": "یادگیری ماشین درس ۳۵:  شکل تک ضابطه ای Loss Fuction",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به  شکل تک ضابطه ای Loss Fuction  پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۵:  شکل تک‌ضابطه‌ای تابع هزینه | Single-Expression Loss Function",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### شکل تک‌ضابطه‌ای تابع هزینه | Single-Expression Loss Function\n\nدر این ویدئو به بررسی شکل تک‌ضابطه‌ای تابع هزینه (Loss Function) در رگرسیون لجستیک می‌پردازیم. هدف، بیان تابع هزینه به‌صورت یک رابطه واحد و آشنایی با نقش آن در ارزیابی خطای پیش‌بینی‌های مدل برای مسائل دسته‌بندی است.\n\nIn this video, we examine the single-expression form of the Loss Function in Logistic Regression. We present the loss as a unified mathematical expression and explore its role in evaluating prediction errors in classification problems.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #تابع_هزینه #رگرسیون_لجستیک #LossFunction #LogisticRegression #Classification #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/nedbZhUl_pE/hqdefault.jpg",
       "publishedAt": "2026-12-07T07:15:22Z"
     },
@@ -257,22 +257,22 @@
     },
     {
       "id": "FNv5lDY7_WU",
-      "title": "یادگیری ماشین درس ۳۴: معرفی و چگونگی تشکیل Loss Function",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی و چگونگی تشکیل Loss Function پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۴: معرفی و چگونگی تشکیل تابع هزینه|Construction of the Loss Function",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی و چگونگی تشکیل تابع هزینه | Introduction and Construction of the Loss Function\n\nدر این ویدئو با مفهوم تابع هزینه (Loss Function) در رگرسیون لجستیک آشنا می‌شویم و چگونگی تشکیل آن را بررسی می‌کنیم. تابع هزینه ابزاری برای اندازه‌گیری میزان خطای پیش‌بینی مدل است و نقش اساسی در فرایند آموزش و بهینه‌سازی پارامترهای مدل دارد.\n\nIn this video, we introduce the Loss Function in Logistic Regression and explore how it is constructed. The loss function measures the prediction error of a model and plays a fundamental role in training and optimizing its parameters.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #تابع_هزینه #رگرسیون_لجستیک #LossFunction #LogisticRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/FNv5lDY7_WU/hqdefault.jpg",
       "publishedAt": "2026-12-01T14:54:41Z"
     },
     {
       "id": "rw5AWDL63fE",
-      "title": "یادگیری ماشین درس ۳۳: مرز تصمیم و چگونگی تعیین آن",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به مرز تصمیم و چگونگی تعیین آن پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۳:مرز تصمیم و چگونگی تعیین آن | Decision Boundary and How to Determine It",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### مرز تصمیم و چگونگی تعیین آن | Decision Boundary and How to Determine It\n\nدر این ویدئو با مفهوم مرز تصمیم (Decision Boundary) در مسائل دسته‌بندی آشنا می‌شویم. مرز تصمیم، ناحیه‌ای است که فضای ویژگی‌ها را به بخش‌های مختلف تقسیم می‌کند و تعیین می‌کند هر نمونه به کدام کلاس تعلق دارد. همچنین چگونگی تعیین این مرز با استفاده از مدل رگرسیون لجستیک را بررسی می‌کنیم.\n\nIn this video, we introduce the concept of the Decision Boundary in classification problems. A decision boundary separates the feature space into different regions and determines the class assigned to each data point. We also explore how this boundary is determined using Logistic Regression.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #مرز_تصمیم #دسته_بندی #رگرسیون_لجستیک #DecisionBoundary #Classification #LogisticRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/rw5AWDL63fE/hqdefault.jpg",
       "publishedAt": "2026-11-28T15:06:40Z"
     },
     {
       "id": "Pv-AqLIzq-g",
-      "title": "یادگیری ماشین درس ۳۲: معرفی تابع سیگموید و تابع لجستیک",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی تابع سیگموید و تابع لجستیک پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۲: معرفی تابع سیگموید و رگرسیون لجستیک | Sigmoid Function and Logistic Regression",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی دسته‌بندی و ایراد رگرسیون | Classification and Linear Regression Issues\n\nدر این ویدئو با مفهوم دسته‌بندی (Classification) در یادگیری ماشین آشنا می‌شویم و تفاوت آن را با مسائل رگرسیون بررسی می‌کنیم. همچنین به محدودیت‌های استفاده از رگرسیون خطی برای مسائل دسته‌بندی می‌پردازیم و توضیح می‌دهیم که چرا این روش همیشه انتخاب مناسبی برای پیش‌بینی کلاس‌ها نیست.\n\nIn this video, we introduce Classification in machine learning and explore how it differs from regression problems. We also discuss the limitations of using linear regression for classification and why it is not always an appropriate choice for predicting class labels.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #دسته_بندی #رگرسیون_خطی #Classification #LinearRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/Pv-AqLIzq-g/hqdefault.jpg",
       "publishedAt": "2026-11-26T14:48:11Z"
     },
@@ -285,36 +285,36 @@
     },
     {
       "id": "yuQDqf_ipuE",
-      "title": "آزمایشگاه شماره ۵: بخش دوم  پیاده سازی روش گرادیان دیسنت",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به پیاده سازی روش Gradient Decent پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "آزمایشگاه شماره ۵: پیاده‌سازی روش گرادیان کاهشی – بخش دوم | Gradient Descent Implementation – Part 2",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### پیاده‌سازی روش گرادیان کاهشی – بخش دوم | Gradient Descent Implementation – Part 2\n\nدر این ویدئو، پیاده‌سازی روش گرادیان کاهشی (Gradient Descent) را ادامه می‌دهیم. در این بخش، مراحل محاسباتی الگوریتم و به‌روزرسانی پارامترهای مدل برای کاهش تابع هزینه را دنبال می‌کنیم.\n\nIn this video, we continue implementing the Gradient Descent algorithm. This part focuses on the computational steps of the algorithm and updating model parameters to minimize the cost function.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #پیاده_سازی #GradientDescent #MachineLearning #Python #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/yuQDqf_ipuE/hqdefault.jpg",
       "publishedAt": "2026-11-21T15:15:35Z"
     },
     {
       "id": "A59l0UEdnTI",
-      "title": "آزمایشگاه شماره ۵: بخش اول پیاده سازی روش گرادیان دیسنت",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به پیاده سازی روش Gradient Decent پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "آزمایشگاه شماره ۵:پیاده‌سازی روش گرادیان کاهشی – بخش اول | Gradient Descent Implementation – Part 1",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### پیاده‌سازی روش گرادیان کاهشی – بخش اول | Gradient Descent Implementation – Part 1\n\nدر این ویدئو، پیاده‌سازی الگوریتم گرادیان کاهشی (Gradient Descent) را آغاز می‌کنیم. هدف، آشنایی با مراحل محاسباتی این الگوریتم و چگونگی استفاده از گرادیان تابع هزینه برای به‌روزرسانی پارامترهای مدل و رسیدن به مقدار بهینه است.\n\nIn this video, we begin implementing the Gradient Descent algorithm. We explore its computational steps and how the gradient of the cost function is used to update model parameters and move toward an optimal solution.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #پیاده_سازی #GradientDescent #MachineLearning #Python #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/A59l0UEdnTI/hqdefault.jpg",
       "publishedAt": "2026-11-19T09:27:16Z"
     },
     {
       "id": "9Kg1BRo5SPY",
-      "title": "یادگیری ماشین درس ۳۱: معرفی classification و بیان ایراد رگرسیون خطی",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی classification و بیان ایراد رگرسیون خطی پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۱:معرفی دسته‌بندی و ایراد رگرسیون خطی|Classification and Linear Regression Issues",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی دسته‌بندی و ایراد رگرسیون | Classification and Linear Regression Issues\n\nدر این ویدئو با مفهوم دسته‌بندی (Classification) در یادگیری ماشین آشنا می‌شویم و تفاوت آن را با مسائل رگرسیون بررسی می‌کنیم. همچنین به محدودیت‌های استفاده از رگرسیون خطی برای مسائل دسته‌بندی می‌پردازیم و توضیح می‌دهیم که چرا این روش همیشه انتخاب مناسبی برای پیش‌بینی کلاس‌ها نیست.\n\nIn this video, we introduce Classification in machine learning and explore how it differs from regression problems. We also discuss the limitations of using linear regression for classification and why it is not always an appropriate choice for predicting class labels.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #دسته_بندی #رگرسیون_خطی #Classification #LinearRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/9Kg1BRo5SPY/hqdefault.jpg",
       "publishedAt": "2026-11-18T14:23:55Z"
     },
     {
       "id": "8XwrUHUe0QQ",
-      "title": "یادگیری ماشین درس ۳۰: رگرسیون چندجمله ای",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به رگرسیون چندجمله ای و استفاده از مهندسی ویژگی پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۳۰:رگرسیون چندجمله‌ای | Polynomial Regression",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### رگرسیون چندجمله‌ای | Polynomial Regression\n\nدر این ویدئو با مفهوم رگرسیون چندجمله‌ای (Polynomial Regression) در یادگیری ماشین آشنا می‌شویم. این روش با استفاده از توان‌های مختلف متغیرهای ورودی، امکان مدل‌سازی روابط غیرخطی بین متغیرها را فراهم می‌کند و می‌تواند برای برازش داده‌هایی با الگوهای پیچیده‌تر نسبت به رگرسیون خطی به کار رود.\n\nIn this video, we introduce Polynomial Regression in machine learning. By incorporating different powers of input variables, this method can model nonlinear relationships and fit data patterns that are more complex than those captured by linear regression.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #رگرسیون_چندجمله‌ای #رگرسیون #PolynomialRegression #MachineLearning #DataScience #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/8XwrUHUe0QQ/hqdefault.jpg",
       "publishedAt": "2026-11-17T09:28:05Z"
     },
     {
       "id": "fW5THkB1iHk",
-      "title": "یادگیری ماشین درس ۲۹: مهندسی ویژگی چیست؟",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به مهندسی ویژگی و کاربردهای آن پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۲۹: مهندسی ویژگی چیست؟ | What Is Feature Engineering?",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### مهندسی ویژگی چیست؟ | What Is Feature Engineering?\n\nدر این ویدئو با مفهوم مهندسی ویژگی (Feature Engineering) در یادگیری ماشین آشنا می‌شویم. مهندسی ویژگی فرایندی است که طی آن ویژگی‌های داده‌ها انتخاب، تبدیل یا ترکیب می‌شوند تا اطلاعات مفیدتری در اختیار الگوریتم‌های یادگیری ماشین قرار گیرد و عملکرد مدل بهبود پیدا کند.\n\nIn this video, we introduce Feature Engineering in machine learning. It is the process of selecting, transforming, or combining data features to provide machine learning algorithms with more useful information and improve model performance.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #مهندسی_ویژگی #پردازش_داده #FeatureEngineering #MachineLearning #DataScience #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/fW5THkB1iHk/hqdefault.jpg",
       "publishedAt": "2026-11-16T16:27:13Z"
     },
@@ -327,8 +327,8 @@
     },
     {
       "id": "ADqTlcDnky4",
-      "title": "یادگیری ماشین درس ۲۸: چگونگی انتخاب نرخ یادگیری مناسب",
-      "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به چگونگی انتخاب نرخ یادگیری مناسب پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+      "title": "یادگیری ماشین درس ۲۸: چگونگی انتخاب نرخ یادگیری مناسب | Choosing the Right Learning Rate",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### چگونگی انتخاب نرخ یادگیری مناسب | Choosing the Right Learning Rate\n\nدر این ویدئو بررسی می‌کنیم که چگونه می‌توان نرخ یادگیری (Learning Rate) مناسبی برای الگوریتم گرادیان کاهشی انتخاب کرد. با انتخاب درست این پارامتر، می‌توان سرعت و کیفیت همگرایی الگوریتم را بهبود داد و از نوسان یا کندی بیش از حد در فرایند یادگیری جلوگیری کرد.\n\nIn this video, we explore how to choose an appropriate learning rate for the Gradient Descent algorithm. Selecting this parameter carefully can improve the speed and quality of convergence while helping avoid excessive oscillations or unnecessarily slow learning.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #نرخ_یادگیری #گرادیان_کاهشی #MachineLearning #LearningRate #GradientDescent #آکادمی_دکتر_مس_فروش",
       "thumbnail": "https://i.ytimg.com/vi/ADqTlcDnky4/hqdefault.jpg",
       "publishedAt": "2026-11-15T06:54:50Z"
     },
@@ -1328,8 +1328,8 @@
     },
     {
       "id": "WelNsK0x2S0",
-      "title": "تحقیق در عملیات یک (صنایع-مدیریت-ریاضی) درس ۲: معرفی برنامه ریزی خطی و اجزای آن",
-      "description": "در این درس به معرفی برنامه ریزی خطی و اجزای آن پرداخته شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\n\nیا کارت\n5859-8310-1974-8184\nمحمد علی مس فروش مشهد\n\n#تحقیق‌درعملیات\n#پژوهش‌عملیاتی\n#صنایع\n#برنامه ریزی خطی",
+      "title": "تحقیق در عملیات ۱ درس ۲: برنامه‌ریزی خطی و اجزای آن |  Linear Programming and Its Components",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی برنامه‌ریزی خطی و اجزای آن | Introduction to Linear Programming and Its Components\n\nدر این درس با مفهوم **برنامه‌ریزی خطی (Linear Programming)** و اجزای اصلی آن آشنا می‌شویم. برنامه‌ریزی خطی یکی از روش‌های مهم تحقیق در عملیات برای مدل‌سازی و حل مسائل بهینه‌سازی است که در آن به دنبال یافتن بهترین مقدار برای یک تابع هدف، با رعایت مجموعه‌ای از محدودیت‌ها هستیم.\n\nدر این ویدئو، با ساختار کلی مدل‌های برنامه‌ریزی خطی و نقش اجزای اصلی آن در بیان مسائل تصمیم‌گیری آشنا خواهید شد.\n\nIn this lesson, we introduce **Linear Programming (LP)** and its fundamental components. Linear programming is an important Operations Research technique for modeling and solving optimization problems, where the goal is to optimize an objective function subject to a set of constraints.\n\nWe explore the general structure of linear programming models and the role of their main components in representing decision-making problems.\n\nاین ویدئو بخشی از مجموعه آموزشی **تحقیق در عملیات ۱** در آکادمی دکتر مس‌فروش است.\n\nThis video is part of the **Operations Research I** course at Dr. Mesforush Academy.\n\n#تحقیق_در_عملیات #برنامه_ریزی_خطی #بهینه_سازی #مهندسی_صنایع #مدیریت #OperationsResearch #LinearProgramming #Optimization #IndustrialEngineering #DrMesforushAcademy",
       "thumbnail": "https://i.ytimg.com/vi/WelNsK0x2S0/hqdefault.jpg",
       "publishedAt": "2025-09-30T15:07:41Z"
     },
@@ -1356,8 +1356,8 @@
     },
     {
       "id": "SR_Wm1yZHV4",
-      "title": "تحقیق در عمیات یک (صنایع-مدیریت-ریاضی)درس ۱:  تاریخچه تحقیق در عمیات و انواع مدل",
-      "description": "در این درس به تاریخچه تحقیق در عمیات و انواع مدل پرداخته شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا \n5859-8310-1974-8184\nمحمد علی مس‌فروش مشهد\n#تحقیق‌درعملیات\n#پژوهش‌عملیاتی\n#صنایع\n#برنامه ریزی خطی",
+      "title": "تحقیق در عمیات یک درس ۱:  تاریخچه تحقیق در عملیات و انواع مدل‌ها | History of OR and Types of Models",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### تحقیق در عملیات ۱: تاریخچه و انواع مدل‌ها | Operations Research I: History and Types of Models\n\nدر این درس به بررسی تاریخچه شکل‌گیری و توسعه **تحقیق در عملیات (Operations Research)** می‌پردازیم. همچنین با مفهوم مدل‌سازی و انواع مدل‌ها آشنا می‌شویم و نقش آن‌ها را در نمایش مسائل واقعی و یافتن راه‌حل‌های مناسب بررسی می‌کنیم.\n\nاین مباحث از مفاهیم پایه و ضروری برای دانشجویان رشته‌های **مهندسی صنایع، مدیریت و ریاضی** هستند.\n\nIn this lesson, we explore the history and development of **Operations Research**. We also introduce the concept of modeling and different types of models, examining their role in representing real-world problems and finding appropriate solutions.\n\nThese topics provide essential foundations for students of **Industrial Engineering, Management, and Mathematics**.\n\nاین ویدئو بخشی از مجموعه آموزش تحقیق در عملیات ۱ در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Operations Research I course at **Dr. Mesforush Academy**.\n\n#تحقیق_در_عملیات #مدل_سازی #انواع_مدل #مهندسی_صنایع #مدیریت #ریاضی #OperationsResearch #Modeling #TypesOfModels #IndustrialEngineering #Management #Mathematics",
       "thumbnail": "https://i.ytimg.com/vi/SR_Wm1yZHV4/hqdefault.jpg",
       "publishedAt": "2025-09-27T16:51:10Z"
     },
@@ -1384,8 +1384,8 @@
     },
     {
       "id": "xMrdICT_IW8",
-      "title": "تحقیق در عملیات یک (صنایع-مدیریت-ریاضی) درس صفر: معرفی درس",
-      "description": "در این درس به معرفی درس و اهداف دوره اشاره شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\n\nیا کارت\n5859-8310-1974-8184\nمحمد علی مس فروش مشهد",
+      "title": "تحقیق در عملیات ۱ (صنایع-مدیریت-ریاضی) درس صفر: معرفی درس  | Introduction to Operations Research I",
+      "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی درس تحقیق در عملیات ۱ | Introduction to Operations Research I\n\nدر این درس با موضوع، اهداف و اهمیت درس **تحقیق در عملیات ۱** آشنا می‌شویم. این درس از مباحث مهم و کاربردی در رشته‌های مهندسی صنایع، مدیریت و ریاضی است که به بررسی روش‌های علمی برای تصمیم‌گیری و حل مسائل بهینه‌سازی می‌پردازد.\n\nIn this lesson, we introduce the subject, objectives, and importance of **Operations Research I**. This course is an important and practical subject in Industrial Engineering, Management, and Mathematics, focusing on scientific methods for decision-making and optimization.\n\nاین ویدئو بخشی از مجموعه آموزش تحقیق در عملیات در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Operations Research course at **Dr. Mesforush Academy**.\n\n#تحقیق_در_عملیات #تحقیق_در_عملیات_یک #مهندسی_صنایع #مدیریت #ریاضی #بهینه_سازی #OperationsResearch #IndustrialEngineering #Management #Mathematics #Optimization",
       "thumbnail": "https://i.ytimg.com/vi/xMrdICT_IW8/hqdefault.jpg",
       "publishedAt": "2025-09-26T09:32:25Z"
     },
@@ -5038,7 +5038,7 @@
     },
     {
       "id": "Se4VIlLMGR4",
-      "title": "جبرخطی عددی درس ۱:  مقدمات و تعاریف لازم از جبرخطی بخش اول",
+      "title": "جبرخطی عددی درس ۱: مقدمات جبرخطی (بخش اول) | Numerical Linear Algebra: Preliminaries I",
       "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\nیا برام قهوه بخر\nwww.coffeete.ir/Ali.mesforush\n\nدرس جبر خطی عددی از دروس بسیار مهم برای دانشجویان ریاضی، برق و علوم کامپیوتر است.\nدر این درس به بیان برخی تعاریف لازم از جبرخطی پرداخته شده است و مفاهیمی بیان شده در این درس و چند درس آینده همواره مورد نیاز است، لذا باید کاملا بر آنها تسلط داشته باشید.\nلطفا کانال را دنبال کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n\n#جبرخطی‌_عددی\n#linearalgebra \n#machinelearning \n#یادگیری_ماشین",
       "thumbnail": "https://i.ytimg.com/vi/Se4VIlLMGR4/hqdefault.jpg",
       "publishedAt": "2023-09-29T08:56:28Z"
@@ -7187,7 +7187,7 @@
     },
     {
       "id": "OIpD1lSZWOs",
-      "title": "ریاضیات پیش دانشگاهی درس ۷:  مفاهیم زیرمجموعه اجتماع اشتراک تفاضل و متمم در مجموعه ها",
+      "title": "ریاضی پیش‌دانشگاهی درس ۷: زیرمجموعه، اجتماع و اشتراک | Pre-Calculus: Subsets, Union & Intersection",
       "description": "لطفا آنلاین ببینید. در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا برام قهوه بخر\nwww.coffeete.ir/Ali.mesforush\nهنگام با مجموعه ها استفاده از اجتماع، اشتراک، تفاضل، زیر مجموعه و متمم یک مجموعه اجتناب ناپذیر است. در این درس به این مفاهیم پرداخته شده است.\nلطفا کانال را دنبال کنید و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#mesforush\n#set_theory \n#subset \n#مسفروش\n#مجموعه",
       "thumbnail": "https://i.ytimg.com/vi/OIpD1lSZWOs/hqdefault.jpg",
       "publishedAt": "2022-10-08T04:44:03Z"
@@ -7215,7 +7215,7 @@
     },
     {
       "id": "lLqL4wZoQEk",
-      "title": "ریاضیات پیش دانشگاهی درس ۳:  گزاره های شرطی و دو شرطی",
+      "title": "ریاضی پیش‌دانشگاهی درس ۳: گزاره‌های شرطی و دوشرطی | Pre-Calculus: Conditional Statements",
       "description": "لطفا آنلاین ببینید.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا برام قهوه بخر\nwww.coffeete.ir/Ali.mesforush\nگزاره های شرطی و دو شرطی موضوع این درس است. در این درس جداول درستی گزاره های شرطی و دو شرطی معرفی شده اند.\nلطفا کانال را دنبال کنید و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#mesforush\n#گزاره‌دوشرطی\n#ریاضی‌پیش",
       "thumbnail": "https://i.ytimg.com/vi/lLqL4wZoQEk/hqdefault.jpg",
       "publishedAt": "2022-09-20T08:39:38Z"
@@ -14684,7 +14684,7 @@
     },
     {
       "id": "v4NGDuN8RjA",
-      "title": "آموزش معادلات دیفرانسیل درس ۵:  جواب عمومی و جواب خصوصی",
+      "title": "معادلات دیفرانسیل درس ۵: جواب عمومی و خصوصی | Differential Equations: General & Particular Solutions",
       "description": "برای یک معادله دیفرانسیل دو شکل جواب وجود دارد: جواب عمومی و جواب خصوصی. در این درس با این دو نوع جواب آشنا می‌شوید و ویزگیهای هر یک را خواهید شناخت.\nلطفا کانال را دنبال کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy",
       "thumbnail": "https://i.ytimg.com/vi/v4NGDuN8RjA/hqdefault.jpg",
       "publishedAt": "2021-06-21T08:32:30Z"
@@ -17911,7 +17911,7 @@
     },
     {
       "id": "O9lfXwnVsOM",
-      "title": "درس ۳ تولید فایل کمینه و معرفی بسته زیپرشین",
+      "title": "آموزش لاتک درس ۳: فایل کمینه و زی‌پرشین | LaTeX: Minimal File & XePersian",
       "description": "مدرس: دکتر علی مس فروش، استاد دانشگاه صنعتی شاهرود\nلطفا کانال من را دنبال کنید.\nPlease follow my YouTube channel.\n.لطفا نظرات و سوالات خود را در قسمت کامنت‌ها مطرح کنید",
       "thumbnail": "https://i.ytimg.com/vi/O9lfXwnVsOM/hqdefault.jpg",
       "publishedAt": "2021-02-24T08:59:09Z"
@@ -18840,24 +18840,24 @@
       "videos": [
         {
           "id": "xMrdICT_IW8",
-          "title": "تحقیق در عملیات یک (صنایع-مدیریت-ریاضی) درس صفر: معرفی درس",
-          "description": "در این درس به معرفی درس و اهداف دوره اشاره شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\n\nیا کارت\n5859-8310-1974-8184\nمحمد علی مس فروش مشهد",
+          "title": "تحقیق در عملیات ۱ (صنایع-مدیریت-ریاضی) درس صفر: معرفی درس  | Introduction to Operations Research I",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی درس تحقیق در عملیات ۱ | Introduction to Operations Research I\n\nدر این درس با موضوع، اهداف و اهمیت درس **تحقیق در عملیات ۱** آشنا می‌شویم. این درس از مباحث مهم و کاربردی در رشته‌های مهندسی صنایع، مدیریت و ریاضی است که به بررسی روش‌های علمی برای تصمیم‌گیری و حل مسائل بهینه‌سازی می‌پردازد.\n\nIn this lesson, we introduce the subject, objectives, and importance of **Operations Research I**. This course is an important and practical subject in Industrial Engineering, Management, and Mathematics, focusing on scientific methods for decision-making and optimization.\n\nاین ویدئو بخشی از مجموعه آموزش تحقیق در عملیات در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Operations Research course at **Dr. Mesforush Academy**.\n\n#تحقیق_در_عملیات #تحقیق_در_عملیات_یک #مهندسی_صنایع #مدیریت #ریاضی #بهینه_سازی #OperationsResearch #IndustrialEngineering #Management #Mathematics #Optimization",
           "thumbnail": "https://i.ytimg.com/vi/xMrdICT_IW8/hqdefault.jpg",
           "publishedAt": "2025-10-24T06:23:22Z",
           "position": 0
         },
         {
           "id": "SR_Wm1yZHV4",
-          "title": "تحقیق در عمیات یک (صنایع-مدیریت-ریاضی)درس ۱:  تاریخچه تحقیق در عمیات و انواع مدل",
-          "description": "در این درس به تاریخچه تحقیق در عمیات و انواع مدل پرداخته شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا \n5859-8310-1974-8184\nمحمد علی مس‌فروش مشهد\n#تحقیق‌درعملیات\n#پژوهش‌عملیاتی\n#صنایع\n#برنامه ریزی خطی",
+          "title": "تحقیق در عمیات یک درس ۱:  تاریخچه تحقیق در عملیات و انواع مدل‌ها | History of OR and Types of Models",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### تحقیق در عملیات ۱: تاریخچه و انواع مدل‌ها | Operations Research I: History and Types of Models\n\nدر این درس به بررسی تاریخچه شکل‌گیری و توسعه **تحقیق در عملیات (Operations Research)** می‌پردازیم. همچنین با مفهوم مدل‌سازی و انواع مدل‌ها آشنا می‌شویم و نقش آن‌ها را در نمایش مسائل واقعی و یافتن راه‌حل‌های مناسب بررسی می‌کنیم.\n\nاین مباحث از مفاهیم پایه و ضروری برای دانشجویان رشته‌های **مهندسی صنایع، مدیریت و ریاضی** هستند.\n\nIn this lesson, we explore the history and development of **Operations Research**. We also introduce the concept of modeling and different types of models, examining their role in representing real-world problems and finding appropriate solutions.\n\nThese topics provide essential foundations for students of **Industrial Engineering, Management, and Mathematics**.\n\nاین ویدئو بخشی از مجموعه آموزش تحقیق در عملیات ۱ در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Operations Research I course at **Dr. Mesforush Academy**.\n\n#تحقیق_در_عملیات #مدل_سازی #انواع_مدل #مهندسی_صنایع #مدیریت #ریاضی #OperationsResearch #Modeling #TypesOfModels #IndustrialEngineering #Management #Mathematics",
           "thumbnail": "https://i.ytimg.com/vi/SR_Wm1yZHV4/hqdefault.jpg",
           "publishedAt": "2025-10-24T06:23:22Z",
           "position": 1
         },
         {
           "id": "WelNsK0x2S0",
-          "title": "تحقیق در عملیات یک (صنایع-مدیریت-ریاضی) درس ۲: معرفی برنامه ریزی خطی و اجزای آن",
-          "description": "در این درس به معرفی برنامه ریزی خطی و اجزای آن پرداخته شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\n\nیا کارت\n5859-8310-1974-8184\nمحمد علی مس فروش مشهد\n\n#تحقیق‌درعملیات\n#پژوهش‌عملیاتی\n#صنایع\n#برنامه ریزی خطی",
+          "title": "تحقیق در عملیات ۱ درس ۲: برنامه‌ریزی خطی و اجزای آن |  Linear Programming and Its Components",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی برنامه‌ریزی خطی و اجزای آن | Introduction to Linear Programming and Its Components\n\nدر این درس با مفهوم **برنامه‌ریزی خطی (Linear Programming)** و اجزای اصلی آن آشنا می‌شویم. برنامه‌ریزی خطی یکی از روش‌های مهم تحقیق در عملیات برای مدل‌سازی و حل مسائل بهینه‌سازی است که در آن به دنبال یافتن بهترین مقدار برای یک تابع هدف، با رعایت مجموعه‌ای از محدودیت‌ها هستیم.\n\nدر این ویدئو، با ساختار کلی مدل‌های برنامه‌ریزی خطی و نقش اجزای اصلی آن در بیان مسائل تصمیم‌گیری آشنا خواهید شد.\n\nIn this lesson, we introduce **Linear Programming (LP)** and its fundamental components. Linear programming is an important Operations Research technique for modeling and solving optimization problems, where the goal is to optimize an objective function subject to a set of constraints.\n\nWe explore the general structure of linear programming models and the role of their main components in representing decision-making problems.\n\nاین ویدئو بخشی از مجموعه آموزشی **تحقیق در عملیات ۱** در آکادمی دکتر مس‌فروش است.\n\nThis video is part of the **Operations Research I** course at Dr. Mesforush Academy.\n\n#تحقیق_در_عملیات #برنامه_ریزی_خطی #بهینه_سازی #مهندسی_صنایع #مدیریت #OperationsResearch #LinearProgramming #Optimization #IndustrialEngineering #DrMesforushAcademy",
           "thumbnail": "https://i.ytimg.com/vi/WelNsK0x2S0/hqdefault.jpg",
           "publishedAt": "2025-10-24T06:23:22Z",
           "position": 2
@@ -19099,24 +19099,24 @@
       "videos": [
         {
           "id": "xMrdICT_IW8",
-          "title": "تحقیق در عملیات یک (صنایع-مدیریت-ریاضی) درس صفر: معرفی درس",
-          "description": "در این درس به معرفی درس و اهداف دوره اشاره شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\n\nیا کارت\n5859-8310-1974-8184\nمحمد علی مس فروش مشهد",
+          "title": "تحقیق در عملیات ۱ (صنایع-مدیریت-ریاضی) درس صفر: معرفی درس  | Introduction to Operations Research I",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی درس تحقیق در عملیات ۱ | Introduction to Operations Research I\n\nدر این درس با موضوع، اهداف و اهمیت درس **تحقیق در عملیات ۱** آشنا می‌شویم. این درس از مباحث مهم و کاربردی در رشته‌های مهندسی صنایع، مدیریت و ریاضی است که به بررسی روش‌های علمی برای تصمیم‌گیری و حل مسائل بهینه‌سازی می‌پردازد.\n\nIn this lesson, we introduce the subject, objectives, and importance of **Operations Research I**. This course is an important and practical subject in Industrial Engineering, Management, and Mathematics, focusing on scientific methods for decision-making and optimization.\n\nاین ویدئو بخشی از مجموعه آموزش تحقیق در عملیات در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Operations Research course at **Dr. Mesforush Academy**.\n\n#تحقیق_در_عملیات #تحقیق_در_عملیات_یک #مهندسی_صنایع #مدیریت #ریاضی #بهینه_سازی #OperationsResearch #IndustrialEngineering #Management #Mathematics #Optimization",
           "thumbnail": "https://i.ytimg.com/vi/xMrdICT_IW8/hqdefault.jpg",
           "publishedAt": "2025-09-26T09:22:27Z",
           "position": 0
         },
         {
           "id": "SR_Wm1yZHV4",
-          "title": "تحقیق در عمیات یک (صنایع-مدیریت-ریاضی)درس ۱:  تاریخچه تحقیق در عمیات و انواع مدل",
-          "description": "در این درس به تاریخچه تحقیق در عمیات و انواع مدل پرداخته شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا \n5859-8310-1974-8184\nمحمد علی مس‌فروش مشهد\n#تحقیق‌درعملیات\n#پژوهش‌عملیاتی\n#صنایع\n#برنامه ریزی خطی",
+          "title": "تحقیق در عمیات یک درس ۱:  تاریخچه تحقیق در عملیات و انواع مدل‌ها | History of OR and Types of Models",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### تحقیق در عملیات ۱: تاریخچه و انواع مدل‌ها | Operations Research I: History and Types of Models\n\nدر این درس به بررسی تاریخچه شکل‌گیری و توسعه **تحقیق در عملیات (Operations Research)** می‌پردازیم. همچنین با مفهوم مدل‌سازی و انواع مدل‌ها آشنا می‌شویم و نقش آن‌ها را در نمایش مسائل واقعی و یافتن راه‌حل‌های مناسب بررسی می‌کنیم.\n\nاین مباحث از مفاهیم پایه و ضروری برای دانشجویان رشته‌های **مهندسی صنایع، مدیریت و ریاضی** هستند.\n\nIn this lesson, we explore the history and development of **Operations Research**. We also introduce the concept of modeling and different types of models, examining their role in representing real-world problems and finding appropriate solutions.\n\nThese topics provide essential foundations for students of **Industrial Engineering, Management, and Mathematics**.\n\nاین ویدئو بخشی از مجموعه آموزش تحقیق در عملیات ۱ در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Operations Research I course at **Dr. Mesforush Academy**.\n\n#تحقیق_در_عملیات #مدل_سازی #انواع_مدل #مهندسی_صنایع #مدیریت #ریاضی #OperationsResearch #Modeling #TypesOfModels #IndustrialEngineering #Management #Mathematics",
           "thumbnail": "https://i.ytimg.com/vi/SR_Wm1yZHV4/hqdefault.jpg",
           "publishedAt": "2025-09-27T16:53:45Z",
           "position": 1
         },
         {
           "id": "WelNsK0x2S0",
-          "title": "تحقیق در عملیات یک (صنایع-مدیریت-ریاضی) درس ۲: معرفی برنامه ریزی خطی و اجزای آن",
-          "description": "در این درس به معرفی برنامه ریزی خطی و اجزای آن پرداخته شده است.\n\nلطفا کانال را سابسکرایب کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\n\nیا کارت\n5859-8310-1974-8184\nمحمد علی مس فروش مشهد\n\n#تحقیق‌درعملیات\n#پژوهش‌عملیاتی\n#صنایع\n#برنامه ریزی خطی",
+          "title": "تحقیق در عملیات ۱ درس ۲: برنامه‌ریزی خطی و اجزای آن |  Linear Programming and Its Components",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی برنامه‌ریزی خطی و اجزای آن | Introduction to Linear Programming and Its Components\n\nدر این درس با مفهوم **برنامه‌ریزی خطی (Linear Programming)** و اجزای اصلی آن آشنا می‌شویم. برنامه‌ریزی خطی یکی از روش‌های مهم تحقیق در عملیات برای مدل‌سازی و حل مسائل بهینه‌سازی است که در آن به دنبال یافتن بهترین مقدار برای یک تابع هدف، با رعایت مجموعه‌ای از محدودیت‌ها هستیم.\n\nدر این ویدئو، با ساختار کلی مدل‌های برنامه‌ریزی خطی و نقش اجزای اصلی آن در بیان مسائل تصمیم‌گیری آشنا خواهید شد.\n\nIn this lesson, we introduce **Linear Programming (LP)** and its fundamental components. Linear programming is an important Operations Research technique for modeling and solving optimization problems, where the goal is to optimize an objective function subject to a set of constraints.\n\nWe explore the general structure of linear programming models and the role of their main components in representing decision-making problems.\n\nاین ویدئو بخشی از مجموعه آموزشی **تحقیق در عملیات ۱** در آکادمی دکتر مس‌فروش است.\n\nThis video is part of the **Operations Research I** course at Dr. Mesforush Academy.\n\n#تحقیق_در_عملیات #برنامه_ریزی_خطی #بهینه_سازی #مهندسی_صنایع #مدیریت #OperationsResearch #LinearProgramming #Optimization #IndustrialEngineering #DrMesforushAcademy",
           "thumbnail": "https://i.ytimg.com/vi/WelNsK0x2S0/hqdefault.jpg",
           "publishedAt": "2025-09-30T15:04:17Z",
           "position": 2
@@ -22990,128 +22990,128 @@
         },
         {
           "id": "ADqTlcDnky4",
-          "title": "یادگیری ماشین درس ۲۸: چگونگی انتخاب نرخ یادگیری مناسب",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به چگونگی انتخاب نرخ یادگیری مناسب پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۲۸: چگونگی انتخاب نرخ یادگیری مناسب | Choosing the Right Learning Rate",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### چگونگی انتخاب نرخ یادگیری مناسب | Choosing the Right Learning Rate\n\nدر این ویدئو بررسی می‌کنیم که چگونه می‌توان نرخ یادگیری (Learning Rate) مناسبی برای الگوریتم گرادیان کاهشی انتخاب کرد. با انتخاب درست این پارامتر، می‌توان سرعت و کیفیت همگرایی الگوریتم را بهبود داد و از نوسان یا کندی بیش از حد در فرایند یادگیری جلوگیری کرد.\n\nIn this video, we explore how to choose an appropriate learning rate for the Gradient Descent algorithm. Selecting this parameter carefully can improve the speed and quality of convergence while helping avoid excessive oscillations or unnecessarily slow learning.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #نرخ_یادگیری #گرادیان_کاهشی #MachineLearning #LearningRate #GradientDescent #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/ADqTlcDnky4/hqdefault.jpg",
           "publishedAt": "2026-11-15T06:54:16Z",
           "position": 32
         },
         {
           "id": "fW5THkB1iHk",
-          "title": "یادگیری ماشین درس ۲۹: مهندسی ویژگی چیست؟",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به مهندسی ویژگی و کاربردهای آن پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۲۹: مهندسی ویژگی چیست؟ | What Is Feature Engineering?",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### مهندسی ویژگی چیست؟ | What Is Feature Engineering?\n\nدر این ویدئو با مفهوم مهندسی ویژگی (Feature Engineering) در یادگیری ماشین آشنا می‌شویم. مهندسی ویژگی فرایندی است که طی آن ویژگی‌های داده‌ها انتخاب، تبدیل یا ترکیب می‌شوند تا اطلاعات مفیدتری در اختیار الگوریتم‌های یادگیری ماشین قرار گیرد و عملکرد مدل بهبود پیدا کند.\n\nIn this video, we introduce Feature Engineering in machine learning. It is the process of selecting, transforming, or combining data features to provide machine learning algorithms with more useful information and improve model performance.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #مهندسی_ویژگی #پردازش_داده #FeatureEngineering #MachineLearning #DataScience #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/fW5THkB1iHk/hqdefault.jpg",
           "publishedAt": "2026-11-16T16:26:11Z",
           "position": 33
         },
         {
           "id": "8XwrUHUe0QQ",
-          "title": "یادگیری ماشین درس ۳۰: رگرسیون چندجمله ای",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به رگرسیون چندجمله ای و استفاده از مهندسی ویژگی پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۰:رگرسیون چندجمله‌ای | Polynomial Regression",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### رگرسیون چندجمله‌ای | Polynomial Regression\n\nدر این ویدئو با مفهوم رگرسیون چندجمله‌ای (Polynomial Regression) در یادگیری ماشین آشنا می‌شویم. این روش با استفاده از توان‌های مختلف متغیرهای ورودی، امکان مدل‌سازی روابط غیرخطی بین متغیرها را فراهم می‌کند و می‌تواند برای برازش داده‌هایی با الگوهای پیچیده‌تر نسبت به رگرسیون خطی به کار رود.\n\nIn this video, we introduce Polynomial Regression in machine learning. By incorporating different powers of input variables, this method can model nonlinear relationships and fit data patterns that are more complex than those captured by linear regression.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #رگرسیون_چندجمله‌ای #رگرسیون #PolynomialRegression #MachineLearning #DataScience #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/8XwrUHUe0QQ/hqdefault.jpg",
           "publishedAt": "2026-11-17T09:27:14Z",
           "position": 34
         },
         {
           "id": "9Kg1BRo5SPY",
-          "title": "یادگیری ماشین درس ۳۱: معرفی classification و بیان ایراد رگرسیون خطی",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی classification و بیان ایراد رگرسیون خطی پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۱:معرفی دسته‌بندی و ایراد رگرسیون خطی|Classification and Linear Regression Issues",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی دسته‌بندی و ایراد رگرسیون | Classification and Linear Regression Issues\n\nدر این ویدئو با مفهوم دسته‌بندی (Classification) در یادگیری ماشین آشنا می‌شویم و تفاوت آن را با مسائل رگرسیون بررسی می‌کنیم. همچنین به محدودیت‌های استفاده از رگرسیون خطی برای مسائل دسته‌بندی می‌پردازیم و توضیح می‌دهیم که چرا این روش همیشه انتخاب مناسبی برای پیش‌بینی کلاس‌ها نیست.\n\nIn this video, we introduce Classification in machine learning and explore how it differs from regression problems. We also discuss the limitations of using linear regression for classification and why it is not always an appropriate choice for predicting class labels.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #دسته_بندی #رگرسیون_خطی #Classification #LinearRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/9Kg1BRo5SPY/hqdefault.jpg",
           "publishedAt": "2026-11-18T14:22:33Z",
           "position": 35
         },
         {
           "id": "A59l0UEdnTI",
-          "title": "آزمایشگاه شماره ۵: بخش اول پیاده سازی روش گرادیان دیسنت",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به پیاده سازی روش Gradient Decent پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "آزمایشگاه شماره ۵:پیاده‌سازی روش گرادیان کاهشی – بخش اول | Gradient Descent Implementation – Part 1",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### پیاده‌سازی روش گرادیان کاهشی – بخش اول | Gradient Descent Implementation – Part 1\n\nدر این ویدئو، پیاده‌سازی الگوریتم گرادیان کاهشی (Gradient Descent) را آغاز می‌کنیم. هدف، آشنایی با مراحل محاسباتی این الگوریتم و چگونگی استفاده از گرادیان تابع هزینه برای به‌روزرسانی پارامترهای مدل و رسیدن به مقدار بهینه است.\n\nIn this video, we begin implementing the Gradient Descent algorithm. We explore its computational steps and how the gradient of the cost function is used to update model parameters and move toward an optimal solution.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #پیاده_سازی #GradientDescent #MachineLearning #Python #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/A59l0UEdnTI/hqdefault.jpg",
           "publishedAt": "2026-11-19T09:26:31Z",
           "position": 36
         },
         {
           "id": "yuQDqf_ipuE",
-          "title": "آزمایشگاه شماره ۵: بخش دوم  پیاده سازی روش گرادیان دیسنت",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به پیاده سازی روش Gradient Decent پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "آزمایشگاه شماره ۵: پیاده‌سازی روش گرادیان کاهشی – بخش دوم | Gradient Descent Implementation – Part 2",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### پیاده‌سازی روش گرادیان کاهشی – بخش دوم | Gradient Descent Implementation – Part 2\n\nدر این ویدئو، پیاده‌سازی روش گرادیان کاهشی (Gradient Descent) را ادامه می‌دهیم. در این بخش، مراحل محاسباتی الگوریتم و به‌روزرسانی پارامترهای مدل برای کاهش تابع هزینه را دنبال می‌کنیم.\n\nIn this video, we continue implementing the Gradient Descent algorithm. This part focuses on the computational steps of the algorithm and updating model parameters to minimize the cost function.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #پیاده_سازی #GradientDescent #MachineLearning #Python #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/yuQDqf_ipuE/hqdefault.jpg",
           "publishedAt": "2026-11-21T15:14:32Z",
           "position": 37
         },
         {
           "id": "Pv-AqLIzq-g",
-          "title": "یادگیری ماشین درس ۳۲: معرفی تابع سیگموید و تابع لجستیک",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی تابع سیگموید و تابع لجستیک پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۲: معرفی تابع سیگموید و رگرسیون لجستیک | Sigmoid Function and Logistic Regression",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی دسته‌بندی و ایراد رگرسیون | Classification and Linear Regression Issues\n\nدر این ویدئو با مفهوم دسته‌بندی (Classification) در یادگیری ماشین آشنا می‌شویم و تفاوت آن را با مسائل رگرسیون بررسی می‌کنیم. همچنین به محدودیت‌های استفاده از رگرسیون خطی برای مسائل دسته‌بندی می‌پردازیم و توضیح می‌دهیم که چرا این روش همیشه انتخاب مناسبی برای پیش‌بینی کلاس‌ها نیست.\n\nIn this video, we introduce Classification in machine learning and explore how it differs from regression problems. We also discuss the limitations of using linear regression for classification and why it is not always an appropriate choice for predicting class labels.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #دسته_بندی #رگرسیون_خطی #Classification #LinearRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/Pv-AqLIzq-g/hqdefault.jpg",
           "publishedAt": "2026-11-26T14:47:24Z",
           "position": 38
         },
         {
           "id": "rw5AWDL63fE",
-          "title": "یادگیری ماشین درس ۳۳: مرز تصمیم و چگونگی تعیین آن",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به مرز تصمیم و چگونگی تعیین آن پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۳:مرز تصمیم و چگونگی تعیین آن | Decision Boundary and How to Determine It",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### مرز تصمیم و چگونگی تعیین آن | Decision Boundary and How to Determine It\n\nدر این ویدئو با مفهوم مرز تصمیم (Decision Boundary) در مسائل دسته‌بندی آشنا می‌شویم. مرز تصمیم، ناحیه‌ای است که فضای ویژگی‌ها را به بخش‌های مختلف تقسیم می‌کند و تعیین می‌کند هر نمونه به کدام کلاس تعلق دارد. همچنین چگونگی تعیین این مرز با استفاده از مدل رگرسیون لجستیک را بررسی می‌کنیم.\n\nIn this video, we introduce the concept of the Decision Boundary in classification problems. A decision boundary separates the feature space into different regions and determines the class assigned to each data point. We also explore how this boundary is determined using Logistic Regression.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #مرز_تصمیم #دسته_بندی #رگرسیون_لجستیک #DecisionBoundary #Classification #LogisticRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/rw5AWDL63fE/hqdefault.jpg",
           "publishedAt": "2026-11-28T15:04:39Z",
           "position": 39
         },
         {
           "id": "FNv5lDY7_WU",
-          "title": "یادگیری ماشین درس ۳۴: معرفی و چگونگی تشکیل Loss Function",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی و چگونگی تشکیل Loss Function پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۴: معرفی و چگونگی تشکیل تابع هزینه|Construction of the Loss Function",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی و چگونگی تشکیل تابع هزینه | Introduction and Construction of the Loss Function\n\nدر این ویدئو با مفهوم تابع هزینه (Loss Function) در رگرسیون لجستیک آشنا می‌شویم و چگونگی تشکیل آن را بررسی می‌کنیم. تابع هزینه ابزاری برای اندازه‌گیری میزان خطای پیش‌بینی مدل است و نقش اساسی در فرایند آموزش و بهینه‌سازی پارامترهای مدل دارد.\n\nIn this video, we introduce the Loss Function in Logistic Regression and explore how it is constructed. The loss function measures the prediction error of a model and plays a fundamental role in training and optimizing its parameters.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #تابع_هزینه #رگرسیون_لجستیک #LossFunction #LogisticRegression #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/FNv5lDY7_WU/hqdefault.jpg",
           "publishedAt": "2026-12-01T14:54:04Z",
           "position": 40
         },
         {
           "id": "nedbZhUl_pE",
-          "title": "یادگیری ماشین درس ۳۵:  شکل تک ضابطه ای Loss Fuction",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به  شکل تک ضابطه ای Loss Fuction  پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۵:  شکل تک‌ضابطه‌ای تابع هزینه | Single-Expression Loss Function",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### شکل تک‌ضابطه‌ای تابع هزینه | Single-Expression Loss Function\n\nدر این ویدئو به بررسی شکل تک‌ضابطه‌ای تابع هزینه (Loss Function) در رگرسیون لجستیک می‌پردازیم. هدف، بیان تابع هزینه به‌صورت یک رابطه واحد و آشنایی با نقش آن در ارزیابی خطای پیش‌بینی‌های مدل برای مسائل دسته‌بندی است.\n\nIn this video, we examine the single-expression form of the Loss Function in Logistic Regression. We present the loss as a unified mathematical expression and explore its role in evaluating prediction errors in classification problems.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #تابع_هزینه #رگرسیون_لجستیک #LossFunction #LogisticRegression #Classification #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/nedbZhUl_pE/hqdefault.jpg",
           "publishedAt": "2026-12-07T07:14:19Z",
           "position": 41
         },
         {
           "id": "6kV2KnvORqQ",
-          "title": "یادگیری ماشین درس ۳۶: روش گرادیان کاهشی برای رگرسیون لجستیک",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای رگرسیون لجستیک پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۶: روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression\n\nدر این ویدئو با چگونگی استفاده از الگوریتم گرادیان کاهشی (Gradient Descent) در رگرسیون لجستیک آشنا می‌شویم. هدف، بررسی نحوه محاسبه گرادیان تابع هزینه و به‌روزرسانی پارامترهای مدل برای کمینه‌سازی خطای پیش‌بینی و بهبود عملکرد دسته‌بندی است.\n\nIn this video, we explore how the Gradient Descent algorithm is applied to Logistic Regression. We examine how to calculate the gradient of the cost function and update model parameters to minimize prediction error and improve classification performance.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #رگرسیون_لجستیک #دسته_بندی #GradientDescent #LogisticRegression #Classification #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/6kV2KnvORqQ/hqdefault.jpg",
           "publishedAt": "2026-12-08T16:18:42Z",
           "position": 42
         },
         {
           "id": "qrZasE1OM_A",
-          "title": "یادگیری ماشین درس ۳۷: معرفی مفاهیم overfitting و underfitting",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی مفاهیم overfitting و underfitting پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۷: معرفی بیش‌برازش و کم‌برازش | Overfitting and Underfitting",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی بیش‌برازش و کم‌برازش | Overfitting and Underfitting\n\nدر این ویدئو با دو مفهوم مهم در یادگیری ماشین، یعنی بیش‌برازش (Overfitting) و کم‌برازش (Underfitting) آشنا می‌شویم. بررسی می‌کنیم که چگونه پیچیدگی نامناسب مدل می‌تواند باعث یادگیری ناکافی یا بیش از حد الگوهای داده‌های آموزشی شود و بر توانایی مدل در تعمیم به داده‌های جدید تأثیر بگذارد.\n\nIn this video, we introduce two important concepts in machine learning: Overfitting and Underfitting. We explore how inappropriate model complexity can lead to insufficient or excessive learning of patterns in training data and affect the model's ability to generalize to unseen data.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #بیش_برازش #کم_برازش #Overfitting #Underfitting #MachineLearning #ModelGeneralization #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/qrZasE1OM_A/hqdefault.jpg",
           "publishedAt": "2026-12-11T09:59:29Z",
           "position": 43
         },
         {
           "id": "z1zKMG7Oxgk",
-          "title": "یادگیری ماشین درس ۳۸: معرفی regularization برای رفع overfittinh",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به معرفی regularization برای رفع overfittinh پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۸: معرفی منظم‌سازی برای رفع بیش‌برازش | Regularization to Prevent Overfitting",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### معرفی منظم‌سازی برای رفع بیش‌برازش | Regularization to Prevent Overfitting\n\nدر این ویدئو با مفهوم منظم‌سازی (Regularization) در یادگیری ماشین آشنا می‌شویم و نقش آن را در مقابله با بیش‌برازش (Overfitting) بررسی می‌کنیم. منظم‌سازی با افزودن جریمه‌ای به تابع هزینه، پیچیدگی مدل را کنترل می‌کند و به بهبود تعمیم‌پذیری آن در مواجهه با داده‌های جدید کمک می‌کند.\n\nIn this video, we introduce Regularization in machine learning and explore its role in preventing Overfitting. By adding a penalty term to the cost function, regularization controls model complexity and helps improve its ability to generalize to unseen data.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #منظم_سازی #بیش_برازش #رگرسیون #Regularization #Overfitting #MachineLearning #ModelGeneralization #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/z1zKMG7Oxgk/hqdefault.jpg",
           "publishedAt": "2026-12-12T08:05:14Z",
           "position": 44
         },
         {
           "id": "THdjBGe-C30",
-          "title": "یادگیری ماشین درس ۳۹: تابع هزینه اصلاح شده برای regularization",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به تابع هزینه اصلاح شده برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۳۹: تابع هزینه اصلاح‌شده با منظم‌سازی | Regularized Cost Function",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### تابع هزینه اصلاح‌شده با منظم‌سازی | Regularized Cost Function\n\nدر این ویدئو به بررسی تابع هزینه اصلاح‌شده با استفاده از منظم‌سازی (Regularization) می‌پردازیم. با افزودن جمله جریمه به تابع هزینه، می‌توان بزرگی پارامترهای مدل را کنترل کرد و از پیچیدگی بیش از حد آن جلوگیری نمود. همچنین نقش پارامتر منظم‌سازی در ایجاد تعادل میان برازش داده‌های آموزشی و جلوگیری از بیش‌برازش بررسی می‌شود.\n\nIn this video, we examine the modified cost function incorporating Regularization. By adding a penalty term to the cost function, we can control the magnitude of model parameters and prevent excessive model complexity. We also explore the role of the regularization parameter in balancing training data fit and overfitting prevention.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #تابع_هزینه #منظم_سازی #بیش_برازش #RegularizedCostFunction #Regularization #Overfitting #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/THdjBGe-C30/hqdefault.jpg",
           "publishedAt": "2026-12-13T16:41:21Z",
           "position": 45
         },
         {
           "id": "Ft7JFCFhOLA",
-          "title": "یادگیری ماشین درس ۴۰: روش گرادیان کاهشی برای regularization",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۴۰: روش گرادیان کاهشی با منظم‌سازی | Gradient Descent with Regularization",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### روش گرادیان کاهشی با منظم‌سازی | Gradient Descent with Regularization\n\nدر این ویدئو به بررسی نحوه استفاده از الگوریتم گرادیان کاهشی (Gradient Descent) در حضور منظم‌سازی (Regularization) می‌پردازیم. با اعمال جمله جریمه در تابع هزینه، رابطه به‌روزرسانی پارامترهای مدل اصلاح می‌شود تا علاوه بر کاهش خطای پیش‌بینی، از بزرگی بیش از حد پارامترها و پیچیدگی غیرضروری مدل جلوگیری شود.\n\nIn this video, we explore how the Gradient Descent algorithm works with Regularization. By incorporating a penalty term into the cost function, the parameter update rule is modified to reduce prediction error while preventing excessively large model parameters and unnecessary complexity.\n\nاین آموزش بخشی از دوره یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis lesson is part of the Machine Learning Course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #گرادیان_کاهشی #منظم_سازی #بیش_برازش #GradientDescent #Regularization #MachineLearning #آکادمی_دکتر_مس_فروش",
           "thumbnail": "https://i.ytimg.com/vi/Ft7JFCFhOLA/hqdefault.jpg",
           "publishedAt": "2026-12-18T13:53:48Z",
           "position": 46
         },
         {
           "id": "DCSfmLZpsBE",
-          "title": "یادگیری ماشین درس ۴۱: روش گرادیان کاهشی برای رگرسیون لجستیک",
-          "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\n\nدر این درس به روش گرادیان کاهشی برای regularization پرداخته شده است.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nاسپانسر معنوی این کانال شما هستید،‌لطفا با سابسکرایب کردن کانال از آن حمایت کنید.\nدر صورت انتشار این درس‌ها در کانالها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#یادگیری_عمیق \n#یادگیری_ماشین\n#machine_learning",
+          "title": "یادگیری ماشین درس ۴۱: روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression",
+          "description": "📢 **حامی آموزش و گسترش دانش باشید! | Support Education and Knowledge Sharing!**\n\nبا حمایت از **آکادمی دکتر مس‌فروش** در حامی‌باش، به تولید و انتشار محتوای آموزشی رایگان کمک کنید.\n\n**Support Dr. Mesforush Academy!**\n\nYour support helps us create and share free educational content and make knowledge accessible to everyone.\n\n🔗 https://hamibash.com/DrMesforushAcademy\n\n---\n\n### روش گرادیان کاهشی در رگرسیون لجستیک | Gradient Descent for Logistic Regression\n\nدر این درس با نحوه استفاده از الگوریتم **گرادیان کاهشی (Gradient Descent)** در رگرسیون لجستیک آشنا می‌شویم. این الگوریتم با به‌روزرسانی تدریجی پارامترهای مدل، به کمینه‌سازی تابع هزینه و بهبود عملکرد مدل دسته‌بندی کمک می‌کند.\n\nIn this lesson, we explore how the **Gradient Descent algorithm** is used in logistic regression. By iteratively updating the model parameters, this algorithm minimizes the cost function and helps improve the classification model.\n\nاین ویدئو بخشی از مجموعه آموزش یادگیری ماشین در **آکادمی دکتر مس‌فروش** است.\n\nThis video is part of the Machine Learning course at **Dr. Mesforush Academy**.\n\n#یادگیری_ماشین #رگرسیون_لجستیک #گرادیان_کاهشی #دسته_بندی #هوش_مصنوعی #MachineLearning #LogisticRegression #GradientDescent #Classification #ArtificialIntelligence",
           "thumbnail": "https://i.ytimg.com/vi/DCSfmLZpsBE/hqdefault.jpg",
           "publishedAt": "2026-12-20T14:22:16Z",
           "position": 47
@@ -23285,7 +23285,7 @@
         },
         {
           "id": "Se4VIlLMGR4",
-          "title": "جبرخطی عددی درس ۱:  مقدمات و تعاریف لازم از جبرخطی بخش اول",
+          "title": "جبرخطی عددی درس ۱: مقدمات جبرخطی (بخش اول) | Numerical Linear Algebra: Preliminaries I",
           "description": "لطفا آنلاین ببینید.\nحامی باش \nhttps://hamibash.com/DrMesforushAcademy\nیا برام قهوه بخر\nwww.coffeete.ir/Ali.mesforush\n\nدرس جبر خطی عددی از دروس بسیار مهم برای دانشجویان ریاضی، برق و علوم کامپیوتر است.\nدر این درس به بیان برخی تعاریف لازم از جبرخطی پرداخته شده است و مفاهیمی بیان شده در این درس و چند درس آینده همواره مورد نیاز است، لذا باید کاملا بر آنها تسلط داشته باشید.\nلطفا کانال را دنبال کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n\n#جبرخطی‌_عددی\n#linearalgebra \n#machinelearning \n#یادگیری_ماشین",
           "thumbnail": "https://i.ytimg.com/vi/Se4VIlLMGR4/hqdefault.jpg",
           "publishedAt": "2023-09-29T08:52:41Z",
@@ -27505,7 +27505,7 @@
         },
         {
           "id": "lLqL4wZoQEk",
-          "title": "ریاضیات پیش دانشگاهی درس ۳:  گزاره های شرطی و دو شرطی",
+          "title": "ریاضی پیش‌دانشگاهی درس ۳: گزاره‌های شرطی و دوشرطی | Pre-Calculus: Conditional Statements",
           "description": "لطفا آنلاین ببینید.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا برام قهوه بخر\nwww.coffeete.ir/Ali.mesforush\nگزاره های شرطی و دو شرطی موضوع این درس است. در این درس جداول درستی گزاره های شرطی و دو شرطی معرفی شده اند.\nلطفا کانال را دنبال کنید و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#mesforush\n#گزاره‌دوشرطی\n#ریاضی‌پیش",
           "thumbnail": "https://i.ytimg.com/vi/lLqL4wZoQEk/hqdefault.jpg",
           "publishedAt": "2022-09-20T08:39:38Z",
@@ -27537,7 +27537,7 @@
         },
         {
           "id": "OIpD1lSZWOs",
-          "title": "ریاضیات پیش دانشگاهی درس ۷:  مفاهیم زیرمجموعه اجتماع اشتراک تفاضل و متمم در مجموعه ها",
+          "title": "ریاضی پیش‌دانشگاهی درس ۷: زیرمجموعه، اجتماع و اشتراک | Pre-Calculus: Subsets, Union & Intersection",
           "description": "لطفا آنلاین ببینید. در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy\nیا برام قهوه بخر\nwww.coffeete.ir/Ali.mesforush\nهنگام با مجموعه ها استفاده از اجتماع، اشتراک، تفاضل، زیر مجموعه و متمم یک مجموعه اجتناب ناپذیر است. در این درس به این مفاهیم پرداخته شده است.\nلطفا کانال را دنبال کنید و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n#mesforush\n#set_theory \n#subset \n#مسفروش\n#مجموعه",
           "thumbnail": "https://i.ytimg.com/vi/OIpD1lSZWOs/hqdefault.jpg",
           "publishedAt": "2022-10-08T04:43:27Z",
@@ -37923,7 +37923,7 @@
         },
         {
           "id": "v4NGDuN8RjA",
-          "title": "آموزش معادلات دیفرانسیل درس ۵:  جواب عمومی و جواب خصوصی",
+          "title": "معادلات دیفرانسیل درس ۵: جواب عمومی و خصوصی | Differential Equations: General & Particular Solutions",
           "description": "برای یک معادله دیفرانسیل دو شکل جواب وجود دارد: جواب عمومی و جواب خصوصی. در این درس با این دو نوع جواب آشنا می‌شوید و ویزگیهای هر یک را خواهید شناخت.\nلطفا کانال را دنبال کنید، ویدیوها را لایک کنید کانال را و به دیگران نیز معرفی کنید.\nتمام ویدیوهای این کانال توسط دکتر علی مس فروش تهیه شده است و کاملا رایگان است.\nدر صورت انتشار این درس‌ها در کانالی‌ها و سایتهای دیگر حق پیگرد قانونی برای اینجانب محفوظ می باشد.\n در صورت تمایل حامی باش\nhttps://hamibash.com/DrMesforushAcademy",
           "thumbnail": "https://i.ytimg.com/vi/v4NGDuN8RjA/hqdefault.jpg",
           "publishedAt": "2021-06-21T08:32:14Z",
@@ -39222,7 +39222,7 @@
         },
         {
           "id": "O9lfXwnVsOM",
-          "title": "درس ۳ تولید فایل کمینه و معرفی بسته زیپرشین",
+          "title": "آموزش لاتک درس ۳: فایل کمینه و زی‌پرشین | LaTeX: Minimal File & XePersian",
           "description": "مدرس: دکتر علی مس فروش، استاد دانشگاه صنعتی شاهرود\nلطفا کانال من را دنبال کنید.\nPlease follow my YouTube channel.\n.لطفا نظرات و سوالات خود را در قسمت کامنت‌ها مطرح کنید",
           "thumbnail": "https://i.ytimg.com/vi/O9lfXwnVsOM/hqdefault.jpg",
           "publishedAt": "2021-02-24T09:03:24Z",
