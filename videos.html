@@ -290,7 +290,7 @@ document.getElementById('back-playlists').addEventListener('click',()=>{
 document.getElementById('close-player').addEventListener('click',()=>{player.src='about:blank';playerWrap.style.display='none';});
 search.addEventListener('input',render);
 fetch('videos.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error('manifest unavailable');return r.json();}).then(data=>{
-  playlists=Array.isArray(data.playlists)?data.playlists:[];
+  playlists=(Array.isArray(data.playlists)?data.playlists:[]).map(p=>p.id==='PLkwcg2bJtvvar-krkQDbQdXTOgiovH0Gt'?{...p,title:'مبانی آنالیز عددی'}:p);
   const params=new URLSearchParams(window.location.search);
   const requestedCategory=params.get('category');
   const requestedPlaylist=params.get('playlist');
