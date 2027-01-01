@@ -362,7 +362,7 @@ const grid=document.createElement("div");grid.className="subject-grid";
   a.append(icon,title,desc,more);grid.append(a);
  });
  // توضیحات کارت‌ها از پوشه‌های واقعی مخزن ساخته می‌شوند تا با افزودن درس جدید خودکار به‌روز شوند.
- const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضیات پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++","Kashan-and-Zanjan-LaTeX-Workshop":"کارگاه لاتک کاشان و زنجان و مازندران","Galva":"گالوا","Road-Maps":"نقشه راه","Golden-Ratio":"نسبت طلایی"};
+ const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضیات پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-1":"مبانی آنالیز عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++","Kashan-and-Zanjan-LaTeX-Workshop":"کارگاه لاتک کاشان و زنجان و مازندران","Galva":"گالوا","Road-Maps":"نقشه راه","Golden-Ratio":"نسبت طلایی"};
  fetch("https://raw.githubusercontent.com/amesforush/DrMesforushAcademy/main/resources-tree.json").then(response=>{if(!response.ok)throw new Error("HTTP "+response.status);return response.json();}).then(manifest=>{
   if(manifest.truncated)throw new Error("فهرست منابع ناقص است");
   grid.querySelectorAll(".subject-card p[data-subject-path]").forEach(desc=>{
@@ -459,7 +459,7 @@ function addFileGroups(parent,files){
 function folderNode(path,entries){
  const direct=entries.filter(x=>x.type==="blob"&&x.path.slice(0,x.path.lastIndexOf("/"))===path);
  const sub=sortByName(entries.filter(x=>x.type==="tree"&&x.path.slice(0,x.path.lastIndexOf("/"))===path));
- const d=node("details","resource-folder");const folderTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضیات پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++","Kashan-and-Zanjan-LaTeX-Workshop":"کارگاه لاتک کاشان و زنجان و مازندران","Galva":"گالوا","Road-Maps":"نقشه راه","Golden-Ratio":"نسبت طلایی"};const folderName=path.split("/").pop();const s=node("summary");const folderTitle=node("span","resource-folder-title",folderTranslations[folderName]||folderName.replaceAll("-"," "));folderTitle.dir="auto";s.append(folderTitle);
+ const d=node("details","resource-folder");const folderTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضیات پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-1":"مبانی آنالیز عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++","Kashan-and-Zanjan-LaTeX-Workshop":"کارگاه لاتک کاشان و زنجان و مازندران","Galva":"گالوا","Road-Maps":"نقشه راه","Golden-Ratio":"نسبت طلایی"};const folderName=path.split("/").pop();const s=node("summary");const folderTitle=node("span","resource-folder-title",folderTranslations[folderName]||folderName.replaceAll("-"," "));folderTitle.dir="auto";s.append(folderTitle);
  const folderCount=node("span","resource-folder-count",direct.length+" فایل");folderCount.dir="rtl";folderCount.style.unicodeBidi="isolate";s.append(folderCount);d.append(s);
  const body=node("div","resource-children");
  sub.forEach(x=>body.append(folderNode(x.path,entries)));
@@ -471,7 +471,7 @@ async function loadResources(){try{
  const data=await response.json();if(data.truncated)throw new Error("truncated");
  const entries=data.tree.filter(x=>x.path===item.path||x.path.startsWith(item.path+"/"));
  if(!entries.some(x=>x.path===item.path&&x.type==="tree"))throw new Error("folder missing");
- const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضیات پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++","Kashan-and-Zanjan-LaTeX-Workshop":"کارگاه لاتک کاشان و زنجان و مازندران","Galva":"گالوا","Road-Maps":"نقشه راه","Golden-Ratio":"نسبت طلایی"};
+ const lessonTranslations={"Calculus-1":"ریاضی عمومی یک","Calculus-2":"ریاضی عمومی دو","Pre-Mathematics":"ریاضیات پیش‌دانشگاهی","Linear-Algebra-and-Matrix-Fundamentals":"جبرخطی و مبانی ماتریس‌ها","Numerical-Linear-Algebra":"جبر خطی عددی","Numerical-Analysis-1":"مبانی آنالیز عددی","Numerical-Analysis-2":"آنالیز عددی دو","Partial-Differential-Equations":"معادلات دیفرانسیل با مشتقات جزئی","Fundamentals-of-Computers-and-Python-Programming":"مبانی کامپیوتر و برنامه‌نویسی با پایتون ۳","Hesaban-1-Grade-11":"حسابان ۱ ـ پایه یازدهم","Computaional-Mathematics-New-Syllabus":"(کاربست کامپیوتر در) محاسبات عددی", "Programming-C++":"برنامه‌نویسی با C++","Kashan-and-Zanjan-LaTeX-Workshop":"کارگاه لاتک کاشان و زنجان و مازندران","Galva":"گالوا","Road-Maps":"نقشه راه","Golden-Ratio":"نسبت طلایی"};
  const lessonFolders=sortByName(entries.filter(x=>x.type==="tree"&&x.path!==item.path&&x.path.slice(0,x.path.lastIndexOf("/"))===item.path));
 
  const lessonNames=lessonFolders.map(x=>{const name=x.path.split("/").pop();return lessonTranslations[name]||name.replaceAll("-"," ");});
@@ -510,10 +510,11 @@ async function loadResources(){try{
     selected.forEach(playlist=>{
      const link=node("a","subject-playlist-card");
      link.href="videos.html?playlist="+encodeURIComponent(playlist.id);
+     const displayTitle=playlist.id==="PLkwcg2bJtvvar-krkQDbQdXTOgiovH0Gt"?"مبانی آنالیز عددی":playlist.title;
      const image=document.createElement("img");
-     image.src=playlist.thumbnail;image.alt="تصویر پلی‌لیست "+playlist.title;image.loading="lazy";
+     image.src=playlist.thumbnail;image.alt="تصویر پلی‌لیست "+displayTitle;image.loading="lazy";
      const details=document.createElement("div");
-     details.append(node("strong","",playlist.title));
+     details.append(node("strong","",displayTitle));
      details.append(node("span","",playlist.itemCount+" ویدیو"));
      link.append(image,details);playlistList.append(link);
     });
